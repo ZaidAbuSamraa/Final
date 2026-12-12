@@ -74,7 +74,7 @@ export default function HistoryPage() {
                   <td className="small" style={{ whiteSpace: "nowrap" }}>{dateTime(s.created_at)}</td>
                   <td dir="auto"><Link href={`/searches/${s.id}`}>{s.query}</Link></td>
                   <td><span className={`badge ${STATUS_CLASS[s.status]}`}>{statusLabel[s.status]}</span>
-                    {s.warnings > 0 && <div className="small muted">{s.warnings} warnings</div>}</td>
+                    {s.warnings > 0 && <div className="small muted">{s.warnings} warning{s.warnings > 1 ? "s" : ""}</div>}</td>
                   <td>{s.language ?? "—"}</td>
                   <td>{s.category ?? "—"}</td>
                   <td className="num">{s.result_count}</td>

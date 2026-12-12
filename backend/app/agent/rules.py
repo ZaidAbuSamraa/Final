@@ -277,7 +277,8 @@ def parse_request(query: str) -> SearchRequest:
         if re.search(r"gaming|ألعاب|العاب|جيمنج|قيمنق|جيمنغ", lc):
             keywords.append(f"gaming {CATEGORY_KEYWORD_EN[category]}")
         keywords.append(CATEGORY_KEYWORD_EN[category])
-    needs_clarification = category is None
+    # A brand/model ("Samsung Galaxy S10") is searchable even without a category word.
+    needs_clarification = category is None and not model_terms
     question = None
     if needs_clarification:
         question = (

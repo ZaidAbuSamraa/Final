@@ -71,6 +71,15 @@ async def test_duplicates_merge_and_price_conflict_prefers_fresher_source(fx):
     assert m.price_converted == 1099.99 and not m.is_stale  # fresher live price wins
 
 
+async def test_availability_conflict_takes_stock_from_the_same_source(fx):
+    stale_catalog, _ = await normalize_raw(catalog_raw("PHN-7", "Samsung Galaxy S10", 349, stock=0, days=200,
+                                                       brand="Samsung"), fx, "USD", 30)
+    live, _ = await normalize_raw(external_raw(133, "Samsung Galaxy S10", 699.99, brand="Samsung"), fx, "USD", 30)
+    m = deduplicate([stale_catalog, live])[0][0]
+    assert {c.field for c in m.conflicts} == {"price", "availability"}
+    assert m.availability == "in_stock" and m.stock == 10
+
+
 async def test_different_models_are_not_merged(fx):
     a, _ = await normalize_raw(external_raw(1, "iPhone 13 Pro", 1099, brand="Apple"), fx, "USD", 30)
     b, _ = await normalize_raw(external_raw(2, "iPhone 13", 799, brand="Apple"), fx, "USD", 30)

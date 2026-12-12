@@ -175,9 +175,9 @@ def _merge(primary: ProductRecord, other: ProductRecord) -> ProductRecord:
                     {"source": other.product_key, "value": other.availability}],
             resolution=f"using {fresher.product_key} (fresher data)",
         ))
-        merged.availability = fresher.availability
+        merged.availability, merged.stock = fresher.availability, fresher.stock
     elif merged.availability == "unknown":
-        merged.availability = other.availability
+        merged.availability, merged.stock = other.availability, other.stock
     if merged.rating is None:
         merged.rating = other.rating
     merged.missing_fields = [
