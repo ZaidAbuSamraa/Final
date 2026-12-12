@@ -1,0 +1,871 @@
+{
+ "description": "Synthetic seeded catalog for the GRIDS product-research agent. Prices are illustrative sample data, not live offers. days_ago sets last_updated relative to seeding time (>30 days = stale). Some records intentionally have a missing price, stale data, zero stock, or overlap with DummyJSON products to exercise de-duplication and conflict handling.",
+ "products": [
+  {
+   "sku": "LAP-001",
+   "name": "Lenovo IdeaPad Slim 3 15",
+   "name_ar": "لينوفو آيديا باد سليم 3",
+   "brand": "Lenovo",
+   "category": "laptops",
+   "price": 549,
+   "currency": "USD",
+   "stock": 14,
+   "rating": 4.2,
+   "days_ago": 3,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i5-1235U",
+    "os": "Windows 11"
+   },
+   "tags": [
+    "student",
+    "office"
+   ]
+  },
+  {
+   "sku": "LAP-002",
+   "name": "Lenovo IdeaPad Gaming 3",
+   "name_ar": "لينوفو آيديا باد جيمنج 3",
+   "brand": "Lenovo",
+   "category": "laptops",
+   "price": 799,
+   "currency": "USD",
+   "stock": 6,
+   "rating": 4.4,
+   "days_ago": 2,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "AMD Ryzen 5 7535HS",
+    "gpu": "NVIDIA RTX 3050",
+    "refresh_hz": 120
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "LAP-003",
+   "name": "Asus TUF Gaming F15",
+   "name_ar": "أسوس توف جيمنج F15",
+   "brand": "Asus",
+   "category": "laptops",
+   "price": 899,
+   "currency": "USD",
+   "stock": 9,
+   "rating": 4.5,
+   "days_ago": 5,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i5-12500H",
+    "gpu": "NVIDIA RTX 4050",
+    "refresh_hz": 144
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "LAP-004",
+   "name": "Acer Nitro V 15",
+   "name_ar": "أيسر نيترو V 15",
+   "brand": "Acer",
+   "category": "laptops",
+   "price": 2999,
+   "currency": "ILS",
+   "stock": 4,
+   "rating": 4.3,
+   "days_ago": 1,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i5-13420H",
+    "gpu": "NVIDIA RTX 4050",
+    "refresh_hz": 144
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "LAP-005",
+   "name": "HP Victus 16",
+   "name_ar": "اتش بي فيكتوس 16",
+   "brand": "HP",
+   "category": "laptops",
+   "price": 1049,
+   "currency": "USD",
+   "stock": 3,
+   "rating": 4.4,
+   "days_ago": 7,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 1024,
+    "screen_inches": 16.1,
+    "cpu": "AMD Ryzen 7 7840HS",
+    "gpu": "NVIDIA RTX 4060",
+    "refresh_hz": 165
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "LAP-006",
+   "name": "Dell Inspiron 15 3530",
+   "name_ar": "ديل انسبايرون 15",
+   "brand": "Dell",
+   "category": "laptops",
+   "price": null,
+   "currency": "USD",
+   "stock": 10,
+   "rating": 4.0,
+   "days_ago": 4,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i5-1335U"
+   },
+   "tags": [
+    "office"
+   ]
+  },
+  {
+   "sku": "LAP-007",
+   "name": "Apple MacBook Air 13 M2",
+   "name_ar": "ماك بوك اير M2",
+   "brand": "Apple",
+   "category": "laptops",
+   "price": 999,
+   "currency": "USD",
+   "stock": 20,
+   "rating": 4.8,
+   "days_ago": 2,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 13.6,
+    "cpu": "Apple M2",
+    "os": "macOS"
+   },
+   "tags": [
+    "student",
+    "ultrabook"
+   ]
+  },
+  {
+   "sku": "LAP-008",
+   "name": "Apple MacBook Pro 14 Inch Space Grey",
+   "name_ar": "ماك بوك برو 14",
+   "brand": "Apple",
+   "category": "laptops",
+   "price": 2099,
+   "currency": "USD",
+   "stock": 5,
+   "rating": 4.7,
+   "days_ago": 45,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "screen_inches": 14.2,
+    "cpu": "Apple M1 Pro",
+    "os": "macOS"
+   },
+   "tags": [
+    "pro"
+   ]
+  },
+  {
+   "sku": "LAP-009",
+   "name": "Lenovo Yoga 920",
+   "name_ar": "لينوفو يوغا 920",
+   "brand": "Lenovo",
+   "category": "laptops",
+   "price": 3900,
+   "currency": "ILS",
+   "stock": 2,
+   "rating": 4.1,
+   "days_ago": 20,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 13.9,
+    "cpu": "Intel Core i7-8550U"
+   },
+   "tags": [
+    "2-in-1"
+   ]
+  },
+  {
+   "sku": "LAP-010",
+   "name": "Asus Vivobook 15",
+   "name_ar": "أسوس فيفوبوك 15",
+   "brand": "Asus",
+   "category": "laptops",
+   "price": 420,
+   "currency": "JOD",
+   "stock": 12,
+   "rating": 4.0,
+   "days_ago": 6,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i3-1215U"
+   },
+   "tags": [
+    "student",
+    "office"
+   ]
+  },
+  {
+   "sku": "LAP-011",
+   "name": "MSI Thin GF63",
+   "name_ar": "ام اس اي ثين GF63",
+   "brand": "MSI",
+   "category": "laptops",
+   "price": 749,
+   "currency": "USD",
+   "stock": 0,
+   "rating": 4.1,
+   "days_ago": 3,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 512,
+    "screen_inches": 15.6,
+    "cpu": "Intel Core i5-12450H",
+    "gpu": "NVIDIA RTX 2050",
+    "refresh_hz": 144
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "LAP-012",
+   "name": "Lenovo ThinkPad E14 Gen 5",
+   "name_ar": "لينوفو ثينك باد E14",
+   "brand": "Lenovo",
+   "category": "laptops",
+   "price": 879,
+   "currency": "USD",
+   "stock": 8,
+   "rating": 4.5,
+   "days_ago": 90,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 512,
+    "screen_inches": 14,
+    "cpu": "Intel Core i7-1355U"
+   },
+   "tags": [
+    "business"
+   ]
+  },
+  {
+   "sku": "PHN-001",
+   "name": "Samsung Galaxy A55 5G",
+   "name_ar": "سامسونج جالاكسي A55",
+   "brand": "Samsung",
+   "category": "smartphones",
+   "price": 449,
+   "currency": "USD",
+   "stock": 25,
+   "rating": 4.4,
+   "days_ago": 2,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 128,
+    "screen_inches": 6.6,
+    "battery_mah": 5000,
+    "camera_mp": 50,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-002",
+   "name": "Samsung Galaxy S24",
+   "name_ar": "سامسونج جالاكسي S24",
+   "brand": "Samsung",
+   "category": "smartphones",
+   "price": 799,
+   "currency": "USD",
+   "stock": 11,
+   "rating": 4.6,
+   "days_ago": 3,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 6.2,
+    "battery_mah": 4000,
+    "camera_mp": 50,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-003",
+   "name": "Apple iPhone 15",
+   "name_ar": "ايفون 15",
+   "brand": "Apple",
+   "category": "smartphones",
+   "price": 799,
+   "currency": "USD",
+   "stock": 15,
+   "rating": 4.7,
+   "days_ago": 2,
+   "specs": {
+    "ram_gb": 6,
+    "storage_gb": 128,
+    "screen_inches": 6.1,
+    "battery_mah": 3349,
+    "camera_mp": 48,
+    "refresh_hz": 60
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-004",
+   "name": "iPhone 13 Pro",
+   "name_ar": "ايفون 13 برو",
+   "brand": "Apple",
+   "category": "smartphones",
+   "price": 1149,
+   "currency": "USD",
+   "stock": 3,
+   "rating": 4.6,
+   "days_ago": 70,
+   "specs": {
+    "ram_gb": 6,
+    "storage_gb": 128,
+    "screen_inches": 6.1,
+    "camera_mp": 12,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-005",
+   "name": "Xiaomi Redmi Note 13 Pro",
+   "name_ar": "شاومي ريدمي نوت 13 برو",
+   "brand": "Xiaomi",
+   "category": "smartphones",
+   "price": 1199,
+   "currency": "ILS",
+   "stock": 30,
+   "rating": 4.3,
+   "days_ago": 1,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 6.67,
+    "battery_mah": 5100,
+    "camera_mp": 200,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-006",
+   "name": "Google Pixel 8a",
+   "name_ar": "جوجل بكسل 8a",
+   "brand": "Google",
+   "category": "smartphones",
+   "price": 499,
+   "currency": "USD",
+   "stock": 7,
+   "rating": 4.5,
+   "days_ago": 5,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 128,
+    "screen_inches": 6.1,
+    "battery_mah": 4492,
+    "camera_mp": 64,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-007",
+   "name": "Samsung Galaxy S10",
+   "name_ar": "سامسونج جالاكسي S10",
+   "brand": "Samsung",
+   "category": "smartphones",
+   "price": 349,
+   "currency": "USD",
+   "stock": 0,
+   "rating": 4.0,
+   "days_ago": 200,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 128,
+    "screen_inches": 6.1,
+    "battery_mah": 3400,
+    "camera_mp": 12
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-008",
+   "name": "Realme 12 Pro",
+   "name_ar": "ريلمي 12 برو",
+   "brand": "Realme",
+   "category": "smartphones",
+   "price": 230,
+   "currency": "JOD",
+   "stock": 9,
+   "rating": 4.2,
+   "days_ago": 8,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 6.7,
+    "battery_mah": 5000,
+    "camera_mp": 50,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-009",
+   "name": "OnePlus 12R",
+   "name_ar": "ون بلس 12R",
+   "brand": "OnePlus",
+   "category": "smartphones",
+   "price": 599,
+   "currency": "USD",
+   "stock": 5,
+   "rating": 4.5,
+   "days_ago": 4,
+   "specs": {
+    "ram_gb": 16,
+    "storage_gb": 256,
+    "screen_inches": 6.78,
+    "battery_mah": 5500,
+    "camera_mp": 50,
+    "refresh_hz": 120
+   },
+   "tags": []
+  },
+  {
+   "sku": "PHN-010",
+   "name": "Huawei Nova 12i",
+   "name_ar": "هواوي نوفا 12i",
+   "brand": "Huawei",
+   "category": "smartphones",
+   "price": 899,
+   "currency": "SAR",
+   "stock": 13,
+   "rating": 4.1,
+   "days_ago": 10,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 128,
+    "screen_inches": 6.7,
+    "battery_mah": 5000,
+    "camera_mp": 108,
+    "refresh_hz": 90
+   },
+   "tags": []
+  },
+  {
+   "sku": "TAB-001",
+   "name": "Apple iPad 10th Gen",
+   "name_ar": "ايباد الجيل العاشر",
+   "brand": "Apple",
+   "category": "tablets",
+   "price": 349,
+   "currency": "USD",
+   "stock": 18,
+   "rating": 4.6,
+   "days_ago": 2,
+   "specs": {
+    "storage_gb": 64,
+    "screen_inches": 10.9
+   },
+   "tags": []
+  },
+  {
+   "sku": "TAB-002",
+   "name": "Samsung Galaxy Tab S9 FE",
+   "name_ar": "سامسونج تاب S9 FE",
+   "brand": "Samsung",
+   "category": "tablets",
+   "price": 449,
+   "currency": "USD",
+   "stock": 10,
+   "rating": 4.4,
+   "days_ago": 3,
+   "specs": {
+    "ram_gb": 6,
+    "storage_gb": 128,
+    "screen_inches": 10.9,
+    "battery_mah": 8000
+   },
+   "tags": []
+  },
+  {
+   "sku": "TAB-003",
+   "name": "Lenovo Tab M11",
+   "name_ar": "لينوفو تاب M11",
+   "brand": "Lenovo",
+   "category": "tablets",
+   "price": 799,
+   "currency": "ILS",
+   "stock": 12,
+   "rating": 4.1,
+   "days_ago": 5,
+   "specs": {
+    "ram_gb": 4,
+    "storage_gb": 128,
+    "screen_inches": 10.95,
+    "battery_mah": 7040
+   },
+   "tags": []
+  },
+  {
+   "sku": "TAB-004",
+   "name": "Xiaomi Pad 6",
+   "name_ar": "شاومي باد 6",
+   "brand": "Xiaomi",
+   "category": "tablets",
+   "price": 329,
+   "currency": "USD",
+   "stock": 0,
+   "rating": 4.5,
+   "days_ago": 6,
+   "specs": {
+    "ram_gb": 8,
+    "storage_gb": 256,
+    "screen_inches": 11,
+    "battery_mah": 8840,
+    "refresh_hz": 144
+   },
+   "tags": []
+  },
+  {
+   "sku": "AUD-001",
+   "name": "Sony WH-1000XM5",
+   "name_ar": "سوني WH-1000XM5",
+   "brand": "Sony",
+   "category": "headphones",
+   "price": 349,
+   "currency": "USD",
+   "stock": 8,
+   "rating": 4.7,
+   "days_ago": 2,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 30,
+    "connectivity": "Bluetooth 5.2"
+   },
+   "tags": [
+    "wireless",
+    "over-ear"
+   ]
+  },
+  {
+   "sku": "AUD-002",
+   "name": "Bose QuietComfort 45",
+   "name_ar": "بوز كوايت كومفورت 45",
+   "brand": "Bose",
+   "category": "headphones",
+   "price": 279,
+   "currency": "USD",
+   "stock": 4,
+   "rating": 4.6,
+   "days_ago": 40,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 24,
+    "connectivity": "Bluetooth 5.1"
+   },
+   "tags": [
+    "wireless",
+    "over-ear"
+   ]
+  },
+  {
+   "sku": "AUD-003",
+   "name": "Apple AirPods Pro 2",
+   "name_ar": "ايربودز برو 2",
+   "brand": "Apple",
+   "category": "headphones",
+   "price": 249,
+   "currency": "USD",
+   "stock": 22,
+   "rating": 4.7,
+   "days_ago": 1,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 6,
+    "connectivity": "Bluetooth 5.3"
+   },
+   "tags": [
+    "wireless",
+    "earbuds"
+   ]
+  },
+  {
+   "sku": "AUD-004",
+   "name": "JBL Tune 760NC",
+   "name_ar": "جي بي ال تيون 760NC",
+   "brand": "JBL",
+   "category": "headphones",
+   "price": 399,
+   "currency": "ILS",
+   "stock": 15,
+   "rating": 4.3,
+   "days_ago": 3,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 35,
+    "connectivity": "Bluetooth 5.0"
+   },
+   "tags": [
+    "wireless",
+    "over-ear"
+   ]
+  },
+  {
+   "sku": "AUD-005",
+   "name": "Anker Soundcore Life Q30",
+   "name_ar": "انكر ساوندكور Q30",
+   "brand": "Anker",
+   "category": "headphones",
+   "price": 79,
+   "currency": "USD",
+   "stock": 40,
+   "rating": 4.4,
+   "days_ago": 2,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 40,
+    "connectivity": "Bluetooth 5.0"
+   },
+   "tags": [
+    "wireless",
+    "over-ear"
+   ]
+  },
+  {
+   "sku": "AUD-006",
+   "name": "Samsung Galaxy Buds FE",
+   "name_ar": "سامسونج بادز FE",
+   "brand": "Samsung",
+   "category": "headphones",
+   "price": 99,
+   "currency": "USD",
+   "stock": 0,
+   "rating": 4.2,
+   "days_ago": 5,
+   "specs": {
+    "noise_cancelling": "yes",
+    "battery_hours": 6,
+    "connectivity": "Bluetooth 5.2"
+   },
+   "tags": [
+    "wireless",
+    "earbuds"
+   ]
+  },
+  {
+   "sku": "AUD-007",
+   "name": "JBL Tune 520BT",
+   "name_ar": "جي بي ال تيون 520BT",
+   "brand": "JBL",
+   "category": "headphones",
+   "price": 49,
+   "currency": "USD",
+   "stock": 30,
+   "rating": 4.3,
+   "days_ago": 4,
+   "specs": {
+    "noise_cancelling": "no",
+    "battery_hours": 57,
+    "connectivity": "Bluetooth 5.3"
+   },
+   "tags": [
+    "wireless",
+    "on-ear"
+   ]
+  },
+  {
+   "sku": "MON-001",
+   "name": "LG UltraGear 27GP850-B 27 inch",
+   "name_ar": "ال جي الترا جير 27",
+   "brand": "LG",
+   "category": "monitors",
+   "price": 399,
+   "currency": "USD",
+   "stock": 6,
+   "rating": 4.6,
+   "days_ago": 3,
+   "specs": {
+    "screen_inches": 27,
+    "refresh_hz": 165,
+    "resolution": "2560x1440"
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "MON-002",
+   "name": "Dell S2721DGF 27 inch",
+   "name_ar": "ديل S2721DGF",
+   "brand": "Dell",
+   "category": "monitors",
+   "price": 349,
+   "currency": "USD",
+   "stock": 3,
+   "rating": 4.5,
+   "days_ago": 50,
+   "specs": {
+    "screen_inches": 27,
+    "refresh_hz": 165,
+    "resolution": "2560x1440"
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "MON-003",
+   "name": "Samsung Odyssey G5 32 inch",
+   "name_ar": "سامسونج اوديسي G5",
+   "brand": "Samsung",
+   "category": "monitors",
+   "price": 1290,
+   "currency": "ILS",
+   "stock": 7,
+   "rating": 4.4,
+   "days_ago": 2,
+   "specs": {
+    "screen_inches": 32,
+    "refresh_hz": 165,
+    "resolution": "2560x1440"
+   },
+   "tags": [
+    "gaming",
+    "curved"
+   ]
+  },
+  {
+   "sku": "MON-004",
+   "name": "Asus VG249Q1A 24 inch",
+   "name_ar": "أسوس VG249Q1A",
+   "brand": "Asus",
+   "category": "monitors",
+   "price": 149,
+   "currency": "USD",
+   "stock": 20,
+   "rating": 4.4,
+   "days_ago": 1,
+   "specs": {
+    "screen_inches": 24,
+    "refresh_hz": 165,
+    "resolution": "1920x1080"
+   },
+   "tags": [
+    "gaming"
+   ]
+  },
+  {
+   "sku": "WCH-001",
+   "name": "Apple Watch Series 9 41mm",
+   "name_ar": "ساعة ابل الإصدار 9",
+   "brand": "Apple",
+   "category": "smartwatches",
+   "price": 399,
+   "currency": "USD",
+   "stock": 12,
+   "rating": 4.7,
+   "days_ago": 2,
+   "specs": {
+    "battery_hours": 18,
+    "os": "watchOS"
+   },
+   "tags": []
+  },
+  {
+   "sku": "WCH-002",
+   "name": "Samsung Galaxy Watch6",
+   "name_ar": "ساعة سامسونج جالاكسي 6",
+   "brand": "Samsung",
+   "category": "smartwatches",
+   "price": 299,
+   "currency": "USD",
+   "stock": 9,
+   "rating": 4.4,
+   "days_ago": 3,
+   "specs": {
+    "battery_hours": 40,
+    "os": "Wear OS"
+   },
+   "tags": []
+  },
+  {
+   "sku": "WCH-003",
+   "name": "Huawei Watch GT 4",
+   "name_ar": "ساعة هواوي GT 4",
+   "brand": "Huawei",
+   "category": "smartwatches",
+   "price": 160,
+   "currency": "JOD",
+   "stock": 6,
+   "rating": 4.5,
+   "days_ago": 4,
+   "specs": {
+    "battery_hours": 336
+   },
+   "tags": []
+  },
+  {
+   "sku": "CAM-001",
+   "name": "Canon EOS R50 Kit",
+   "name_ar": "كانون EOS R50",
+   "brand": "Canon",
+   "category": "cameras",
+   "price": 799,
+   "currency": "USD",
+   "stock": 5,
+   "rating": 4.6,
+   "days_ago": 6,
+   "specs": {
+    "camera_mp": 24.2
+   },
+   "tags": [
+    "mirrorless"
+   ]
+  },
+  {
+   "sku": "CAM-002",
+   "name": "Sony ZV-E10",
+   "name_ar": "سوني ZV-E10",
+   "brand": "Sony",
+   "category": "cameras",
+   "price": 699,
+   "currency": "USD",
+   "stock": 0,
+   "rating": 4.5,
+   "days_ago": 9,
+   "specs": {
+    "camera_mp": 24.2
+   },
+   "tags": [
+    "mirrorless",
+    "vlog"
+   ]
+  }
+ ]
+}
