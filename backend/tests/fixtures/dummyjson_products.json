@@ -1,0 +1,799 @@
+{
+ "source": "Recorded from https://dummyjson.com on 2026-12-12 for offline tests",
+ "products": [
+  {
+   "id": 78,
+   "title": "Apple MacBook Pro 14 Inch Space Grey",
+   "description": "The MacBook Pro 14 Inch in Space Grey is a powerful and sleek laptop, featuring Apple's M1 Pro chip for exceptional performance and a stunning Retina display.",
+   "category": "laptops",
+   "price": 1999.99,
+   "rating": 3.65,
+   "stock": 24,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2024-11-17T23:57:06.898Z",
+    "updatedAt": "2024-12-27T05:11:16.914Z",
+    "barcode": "5275211560367",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "laptops",
+    "apple"
+   ]
+  },
+  {
+   "id": 79,
+   "title": "Asus Zenbook Pro Dual Screen Laptop",
+   "description": "The Asus Zenbook Pro Dual Screen Laptop is a high-performance device with dual screens, providing productivity and versatility for creative professionals.",
+   "category": "laptops",
+   "price": 1799.99,
+   "rating": 3.95,
+   "stock": 45,
+   "brand": "Asus",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-03-14T21:15:14.318Z",
+    "updatedAt": "2025-11-20T07:54:17.181Z",
+    "barcode": "7392988535158",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 80,
+   "title": "Huawei Matebook X Pro",
+   "description": "The Huawei Matebook X Pro is a slim and stylish laptop with a high-resolution touchscreen display, offering a premium experience for users on the go.",
+   "category": "laptops",
+   "price": 1399.99,
+   "rating": 4.98,
+   "stock": 75,
+   "brand": "Huawei",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-08-10T12:43:42.099Z",
+    "updatedAt": "2025-10-06T00:00:06.702Z",
+    "barcode": "0592296671061",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 81,
+   "title": "Lenovo Yoga 920",
+   "description": "The Lenovo Yoga 920 is a 2-in-1 convertible laptop with a flexible hinge, allowing you to use it as a laptop or tablet, offering versatility and portability.",
+   "category": "laptops",
+   "price": 1099.99,
+   "rating": 2.86,
+   "stock": 40,
+   "brand": "Lenovo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-07-10T02:57:46.659Z",
+    "updatedAt": "2025-09-24T18:18:32.504Z",
+    "barcode": "5506742916764",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 82,
+   "title": "New DELL XPS 13 9300 Laptop",
+   "description": "The New DELL XPS 13 9300 Laptop is a compact and powerful device, featuring a virtually borderless InfinityEdge display and high-end performance for various tasks.",
+   "category": "laptops",
+   "price": 1499.99,
+   "rating": 2.67,
+   "stock": 74,
+   "brand": "Dell",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-02-02T14:50:44.881Z",
+    "updatedAt": "2026-05-24T15:02:47.324Z",
+    "barcode": "5963805976904",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "laptops"
+   ]
+  },
+  {
+   "id": 121,
+   "title": "iPhone 5s",
+   "description": "The iPhone 5s is a classic smartphone known for its compact design and advanced features during its release. While it's an older model, it still provides a reliable user experience.",
+   "category": "smartphones",
+   "price": 199.99,
+   "rating": 2.83,
+   "stock": 25,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-06-05T08:26:32.404Z",
+    "updatedAt": "2025-11-08T01:09:18.076Z",
+    "barcode": "8814683940853",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 122,
+   "title": "iPhone 6",
+   "description": "The iPhone 6 is a stylish and capable smartphone with a larger display and improved performance. It introduced new features and design elements, making it a popular choice in its time.",
+   "category": "smartphones",
+   "price": 299.99,
+   "rating": 3.41,
+   "stock": 60,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-10-20T01:31:06.524Z",
+    "updatedAt": "2025-11-18T21:22:02.891Z",
+    "barcode": "9922357685013",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 123,
+   "title": "iPhone 13 Pro",
+   "description": "The iPhone 13 Pro is a cutting-edge smartphone with a powerful camera system, high-performance chip, and stunning display. It offers advanced features for users who demand top-notch technology.",
+   "category": "smartphones",
+   "price": 1099.99,
+   "rating": 4.12,
+   "stock": 56,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-02-09T13:45:29.822Z",
+    "updatedAt": "2026-08-11T06:31:30.971Z",
+    "barcode": "4998438802308",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 124,
+   "title": "iPhone X",
+   "description": "The iPhone X is a flagship smartphone featuring a bezel-less OLED display, facial recognition technology (Face ID), and impressive performance. It represents a milestone in iPhone design and innovation.",
+   "category": "smartphones",
+   "price": 899.99,
+   "rating": 2.51,
+   "stock": 37,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-06-06T07:19:14.887Z",
+    "updatedAt": "2026-06-29T19:08:46.646Z",
+    "barcode": "3034949322264",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "apple"
+   ]
+  },
+  {
+   "id": 125,
+   "title": "Oppo A57",
+   "description": "The Oppo A57 is a mid-range smartphone known for its sleek design and capable features. It offers a balance of performance and affordability, making it a popular choice.",
+   "category": "smartphones",
+   "price": 249.99,
+   "rating": 3.94,
+   "stock": 19,
+   "brand": "Oppo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-06-08T09:38:24.572Z",
+    "updatedAt": "2026-08-10T16:53:20.168Z",
+    "barcode": "0651223722522",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 126,
+   "title": "Oppo F19 Pro Plus",
+   "description": "The Oppo F19 Pro Plus is a feature-rich smartphone with a focus on camera capabilities. It boasts advanced photography features and a powerful performance for a premium user experience.",
+   "category": "smartphones",
+   "price": 399.99,
+   "rating": 3.51,
+   "stock": 78,
+   "brand": "Oppo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2024-11-26T18:14:59.199Z",
+    "updatedAt": "2026-02-06T15:52:20.524Z",
+    "barcode": "8576893968169",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 127,
+   "title": "Oppo K1",
+   "description": "The Oppo K1 series offers a range of smartphones with various features and specifications. Known for their stylish design and reliable performance, the Oppo K1 series caters to diverse user preferences.",
+   "category": "smartphones",
+   "price": 299.99,
+   "rating": 4.25,
+   "stock": 55,
+   "brand": "Oppo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-04-02T10:39:21.224Z",
+    "updatedAt": "2026-07-11T05:44:23.416Z",
+    "barcode": "3106827888743",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "oppo"
+   ]
+  },
+  {
+   "id": 128,
+   "title": "Realme C35",
+   "description": "The Realme C35 is a budget-friendly smartphone with a focus on providing essential features for everyday use. It offers a reliable performance and user-friendly experience.",
+   "category": "smartphones",
+   "price": 149.99,
+   "rating": 4.2,
+   "stock": 48,
+   "brand": "Realme",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-05-21T12:05:19.478Z",
+    "updatedAt": "2025-09-26T01:44:00.676Z",
+    "barcode": "7825844344364",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 129,
+   "title": "Realme X",
+   "description": "The Realme X is a mid-range smartphone known for its sleek design and impressive display. It offers a good balance of performance and camera capabilities for users seeking a quality device.",
+   "category": "smartphones",
+   "price": 299.99,
+   "rating": 3.7,
+   "stock": 12,
+   "brand": "Realme",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-03-01T23:49:55.634Z",
+    "updatedAt": "2026-05-07T13:09:35.785Z",
+    "barcode": "4948452391831",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 130,
+   "title": "Realme XT",
+   "description": "The Realme XT is a feature-rich smartphone with a focus on camera technology. It comes equipped with advanced camera sensors, delivering high-quality photos and videos for photography enthusiasts.",
+   "category": "smartphones",
+   "price": 349.99,
+   "rating": 4.58,
+   "stock": 80,
+   "brand": "Realme",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-06-20T07:48:31.169Z",
+    "updatedAt": "2026-06-27T06:16:46.496Z",
+    "barcode": "6151817227632",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "realme"
+   ]
+  },
+  {
+   "id": 131,
+   "title": "Samsung Galaxy S7",
+   "description": "The Samsung Galaxy S7 is a flagship smartphone known for its sleek design and advanced features. It features a high-resolution display, powerful camera, and robust performance.",
+   "category": "smartphones",
+   "price": 299.99,
+   "rating": 3.3,
+   "stock": 67,
+   "brand": "Samsung",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-01-13T18:20:43.529Z",
+    "updatedAt": "2026-03-31T21:38:40.059Z",
+    "barcode": "7557912146622",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 132,
+   "title": "Samsung Galaxy S8",
+   "description": "The Samsung Galaxy S8 is a premium smartphone with an Infinity Display, offering a stunning visual experience. It boasts advanced camera capabilities and cutting-edge technology.",
+   "category": "smartphones",
+   "price": 499.99,
+   "rating": 4.4,
+   "stock": 0,
+   "brand": "Samsung",
+   "availabilityStatus": "Out of Stock",
+   "meta": {
+    "createdAt": "2025-07-07T14:30:52.828Z",
+    "updatedAt": "2026-05-27T11:09:22.915Z",
+    "barcode": "5995499013336",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 133,
+   "title": "Samsung Galaxy S10",
+   "description": "The Samsung Galaxy S10 is a flagship device featuring a dynamic AMOLED display, versatile camera system, and powerful performance. It represents innovation and excellence in smartphone technology.",
+   "category": "smartphones",
+   "price": 699.99,
+   "rating": 3.06,
+   "stock": 19,
+   "brand": "Samsung",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-03-18T09:55:12.027Z",
+    "updatedAt": "2025-09-15T00:09:54.152Z",
+    "barcode": "4676898229465",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "samsung galaxy"
+   ]
+  },
+  {
+   "id": 134,
+   "title": "Vivo S1",
+   "description": "The Vivo S1 is a stylish and mid-range smartphone offering a blend of design and performance. It features a vibrant display, capable camera system, and reliable functionality.",
+   "category": "smartphones",
+   "price": 249.99,
+   "rating": 3.5,
+   "stock": 50,
+   "brand": "Vivo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-04-30T19:23:10.975Z",
+    "updatedAt": "2026-08-16T11:19:58.996Z",
+    "barcode": "8575699153333",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  },
+  {
+   "id": 135,
+   "title": "Vivo V9",
+   "description": "The Vivo V9 is a smartphone known for its sleek design and emphasis on capturing high-quality selfies. It features a notch display, dual-camera setup, and a modern design.",
+   "category": "smartphones",
+   "price": 299.99,
+   "rating": 3.6,
+   "stock": 82,
+   "brand": "Vivo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-02-10T13:42:59.493Z",
+    "updatedAt": "2026-04-23T02:30:33.658Z",
+    "barcode": "4295398764784",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  },
+  {
+   "id": 136,
+   "title": "Vivo X21",
+   "description": "The Vivo X21 is a premium smartphone with a focus on cutting-edge technology. It features an in-display fingerprint sensor, a high-resolution display, and advanced camera capabilities.",
+   "category": "smartphones",
+   "price": 499.99,
+   "rating": 4.26,
+   "stock": 7,
+   "brand": "Vivo",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-05-14T08:33:30.555Z",
+    "updatedAt": "2025-07-17T03:45:59.780Z",
+    "barcode": "9944308291810",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "smartphones",
+    "vivo"
+   ]
+  },
+  {
+   "id": 159,
+   "title": "iPad Mini 2021 Starlight",
+   "description": "The iPad Mini 2021 in Starlight is a compact and powerful tablet from Apple. Featuring a stunning Retina display, powerful A-series chip, and a sleek design, it offers a premium tablet experience.",
+   "category": "tablets",
+   "price": 499.99,
+   "rating": 3.18,
+   "stock": 47,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-04-08T05:30:46.521Z",
+    "updatedAt": "2025-05-04T09:30:42.214Z",
+    "barcode": "6267995330420",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "tablets"
+   ]
+  },
+  {
+   "id": 160,
+   "title": "Samsung Galaxy Tab S8 Plus Grey",
+   "description": "The Samsung Galaxy Tab S8 Plus in Grey is a high-performance Android tablet by Samsung. With a large AMOLED display, powerful processor, and S Pen support, it's ideal for productivity and entertainment.",
+   "category": "tablets",
+   "price": 599.99,
+   "rating": 4.68,
+   "stock": 62,
+   "brand": "Samsung",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2024-11-25T14:12:22.817Z",
+    "updatedAt": "2025-12-12T15:26:47.091Z",
+    "barcode": "5021907981204",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "tablets"
+   ]
+  },
+  {
+   "id": 161,
+   "title": "Samsung Galaxy Tab White",
+   "description": "The Samsung Galaxy Tab in White is a sleek and versatile Android tablet. With a vibrant display, long-lasting battery, and a range of features, it offers a great user experience for various tasks.",
+   "category": "tablets",
+   "price": 349.99,
+   "rating": 3.72,
+   "stock": 92,
+   "brand": "Samsung",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-10-03T06:38:53.710Z",
+    "updatedAt": "2025-12-14T00:44:39.370Z",
+    "barcode": "3477850755498",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "tablets"
+   ]
+  },
+  {
+   "id": 99,
+   "title": "Amazon Echo Plus",
+   "description": "The Amazon Echo Plus is a smart speaker with built-in Alexa voice control. It features premium sound quality and serves as a hub for controlling smart home devices.",
+   "category": "mobile-accessories",
+   "price": 99.99,
+   "rating": 4.99,
+   "stock": 61,
+   "brand": "Amazon",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-07-15T21:49:36.407Z",
+    "updatedAt": "2026-02-23T20:47:50.249Z",
+    "barcode": "2256117192038",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "smart speakers"
+   ]
+  },
+  {
+   "id": 100,
+   "title": "Apple Airpods",
+   "description": "The Apple Airpods offer a seamless wireless audio experience. With easy pairing, high-quality sound, and Siri integration, they are perfect for on-the-go listening.",
+   "category": "mobile-accessories",
+   "price": 129.99,
+   "rating": 4.15,
+   "stock": 67,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-04-25T02:22:32.254Z",
+    "updatedAt": "2026-06-19T06:19:34.587Z",
+    "barcode": "1104115683955",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "wireless earphones"
+   ]
+  },
+  {
+   "id": 101,
+   "title": "Apple AirPods Max Silver",
+   "description": "The Apple AirPods Max in Silver are premium over-ear headphones with high-fidelity audio, adaptive EQ, and active noise cancellation. Experience immersive sound in style.",
+   "category": "mobile-accessories",
+   "price": 549.99,
+   "rating": 3.47,
+   "stock": 59,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-04-30T05:48:38.966Z",
+    "updatedAt": "2026-02-26T10:53:58.445Z",
+    "barcode": "4062176053732",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "over-ear headphones"
+   ]
+  },
+  {
+   "id": 102,
+   "title": "Apple Airpower Wireless Charger",
+   "description": "The Apple AirPower Wireless Charger provides a convenient way to charge your compatible Apple devices wirelessly. Simply place your devices on the charging mat for effortless charging.",
+   "category": "mobile-accessories",
+   "price": 79.99,
+   "rating": 3.68,
+   "stock": 1,
+   "brand": "Apple",
+   "availabilityStatus": "Low Stock",
+   "meta": {
+    "createdAt": "2026-07-03T04:26:29.637Z",
+    "updatedAt": "2026-08-02T19:34:22.498Z",
+    "barcode": "3323662242939",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "wireless chargers"
+   ]
+  },
+  {
+   "id": 103,
+   "title": "Apple HomePod Mini Cosmic Grey",
+   "description": "The Apple HomePod Mini in Cosmic Grey is a compact smart speaker that delivers impressive audio and integrates seamlessly with the Apple ecosystem for a smart home experience.",
+   "category": "mobile-accessories",
+   "price": 99.99,
+   "rating": 4.62,
+   "stock": 27,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-08-30T05:03:41.643Z",
+    "updatedAt": "2026-08-30T22:35:39.055Z",
+    "barcode": "6135642608024",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "smart speakers"
+   ]
+  },
+  {
+   "id": 104,
+   "title": "Apple iPhone Charger",
+   "description": "The Apple iPhone Charger is a high-quality charger designed for fast and efficient charging of your iPhone. Ensure your device stays powered up and ready to go.",
+   "category": "mobile-accessories",
+   "price": 19.99,
+   "rating": 4.15,
+   "stock": 31,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-08-18T18:08:42.395Z",
+    "updatedAt": "2026-07-16T18:55:42.348Z",
+    "barcode": "0879776541417",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "chargers"
+   ]
+  },
+  {
+   "id": 105,
+   "title": "Apple MagSafe Battery Pack",
+   "description": "The Apple MagSafe Battery Pack is a portable and convenient way to add extra battery life to your MagSafe-compatible iPhone. Attach it magnetically for a secure connection.",
+   "category": "mobile-accessories",
+   "price": 99.99,
+   "rating": 3.62,
+   "stock": 1,
+   "brand": "Apple",
+   "availabilityStatus": "Low Stock",
+   "meta": {
+    "createdAt": "2025-05-31T16:10:07.856Z",
+    "updatedAt": "2026-01-04T10:13:57.872Z",
+    "barcode": "5157424897794",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "power banks"
+   ]
+  },
+  {
+   "id": 106,
+   "title": "Apple Watch Series 4 Gold",
+   "description": "The Apple Watch Series 4 in Gold is a stylish and advanced smartwatch with features like heart rate monitoring, fitness tracking, and a beautiful Retina display.",
+   "category": "mobile-accessories",
+   "price": 349.99,
+   "rating": 2.74,
+   "stock": 33,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-08-16T21:47:45.110Z",
+    "updatedAt": "2026-06-23T09:55:05.261Z",
+    "barcode": "3921248718888",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "smartwatches"
+   ]
+  },
+  {
+   "id": 107,
+   "title": "Beats Flex Wireless Earphones",
+   "description": "The Beats Flex Wireless Earphones offer a comfortable and versatile audio experience. With magnetic earbuds and up to 12 hours of battery life, they are ideal for everyday use.",
+   "category": "mobile-accessories",
+   "price": 49.99,
+   "rating": 4.24,
+   "stock": 50,
+   "brand": "Beats",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-01-04T20:02:18.953Z",
+    "updatedAt": "2026-07-29T09:05:40.201Z",
+    "barcode": "1741271692174",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "wireless earphones"
+   ]
+  },
+  {
+   "id": 108,
+   "title": "iPhone 12 Silicone Case with MagSafe Plum",
+   "description": "The iPhone 12 Silicone Case with MagSafe in Plum is a stylish and protective case designed for the iPhone 12. It features MagSafe technology for easy attachment of accessories.",
+   "category": "mobile-accessories",
+   "price": 29.99,
+   "rating": 3.62,
+   "stock": 69,
+   "brand": "Apple",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2025-03-10T13:10:55.972Z",
+    "updatedAt": "2026-02-09T19:15:42.906Z",
+    "barcode": "8156838251449",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "phone accessories"
+   ]
+  },
+  {
+   "id": 109,
+   "title": "Monopod",
+   "description": "The Monopod is a versatile camera accessory for stable and adjustable shooting. Perfect for capturing selfies, group photos, and videos with ease.",
+   "category": "mobile-accessories",
+   "price": 19.99,
+   "rating": 4.43,
+   "stock": 48,
+   "brand": "TechGear",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-08-29T19:10:05.237Z",
+    "updatedAt": "2026-08-30T10:37:29.457Z",
+    "barcode": "2915346477518",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "camera accessories"
+   ]
+  },
+  {
+   "id": 110,
+   "title": "Selfie Lamp with iPhone",
+   "description": "The Selfie Lamp with iPhone is a portable and adjustable LED light designed to enhance your selfies and video calls. Attach it to your iPhone for well-lit photos.",
+   "category": "mobile-accessories",
+   "price": 14.99,
+   "rating": 3.55,
+   "stock": 58,
+   "brand": "GadgetMaster",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-06-15T22:22:09.910Z",
+    "updatedAt": "2026-06-26T06:36:37.699Z",
+    "barcode": "4372781189895",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "selfie accessories"
+   ]
+  },
+  {
+   "id": 111,
+   "title": "Selfie Stick Monopod",
+   "description": "The Selfie Stick Monopod is a extendable and foldable device for capturing the perfect selfie or group photo. Compatible with smartphones and cameras.",
+   "category": "mobile-accessories",
+   "price": 12.99,
+   "rating": 3.88,
+   "stock": 11,
+   "brand": "SnapTech",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2026-05-10T20:48:35.479Z",
+    "updatedAt": "2026-08-03T07:55:17.267Z",
+    "barcode": "7063982050226",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "selfie accessories"
+   ]
+  },
+  {
+   "id": 112,
+   "title": "TV Studio Camera Pedestal",
+   "description": "The TV Studio Camera Pedestal is a professional-grade camera support system for smooth and precise camera movements in a studio setting. Ideal for broadcast and production.",
+   "category": "mobile-accessories",
+   "price": 499.99,
+   "rating": 2.78,
+   "stock": 15,
+   "brand": "ProVision",
+   "availabilityStatus": "In Stock",
+   "meta": {
+    "createdAt": "2024-11-01T03:41:41.622Z",
+    "updatedAt": "2026-06-23T04:01:53.657Z",
+    "barcode": "1488782082307",
+    "qrCode": "https://cdn.dummyjson.com/public/qr-code.png"
+   },
+   "tags": [
+    "electronics",
+    "camera accessories"
+   ]
+  }
+ ]
+}
