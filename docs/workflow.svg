@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1180 300" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5d6573"/>
+    </marker>
+    <style>
+      .box{fill:#ffffff;stroke:#c9ced8;stroke-width:1.2;rx:10}
+      .ai{fill:#e8eefc;stroke:#2f5bd3}
+      .tool{fill:#e4f4ec;stroke:#1f7a4d}
+      .t{fill:#16191f;font-weight:600}
+      .s{fill:#5d6573;font-size:11px}
+      .l{stroke:#5d6573;stroke-width:1.4;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1180" height="300" fill="#f6f7f9"/>
+  <!-- row of stages -->
+  <rect class="box" x="20" y="40" width="130" height="70"/>
+  <text class="t" x="85" y="68" text-anchor="middle">User request</text>
+  <text class="s" x="85" y="86" text-anchor="middle">Arabic / English</text>
+
+  <rect class="box ai" x="180" y="40" width="140" height="70"/>
+  <text class="t" x="250" y="68" text-anchor="middle">Intent extraction</text>
+  <text class="s" x="250" y="86" text-anchor="middle">LLM → validated JSON</text>
+
+  <rect class="box ai" x="350" y="40" width="130" height="70"/>
+  <text class="t" x="415" y="68" text-anchor="middle">Agent plan</text>
+  <text class="s" x="415" y="86" text-anchor="middle">LLM + policy guard</text>
+
+  <rect class="box tool" x="510" y="40" width="150" height="70"/>
+  <text class="t" x="585" y="68" text-anchor="middle">Search tools</text>
+  <text class="s" x="585" y="86" text-anchor="middle">validated · timeout · retry</text>
+
+  <rect class="box" x="690" y="40" width="140" height="70"/>
+  <text class="t" x="760" y="68" text-anchor="middle">Normalize &amp; rank</text>
+  <text class="s" x="760" y="86" text-anchor="middle">dedupe · flags · weights</text>
+
+  <rect class="box ai" x="860" y="40" width="150" height="70"/>
+  <text class="t" x="935" y="62" text-anchor="middle">Evidence-backed</text>
+  <text class="t" x="935" y="78" text-anchor="middle">recommendation</text>
+  <text class="s" x="935" y="96" text-anchor="middle">grounding check</text>
+
+  <rect class="box" x="1040" y="40" width="120" height="70"/>
+  <text class="t" x="1100" y="68" text-anchor="middle">Dashboard</text>
+  <text class="s" x="1100" y="86" text-anchor="middle">trace · JSON/CSV</text>
+
+  <path class="l" d="M150 75 H178"/>
+  <path class="l" d="M320 75 H348"/>
+  <path class="l" d="M480 75 H508"/>
+  <path class="l" d="M660 75 H688"/>
+  <path class="l" d="M830 75 H858"/>
+  <path class="l" d="M1010 75 H1038"/>
+
+  <!-- tools -->
+  <rect class="box tool" x="430" y="170" width="140" height="48"/>
+  <text class="t" x="500" y="192" text-anchor="middle">search_catalog</text>
+  <text class="s" x="500" y="208" text-anchor="middle">seeded SQLite catalog</text>
+  <rect class="box tool" x="580" y="170" width="170" height="48"/>
+  <text class="t" x="665" y="192" text-anchor="middle">search_external_products</text>
+  <text class="s" x="665" y="208" text-anchor="middle">DummyJSON (live API)</text>
+  <rect class="box tool" x="430" y="228" width="140" height="48"/>
+  <text class="t" x="500" y="250" text-anchor="middle">convert_currency</text>
+  <text class="s" x="500" y="266" text-anchor="middle">Frankfurter/ECB + pegs</text>
+  <rect class="box tool" x="580" y="228" width="170" height="48"/>
+  <text class="t" x="665" y="250" text-anchor="middle">compare_products</text>
+  <text class="s" x="665" y="266" text-anchor="middle">spec / price matrix</text>
+  <path class="l" d="M585 110 V166"/>
+
+  <!-- replan loop -->
+  <path class="l" d="M560 40 C560 10, 440 10, 425 38"/>
+  <text class="s" x="492" y="16" text-anchor="middle">re-plan if empty / failed (bounded)</text>
+
+  <!-- storage -->
+  <rect class="box" x="860" y="190" width="300" height="70"/>
+  <text class="t" x="1010" y="216" text-anchor="middle">SQLite: searches · agent_steps · tool_results</text>
+  <text class="t" x="1010" y="234" text-anchor="middle">result_products · recommendations · llm_calls</text>
+  <text class="s" x="1010" y="250" text-anchor="middle">every step persisted for history, trace and audit</text>
+  <path class="l" d="M935 110 V186"/>
+</svg>
