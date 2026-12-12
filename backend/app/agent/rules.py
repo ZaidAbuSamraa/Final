@@ -38,6 +38,11 @@ BRANDS = {
     "xiaomi": "Xiaomi", "شاومي": "Xiaomi", "huawei": "Huawei", "هواوي": "Huawei", "google": "Google",
     "oneplus": "OnePlus", "lg": "LG", "microsoft": "Microsoft", "jbl": "JBL", "anker": "Anker",
     "garmin": "Garmin", "canon": "Canon", "nikon": "Nikon", "realme": "Realme", "oppo": "Oppo",
+    # product lines that imply the brand
+    "iphone": "Apple", "ايفون": "Apple", "آيفون": "Apple", "macbook": "Apple", "ماك بوك": "Apple",
+    "ipad": "Apple", "ايباد": "Apple", "آيباد": "Apple", "airpods": "Apple", "ايربودز": "Apple",
+    "galaxy": "Samsung", "جالاكسي": "Samsung", "جلاكسي": "Samsung", "pixel": "Google", "thinkpad": "Lenovo",
+    "ideapad": "Lenovo", "redmi": "Xiaomi", "ريدمي": "Xiaomi",
 }
 
 CURRENCY_TERMS: list[tuple[str, tuple[str, ...]]] = [
@@ -162,6 +167,11 @@ def extract_budget(text: str) -> tuple[float | None, float | None, bool]:
     if re.search(r"(around|about|approx|roughly|~|حوالي|حوالى|تقريبا|تقريباً|بحدود|في حدود)", t):
         v = nums[0]
         return round(v * 0.9, 2), round(v * 1.1, 2), True
+    # prefer the number that directly follows a ceiling word ("... at $1. I want one under $700" -> 700)
+    ceiling = re.search(rf"(under|below|less than|max(?:imum)?|up to|within|no more than|تحت|أقل من|اقل من|"
+                        rf"لا يزيد عن|ما يزيد عن|لحد|حتى)\s*(of\s*)?[$€£₪]?\s*{_NUM}", t)
+    if ceiling:
+        return None, _to_number(ceiling.group(3), ceiling.group(4)), False
     if re.search(r"(over|above|more than|at least|min(imum)?|فوق|أكثر من|اكثر من|على الأقل)", t) and not re.search(
         r"(under|below|less than|max|تحت|أقل|اقل)", t
     ):

@@ -23,3 +23,5 @@ next-env.d.ts
 Thumbs.db
 .idea/
 .vscode/
+.claude/
+backend/eval/results/*.json
