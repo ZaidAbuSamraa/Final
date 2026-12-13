@@ -30,6 +30,7 @@ def _isolated_db(tmp_path):
     seed(reset=True)
     from app.agent.tools.fx import FxService
     FxService._shared_cache.clear()
+    FxService._locks.clear()
     from app.security import rate_limiter
     rate_limiter.reset()
     get_settings.cache_clear()

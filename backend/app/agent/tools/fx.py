@@ -1,6 +1,7 @@
 """Currency conversion: live ECB reference rates (Frankfurter API) + official USD pegs."""
 from __future__ import annotations
 
+import asyncio
 import time
 from typing import Any
 
@@ -24,18 +25,34 @@ class FxService:
     """Caches USD->X rates for an hour; one HTTP call covers every live currency."""
 
     _shared_cache: dict[str, Any] = {}
+    # One in-flight fetch per event loop and endpoint: concurrent tools (search_catalog and
+    # convert_currency run in parallel) wait for the same request instead of each sending one.
+    _locks: dict[tuple[int, str], asyncio.Lock] = {}
 
     def __init__(self, http: httpx.AsyncClient, base_url: str, *, fail: bool = False):
         self.http = http
         self.base_url = base_url.rstrip("/")
         self.fail = fail
 
-    async def _live_rates(self) -> tuple[dict[str, float], str]:
+    def _cached(self) -> tuple[dict[str, float], str] | None:
         cached = self._shared_cache.get(self.base_url)
-        if cached and time.time() - cached["fetched"] < _CACHE_TTL_S and not self.fail:
+        if cached and time.time() - cached["fetched"] < _CACHE_TTL_S:
             return cached["rates"], cached["date"]
+        return None
+
+    async def _live_rates(self) -> tuple[dict[str, float], str]:
         if self.fail:
             raise FxUnavailable("exchange-rate API unavailable (simulated failure)", retryable=True)
+        if (hit := self._cached()) is not None:
+            return hit
+        key = (id(asyncio.get_running_loop()), self.base_url)
+        lock = self._locks.setdefault(key, asyncio.Lock())
+        async with lock:
+            if (hit := self._cached()) is not None:  # filled while we waited
+                return hit
+            return await self._fetch()
+
+    async def _fetch(self) -> tuple[dict[str, float], str]:
         try:
             resp = await self.http.get(
                 f"{self.base_url}/latest", params={"from": "USD", "to": ",".join(LIVE_CURRENCIES)},

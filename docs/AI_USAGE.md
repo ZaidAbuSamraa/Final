@@ -66,7 +66,7 @@ no model at all (the labelled deterministic fallback).
 
 The working rules allow AI coding assistants, as long as the trainee understands and can modify every component.
 This project was developed with help from **Claude Code** (Anthropic). It drafted code, tests and documentation,
-which were then run, tested (97 automated tests, a 14-query evaluation) and reviewed. Before the live review,
+which were then run, tested (98 automated tests, a 14-query evaluation) and reviewed. Before the live review,
 the trainee should walk through each module, in particular `agent/runner.py`, `agent/ranking.py`,
 `agent/recommend.py` and `agent/tools/base.py`, and practise small modifications, for example changing a ranking
 weight, adding a currency peg, or adding a tool to the registry.

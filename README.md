@@ -38,7 +38,7 @@ A shopper or purchasing officer describes what they need in **Arabic or English*
 - **Backend:** Python 3.12+ · FastAPI · SQLAlchemy 2 · SQLite (any SQLAlchemy URL, e.g. PostgreSQL) · httpx
 - **AI:** Claude through the official `anthropic` SDK with structured outputs, **or** any OpenAI-compatible endpoint: Google Gemini (free tier), Groq, or a local **Ollama** model. Switch with one env var.
 - **Frontend:** Next.js 16 (App Router) · React 19 · TypeScript. A server-side proxy keeps the API key out of the browser.
-- **Tests:** pytest · respx (recorded HTTP fixtures) · scripted LLM. 97 tests, no network needed.
+- **Tests:** pytest · respx (recorded HTTP fixtures) · scripted LLM. 98 tests, no network needed.
 
 ## Quick start
 
@@ -86,7 +86,7 @@ labels the result so it is never presented as AI output.
 
 ```bash
 cd backend
-pytest -q                         # 97 tests, offline (recorded API fixtures + scripted LLM)
+pytest -q                         # 98 tests, offline (recorded API fixtures + scripted LLM)
 python -m eval.run_eval           # 14 documented AR/EN queries with the configured LLM (live APIs)
 python -m eval.run_eval --no-llm  # rule-based baseline
 python -m scripts.smoke "بدي جوال سامسونج بحدود ٥٠٠ دولار"   # print a full agent run in the terminal
@@ -131,7 +131,7 @@ backend/
       tools/           registry (allowlist, validation, timeout, retries) and the four tools
   data/seed_catalog.json   42 synthetic products (mixed currencies, stale/missing/duplicate cases)
   eval/                evaluation queries + runner
-  tests/               97 pytest tests + recorded DummyJSON fixtures
+  tests/               98 pytest tests + recorded DummyJSON fixtures
 frontend/              Next.js dashboard
 docs/                  architecture, API, testing, evaluation, AI usage, demo script
 ```

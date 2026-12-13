@@ -38,7 +38,7 @@ guarded tool registry) → SQLite, plus DummyJSON, Frankfurter and the LLM provi
 | 3 | Tools + registry (allowlist, validation, timeout, retries) | done |
 | 4 | Agent loop: intent, plan, guard, execute, re-plan, normalize, rank, compare, recommend + grounding | done |
 | 5 | REST API, persistence, export, auth, rate limiting | done |
-| 6 | Test suite (offline, recorded fixtures) | done (97 tests) |
+| 6 | Test suite (offline, recorded fixtures) | done (98 tests) |
 | 7 | Dashboard (search, results, comparison, trace, history, metrics) | done |
 | 8 | Evaluation set + runner | done: baseline and LLM run (Groq `openai/gpt-oss-120b`) |
 | 9 | Documentation, demo script | done |
