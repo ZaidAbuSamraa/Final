@@ -14,6 +14,13 @@ from .base import LLMError, LLMNotConfigured, LLMProvider, LLMResult, parse_json
 from .pricing import LOCAL_PROVIDER_HINTS
 
 
+def _retry_after(value: str | None) -> float | None:
+    try:
+        return max(0.0, float(value)) if value else None
+    except ValueError:  # HTTP-date form is not used by these providers
+        return None
+
+
 @dataclass
 class OpenAICompatibleProvider(LLMProvider):
     base_url: str = ""
@@ -77,7 +84,8 @@ class OpenAICompatibleProvider(LLMProvider):
         if resp.status_code in (401, 403):
             raise LLMError("authentication failed", retryable=False, latency_ms=latency_ms)
         if resp.status_code == 429:
-            raise LLMError("rate limited by provider", retryable=True, latency_ms=latency_ms)
+            raise LLMError("rate limited by provider", retryable=True, latency_ms=latency_ms,
+                           retry_after_s=_retry_after(resp.headers.get("retry-after")))
         if resp.status_code >= 500:
             raise LLMError(f"provider error {resp.status_code}", retryable=True, latency_ms=latency_ms)
         if resp.status_code >= 400:

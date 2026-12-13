@@ -12,7 +12,8 @@ from typing import Any
 
 from .schemas import CATEGORIES, SUPPORTED_CURRENCIES
 
-TOOL_NAMES = ("search_catalog", "search_external_products", "convert_currency", "compare_products")
+# Tools the planner may schedule. compare_products is run by the agent itself after ranking.
+PLANNABLE_TOOLS = ("search_catalog", "search_external_products", "convert_currency")
 CANONICAL_SPECS = (
     "ram_gb", "storage_gb", "screen_inches", "refresh_hz", "battery_mah", "battery_hours",
     "camera_mp", "weight_kg", "cpu", "gpu", "os", "resolution", "noise_cancelling", "connectivity",
@@ -58,7 +59,7 @@ INTENT_SCHEMA = _obj({
 PLAN_SCHEMA = _obj({
     "rationale": {"type": "string"},
     "steps": {"type": "array", "items": _obj({
-        "tool": {"type": "string", "enum": list(TOOL_NAMES)},
+        "tool": {"type": "string", "enum": list(PLANNABLE_TOOLS)},
         "purpose": {"type": "string"},
         "arguments": _obj({
             "query": _nullable({"type": "string"}),
@@ -113,7 +114,7 @@ class PromptTemplate:
 
 INTENT_PROMPT = PromptTemplate(
     name="intent_extraction",
-    version="v1",
+    version="v2",
     schema=INTENT_SCHEMA,
     system=f"""You convert a shopper's product request (Arabic, English or mixed) into a structured search request.
 
@@ -121,7 +122,8 @@ Rules:
 - language: "ar" if mainly Arabic, "en" if mainly English, "mixed" otherwise.
 - category: one of {", ".join(CATEGORIES)}; null if the user did not say what product they want.
 - keywords: 1-5 short ENGLISH search terms (translate Arabic), e.g. ["gaming laptop"]. Do not include budget words.
-- brands: only brands the user explicitly asked for.
+- brands: brands the user asked for, including a brand implied by a product line
+  (iPhone/ايفون -> Apple, Galaxy/جالكسي -> Samsung, Pixel -> Google, ThinkPad/IdeaPad -> Lenovo, AirPods -> Apple).
 - Budget: copy the numbers the user wrote; convert Arabic-Indic digits (٠-٩) to normal digits. "under/below/max/تحت/أقل من" -> budget_max.
   "around/about/حوالي/بحدود" -> budget_max = value * 1.1, budget_min = value * 0.9, budget_is_approximate = true.
   Words like "cheap", "not expensive", "رخيص", "مش غالي" without a number -> leave budget null and add an ambiguity.
@@ -129,6 +131,7 @@ Rules:
   If a budget number has no currency, set currency null and add the ambiguity "budget currency not specified".
 - specs: canonical names {", ".join(CANONICAL_SPECS)}; numeric values without units (16GB RAM -> ram_gb >= 16; 1TB -> storage_gb >= 1024;
   15.6 inch -> screen_inches >= 15.6; 120Hz -> refresh_hz >= 120). Use "=" or "contains" for text specs (cpu contains "i7").
+  Required features are specs too, not keywords: noise cancelling / ANC / عزل ضوضاء -> noise_cancelling = "yes".
 - must_be_in_stock: true only if the user asks for available/in-stock items.
 - needs_clarification: true ONLY when the product type cannot be determined at all (no category and no usable keywords) or
   the request is not about buying a product. Then write clarification_question in the user's language.
@@ -140,7 +143,7 @@ Rules:
 
 PLAN_PROMPT = PromptTemplate(
     name="agent_plan",
-    version="v1",
+    version="v2",
     schema=PLAN_SCHEMA,
     system=f"""You are the planning module of a product-research agent. You decide which tools to call.
 
@@ -148,7 +151,7 @@ Available tools (read-only; you cannot call anything else):
 - search_catalog(query, category, max_price, currency, brand, limit): internal seeded catalog (prices in mixed currencies).
 - search_external_products(query, category, limit): live external product API (DummyJSON, prices in USD).
 - convert_currency(amount, from_currency, to_currency): live exchange rates (Frankfurter/ECB + official pegs).
-- compare_products(product_keys): builds a side-by-side spec/price comparison of already-retrieved products.
+(Comparison of the retrieved products is done automatically by the agent after ranking; do not plan it.)
 
 Planning rules:
 - Search BOTH sources for the user's product. Use short English queries (1-3 words, e.g. "laptop", "wireless headphones").
@@ -175,7 +178,7 @@ Remaining step budget: {remaining_steps}. Mode: {mode}.""",
 
 RECOMMENDATION_PROMPT = PromptTemplate(
     name="recommendation",
-    version="v1",
+    version="v2",
     schema=RECOMMENDATION_SCHEMA,
     system=f"""You write an evidence-backed purchase recommendation from ranked product data.
 
@@ -183,6 +186,7 @@ Hard rules:
 - Use ONLY facts present in the provided product data. Never invent or estimate prices, availability, specs or ratings.
 - Refer to products by their exact product_key. recommended_product_key must be one of the provided keys (or null if none fits).
 - Prefer the highest-ranked product unless the data clearly justifies another choice; explain the trade-offs.
+- Never recommend an out_of_stock product while an in_stock or low_stock product is in the data.
 - Every reason must list the product_keys it is based on in evidence_product_keys.
 - If a price is missing, stale or conflicting between sources, or a spec is unknown, say so in caveats.
 - When you mention a price, copy it exactly from price_converted/target_currency (or price/currency) of that product.

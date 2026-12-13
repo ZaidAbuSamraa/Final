@@ -204,14 +204,9 @@ class ProductResearchAgent:
                 executed.add(sig)
                 tool_steps += 1
                 runnable.append(st)
-            # independent tool calls run concurrently; compare runs last because it reads the pool
-            first = [st for st in runnable if st.tool != "compare_products"]
-            later = [st for st in runnable if st.tool == "compare_products"]
-            outcomes = await asyncio.gather(*(self.registry.execute(st.tool, st.arguments, ctx) for st in first))
-            for st, outcome in zip(first, outcomes):
-                await self._record_outcome(run, ctx, st, outcome, origin, observations, norm_warnings)
-            for st in later:
-                outcome = await self.registry.execute(st.tool, st.arguments, ctx)
+            # independent tool calls run concurrently (compare_products is never planned; see _plan)
+            outcomes = await asyncio.gather(*(self.registry.execute(st.tool, st.arguments, ctx) for st in runnable))
+            for st, outcome in zip(runnable, outcomes):
                 await self._record_outcome(run, ctx, st, outcome, origin, observations, norm_warnings)
 
         # 3) Plan.
@@ -327,9 +322,17 @@ class ProductResearchAgent:
                      "remaining_steps": remaining, "mode": mode, "max_steps": self.settings.agent_max_steps},
                     PlanOutput, purpose=kind, recorder=run.recorder, max_tokens=1500, fail=llm_fail,
                 )
-                plan.steps = plan.steps[:remaining]
                 run.step(kind, f"llm_{kind}", "ok", started=t0, input={"mode": mode, "remaining_steps": remaining},
                          output=plan.model_dump())
+                # Guard: comparison runs after ranking (step 9) on the ranked pool; a planned compare
+                # would run before or alongside the searches and see no products.
+                premature = [st for st in plan.steps if st.tool == "compare_products"]
+                if premature:
+                    plan.steps = [st for st in plan.steps if st.tool != "compare_products"]
+                    run.step("guard", "drop_planned_step:compare_products", "skipped",
+                             input={"planned": len(premature)},
+                             error="compare_products runs automatically after ranking")
+                plan.steps = plan.steps[:remaining]
                 return plan, None
             except LLMError as exc:
                 err = str(exc)

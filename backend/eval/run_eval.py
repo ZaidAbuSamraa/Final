@@ -3,6 +3,7 @@
 Usage (from backend/):
     python -m eval.run_eval                 # uses the LLM configured in .env, live external APIs
     python -m eval.run_eval --no-llm        # rule-based fallback only (baseline)
+    python -m eval.run_eval --pace-s 45     # pause between queries (free tiers with tokens-per-minute limits)
 
 Metrics
 - intent accuracy:   share of ground-truth fields (category, currency, budget, brands, specs, status) extracted correctly
@@ -94,7 +95,7 @@ def intent_checks(run: AgentRun, exp: dict) -> dict[str, bool]:
     return checks
 
 
-async def evaluate(no_llm: bool) -> dict:
+async def evaluate(no_llm: bool, pace_s: float = 0.0) -> dict:
     db.init_db()
     s = get_settings()
     provider = None if no_llm else build_provider(s)
@@ -102,7 +103,9 @@ async def evaluate(no_llm: bool) -> dict:
     mode = "rule-based fallback (no LLM)" if agent.provider is None else f"{agent.provider.provider_name} / {agent.provider.model}"
     queries = json.loads((ROOT / "queries.json").read_text(encoding="utf-8"))["queries"]
     rows = []
-    for q in queries:
+    for i, q in enumerate(queries):
+        if i and pace_s > 0 and agent.provider is not None:
+            await asyncio.sleep(pace_s)
         run = await agent.run(SearchCreate(query=q["query"]))
         exp = q["expect"]
         checks = intent_checks(run, exp)
@@ -131,6 +134,10 @@ async def evaluate(no_llm: bool) -> dict:
             "llm_calls": len(run.recorder.records), "tokens": run.recorder.totals["input_tokens"] + run.recorder.totals["output_tokens"],
             "cost_usd": run.recorder.totals["estimated_cost_usd"], "duration_ms": run.duration_ms,
             "warnings": run.warnings,
+            # any LLM stage (intent, plan, recommendation) that fell back to its deterministic path
+            "llm_fallbacks": [w for w in run.warnings if "LLM" in w],
+            # brands/specs the model missed and the rule parser filled in (intent cross-check)
+            "rule_filled": [a for a in (run.request.assumptions if run.request else []) if "rule parser" in a],
         })
         print(f"{q['id']} {run.status:24s} intent={rows[-1]['intent_accuracy']:.2f} "
               f"p@5={'-' if precision is None else f'{precision:.2f}'} recall={'-' if recall is None else f'{recall:.2f}'} "
@@ -155,6 +162,9 @@ async def evaluate(no_llm: bool) -> dict:
         "tokens": sum(r["tokens"] for r in rows),
         "estimated_cost_usd": None if any(c is None for c in costs) else round(sum(costs), 4),
         "avg_duration_ms": round(statistics.mean(r["duration_ms"] for r in rows)),
+        "queries_with_llm_fallback": sum(bool(r["llm_fallbacks"]) for r in rows) if provider else None,
+        "queries_with_rule_filled_intent": sum(bool(r["rule_filled"]) for r in rows) if provider else None,
+        "pace_s": pace_s,
     }
     return {"summary": summary, "rows": rows}
 
@@ -170,6 +180,12 @@ def write_report(result: dict, slug: str) -> Path:
         f"{'n/a' if s['estimated_cost_usd'] is None else '$' + format(s['estimated_cost_usd'], '.4f')} · "
         f"avg {s['avg_duration_ms'] / 1000:.1f}s per query",
         "",
+        *([f"Queries where at least one LLM stage fell back to its deterministic path: "
+           f"{s['queries_with_llm_fallback']} of {s['queries']}.", ""]
+          if s.get("queries_with_llm_fallback") is not None else []),
+        *([f"Queries where the rule parser filled a brand/spec the model missed: "
+           f"{s['queries_with_rule_filled_intent']} of {s['queries']}.", ""]
+          if s.get("queries_with_rule_filled_intent") is not None else []),
         "| Metric | Value |", "|---|---|",
         f"| Status accuracy | {pct(s['status_accuracy'])} |",
         f"| Intent extraction accuracy | {pct(s['intent_accuracy'])} |",
@@ -199,8 +215,9 @@ def write_report(result: dict, slug: str) -> Path:
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-llm", action="store_true", help="evaluate the rule-based fallback only")
+    parser.add_argument("--pace-s", type=float, default=0.0, help="seconds to wait between queries (LLM runs)")
     args = parser.parse_args()
-    res = asyncio.run(evaluate(args.no_llm))
+    res = asyncio.run(evaluate(args.no_llm, args.pace_s))
     slug = "rules_baseline" if args.no_llm or res["summary"]["mode"].startswith("rule") else "llm"
     path = write_report(res, slug)
     print(json.dumps(res["summary"], indent=2))

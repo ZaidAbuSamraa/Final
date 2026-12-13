@@ -23,6 +23,9 @@ from .pricing import estimate_cost_usd
 
 T = TypeVar("T", bound=BaseModel)
 
+# Longest provider Retry-After hint we will honour inside one request before falling back.
+MAX_RETRY_AFTER_S = 15.0
+
 __all__ = [
     "LLMError", "LLMNotConfigured", "LLMProvider", "LLMResult", "MockProvider",
     "CallRecorder", "build_provider", "call_structured",
@@ -135,6 +138,11 @@ async def call_structured(
             last_error = exc
             if not exc.retryable or attempt == max_attempts:
                 break
-            await asyncio.sleep(0.5 * attempt)
+            delay = 0.5 * attempt
+            if exc.retry_after_s is not None:
+                if exc.retry_after_s > MAX_RETRY_AFTER_S:
+                    break  # waiting that long would stall the request; fall back instead
+                delay = max(delay, exc.retry_after_s)
+            await asyncio.sleep(delay)
     assert last_error is not None
     raise last_error if isinstance(last_error, LLMError) else LLMError(str(last_error))

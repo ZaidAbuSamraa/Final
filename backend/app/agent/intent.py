@@ -24,7 +24,10 @@ def _budget_grounded(value: float, numbers: list[float]) -> bool:
 
 
 def cross_check(req: SearchRequest, query: str) -> SearchRequest:
-    """Reject budget numbers that do not appear in the query (the model must not invent a budget)."""
+    """Check the model's request against the query text.
+
+    Budget numbers that do not appear in the query are discarded (the model must not invent a
+    budget); a missing currency, brand or spec that the rule parser finds verbatim is filled in."""
     numbers = rules.standalone_numbers(query)
     for field in ("budget_min", "budget_max"):
         value = getattr(req, field)
@@ -35,6 +38,22 @@ def cross_check(req: SearchRequest, query: str) -> SearchRequest:
         detected = rules.detect_currency(query)
         if detected:
             req.currency = detected
+    # Deterministic safety net: brands and specs the rule parser finds verbatim in the query
+    # (e.g. ايفون -> Apple, عزل ضوضاء -> noise_cancelling) are added if the model missed them.
+    def note(text: str) -> None:
+        if len(req.assumptions) < 8:  # schema limit
+            req.assumptions.append(text)
+
+    if not req.brands:
+        brands = rules.extract_brands(query)[:6]
+        if brands:
+            req.brands = brands
+            note(f"brand {', '.join(brands)} inferred from the query by the rule parser")
+    have = {sp.name for sp in req.specs}
+    for sp in rules.extract_specs(query):
+        if sp.name not in have and len(req.specs) < 8:
+            req.specs.append(sp)
+            note(f"spec {sp.name} {sp.operator} {sp.value} added by the rule parser")
     return req
 
 

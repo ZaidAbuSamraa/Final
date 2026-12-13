@@ -23,10 +23,12 @@ class LLMResult:
 class LLMError(Exception):
     """Raised for any provider failure. `retryable` drives the bounded-retry policy."""
 
-    def __init__(self, message: str, *, retryable: bool = False, latency_ms: int = 0):
+    def __init__(self, message: str, *, retryable: bool = False, latency_ms: int = 0,
+                 retry_after_s: float | None = None):
         super().__init__(message)
         self.retryable = retryable
         self.latency_ms = latency_ms
+        self.retry_after_s = retry_after_s  # provider's Retry-After hint (rate limits), if any
 
 
 class LLMNotConfigured(LLMError):

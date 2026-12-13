@@ -60,6 +60,28 @@ async def test_unpriced_product_cannot_be_recommended_when_budget_given():
     assert any("price is unknown" in i for i in rec.grounding_issues)
 
 
+async def test_out_of_stock_product_cannot_be_recommended_over_an_available_one():
+    sold_out = product("dummyjson:9", "Sold Out", 850.0, 2)
+    sold_out.availability = "out_of_stock"
+    products = [PRODUCTS[0], sold_out]
+    out = {"recommended_product_key": "dummyjson:9", "alternative_product_keys": [], "summary": "Sold Out is best.",
+           "reasons": [], "caveats": []}
+    rec, _ = await recommend(provider(out), products, [], REQ, WEIGHTS, CallRecorder())
+    assert rec.generated_by == "template" and rec.recommended_product_key == "catalog:A"
+    assert any("out-of-stock" in i for i in rec.grounding_issues)
+
+
+async def test_too_many_alternatives_are_trimmed_instead_of_failing_the_search():
+    # Seen with a real model: four alternatives (the schema allows three) crashed the run.
+    products = [product(f"catalog:{i}", f"Laptop {i}", 700.0 + i, i) for i in range(1, 6)]
+    out = {"recommended_product_key": "catalog:1",
+           "alternative_product_keys": ["catalog:1", "catalog:2", "catalog:3", "catalog:4", "catalog:5"],
+           "summary": "Laptop 1 ranks first.", "reasons": [], "caveats": []}
+    rec, err = await recommend(provider(out), products, [], REQ, WEIGHTS, CallRecorder())
+    assert err is None and rec.generated_by == "llm"
+    assert rec.alternative_product_keys == ["catalog:2", "catalog:3", "catalog:4"]
+
+
 async def test_data_caveats_are_always_added():
     stale = product("catalog:S", "Stale One", 700.0, 1, is_stale=True, data_updated_at=NOW)
     out = {"recommended_product_key": "catalog:S", "alternative_product_keys": [], "summary": "Stale One fits.",

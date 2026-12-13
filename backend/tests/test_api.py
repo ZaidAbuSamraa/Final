@@ -34,7 +34,7 @@ def test_search_is_persisted_and_retrievable(client):
     detail = client.get(f"/api/searches/{created['id']}").json()
     assert detail["recommendation"] == created["recommendation"]
     assert [s["name"] for s in detail["trace"]] == [s["name"] for s in created["trace"]]
-    assert detail["llm"]["calls"][0]["prompt"].startswith("intent_extraction@v1#")
+    assert detail["llm"]["calls"][0]["prompt"].startswith("intent_extraction@v2#")
 
 
 def test_history_filters(client):

@@ -18,6 +18,9 @@ PRICES_PER_MTOK: dict[str, tuple[float, float]] = {
     "gemini-2.5-flash": (0.30, 2.50),
     "gemini-2.5-flash-lite": (0.10, 0.40),
     "gemini-2.0-flash": (0.10, 0.40),
+    # Groq on-demand (free tier costs $0). Reported Dec 2026, not checked on groq.com/pricing;
+    # earlier listings were $0.15 / $0.60-0.75, so the newest (higher) figure is used.
+    "openai/gpt-oss-120b": (0.33, 0.71),
 }
 
 LOCAL_PROVIDER_HINTS = ("localhost", "127.0.0.1", "ollama")

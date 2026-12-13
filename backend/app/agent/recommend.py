@@ -10,7 +10,7 @@ import json
 import re
 from typing import Any
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, ValidationError, model_validator
 
 from ..llm import CallRecorder, LLMError, LLMProvider, call_structured
 from ..prompts import RECOMMENDATION_PROMPT
@@ -26,9 +26,22 @@ class RecommendationOutput(BaseModel):
 
     recommended_product_key: str | None
     alternative_product_keys: list[str] = Field(default_factory=list)
-    summary: str
+    summary: str = Field(..., min_length=3, max_length=800)  # too long -> repair round
     reasons: list[RecommendationReason] = Field(default_factory=list)
     caveats: list[str] = Field(default_factory=list)
+
+    @model_validator(mode="after")
+    def _fit_limits(self) -> "RecommendationOutput":
+        # Strict JSON-schema modes do not enforce array lengths, and a real model returned four
+        # alternatives. Trimming lists is harmless; text limits still go through the repair round.
+        alts: list[str] = []
+        for k in self.alternative_product_keys:
+            if k != self.recommended_product_key and k not in alts:
+                alts.append(k)
+        self.alternative_product_keys = alts[:3]
+        self.reasons = self.reasons[:6]
+        self.caveats = self.caveats[:6]
+        return self
 
 
 def candidate_payload(products: list[ProductRecord]) -> list[dict[str, Any]]:
@@ -89,6 +102,10 @@ def grounding_issues(rec: RecommendationOutput, products: list[dict[str, Any]], 
         chosen = by_key[rec.recommended_product_key]
         if (req.budget_max is not None or req.budget_min is not None) and chosen["price_converted"] is None:
             issues.append("recommended a product whose price is unknown although a budget was given")
+        if chosen.get("availability") == "out_of_stock" and any(
+            p.get("availability") in ("in_stock", "low_stock") for p in products
+        ):
+            issues.append("recommended an out-of-stock product although an available product exists")
     allowed = _allowed_numbers(products, req)
     text = " ".join([rec.summary, *(r.text for r in rec.reasons), *rec.caveats])
     for m in _NUMBER.finditer(normalize_digits(text)):
@@ -209,7 +226,11 @@ async def recommend(
     issues = grounding_issues(out, payload, req)
     if issues:
         return template_recommendation(products, excluded, req, issues), "LLM recommendation failed grounding checks"
-    rec = Recommendation(**out.model_dump(), generated_by="llm", grounding_passed=True)
+    try:
+        rec = Recommendation(**out.model_dump(), generated_by="llm", grounding_passed=True)
+    except ValidationError as exc:  # never fail the whole search because of the model's output shape
+        issue = f"LLM recommendation did not fit the schema: {exc.errors()[0]['msg']}"
+        return template_recommendation(products, excluded, req, [issue]), issue
     # Data-derived caveats are always appended so missing/stale/conflicting info is never hidden.
     for c in data_caveats(products, req.language == "ar"):
         if c not in rec.caveats and len(rec.caveats) < 6:
