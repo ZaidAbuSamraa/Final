@@ -38,7 +38,7 @@ A shopper or purchasing officer describes what they need in **Arabic or English*
 - **Backend:** Python 3.12+ · FastAPI · SQLAlchemy 2 · SQLite (any SQLAlchemy URL, e.g. PostgreSQL) · httpx
 - **AI:** Claude through the official `anthropic` SDK with structured outputs, **or** any OpenAI-compatible endpoint: Google Gemini (free tier), Groq, or a local **Ollama** model. Switch with one env var.
 - **Frontend:** Next.js 16 (App Router) · React 19 · TypeScript. A server-side proxy keeps the API key out of the browser.
-- **Tests:** pytest · respx (recorded HTTP fixtures) · scripted LLM. 92 tests, no network needed.
+- **Tests:** pytest · respx (recorded HTTP fixtures) · scripted LLM. 97 tests, no network needed.
 
 ## Quick start
 
@@ -75,6 +75,7 @@ npm run dev
 |---|---|---|
 | Claude | `LLM_PROVIDER=anthropic`, `LLM_MODEL=claude-opus-5`, `ANTHROPIC_API_KEY=…` | paid (needs approval) |
 | Gemini free tier | `LLM_PROVIDER=openai_compatible`, `LLM_MODEL=gemini-2.5-flash`, `OPENAI_COMPAT_BASE_URL=https://generativelanguage.googleapis.com/v1beta/openai`, `OPENAI_COMPAT_API_KEY=…` | free tier |
+| Groq free tier (used for the LLM evaluation) | `LLM_PROVIDER=openai_compatible`, `LLM_MODEL=openai/gpt-oss-120b`, `OPENAI_COMPAT_BASE_URL=https://api.groq.com/openai/v1`, `OPENAI_COMPAT_API_KEY=…` | free tier (8,000 tokens/min) |
 | Local Ollama | `LLM_PROVIDER=openai_compatible`, `LLM_MODEL=qwen2.5:7b-instruct`, `OPENAI_COMPAT_BASE_URL=http://localhost:11434/v1` | free, local |
 
 If no key is configured, or the provider fails, the agent **degrades gracefully**: a deterministic
@@ -85,7 +86,7 @@ labels the result so it is never presented as AI output.
 
 ```bash
 cd backend
-pytest -q                         # 92 tests, offline (recorded API fixtures + scripted LLM)
+pytest -q                         # 97 tests, offline (recorded API fixtures + scripted LLM)
 python -m eval.run_eval           # 14 documented AR/EN queries with the configured LLM (live APIs)
 python -m eval.run_eval --no-llm  # rule-based baseline
 python -m scripts.smoke "بدي جوال سامسونج بحدود ٥٠٠ دولار"   # print a full agent run in the terminal
@@ -130,7 +131,7 @@ backend/
       tools/           registry (allowlist, validation, timeout, retries) and the four tools
   data/seed_catalog.json   42 synthetic products (mixed currencies, stale/missing/duplicate cases)
   eval/                evaluation queries + runner
-  tests/               92 pytest tests + recorded DummyJSON fixtures
+  tests/               97 pytest tests + recorded DummyJSON fixtures
 frontend/              Next.js dashboard
 docs/                  architecture, API, testing, evaluation, AI usage, demo script
 ```

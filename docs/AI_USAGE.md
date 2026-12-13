@@ -6,9 +6,9 @@ A normal search makes **3 LLM calls**, each with a JSON-schema-constrained outpu
 
 | Purpose | Prompt | Output schema | Max tokens | What happens on failure |
 |---|---|---|---|---|
-| Intent extraction | `intent_extraction@v1` (#4801dad83c59) | `SearchRequest` (language, category, keywords, brands, budget, currency, specs, ambiguities, clarification) | 1024 | one repair round → rule-based parser |
-| Planning (and ≤ 2 re-plans) | `agent_plan@v1` (#8746e9b8d387) | list of tool calls + rationale + `done` | 1500 | deterministic plan |
-| Recommendation | `recommendation@v1` (#2859d8947e73) | recommended key, alternatives, summary, reasons with evidence keys, caveats | 2048 | grounding check → template |
+| Intent extraction | `intent_extraction@v2` (#6ecf5c1fcbc9) | `SearchRequest` (language, category, keywords, brands, budget, currency, specs, ambiguities, clarification) | 1024 | one repair round → rule-based parser; budgets not in the query are dropped, brands/specs the rule parser finds verbatim are filled in |
+| Planning (and ≤ 2 re-plans) | `agent_plan@v2` (#429a07d93187) | list of search/FX tool calls + rationale + `done` (comparison runs after ranking, never planned) | 1500 | deterministic plan |
+| Recommendation | `recommendation@v2` (#93334dbbe6a1) | recommended key, alternatives, summary, reasons with evidence keys, caveats | 2048 | grounding check → template |
 
 The model never ranks products, computes prices or converts currencies. Those steps are deterministic, so
 they are explicit and reproducible. The model interprets the request, plans the tool calls, and explains the
@@ -41,13 +41,14 @@ input_tokens, output_tokens, estimated_cost_usd`. Failed attempts are recorded t
 
 `estimated_cost_usd = input_tokens / 1e6 × input_price + output_tokens / 1e6 × output_price`, using the public
 list prices in [`backend/app/llm/pricing.py`](../backend/app/llm/pricing.py) (e.g. Claude Opus 5: $5 / $25 per
-million tokens, Gemini 2.5 Flash: $0.30 / $2.50). Local endpoints (Ollama) are recorded as $0. Free tiers are
+million tokens, Gemini 2.5 Flash: $0.30 / $2.50, Groq `openai/gpt-oss-120b`: $0.33 / $0.71 as reported in Dec 2026, unverified). Local endpoints (Ollama) are recorded as $0. Free tiers are
 billed $0 in practice, but the estimate shows the pay-as-you-go price so it stays conservative. Unknown models show "unknown" rather than a guess.
 
-Measured numbers (tokens per search, cost per search, latency) come from the LLM evaluation run. See
-[EVALUATION.md](EVALUATION.md). They are not filled in here until that run has been done with a real key.
+Measured on the 14-query evaluation with Groq `openai/gpt-oss-120b` (free tier), 2026-12-13: 39 LLM calls,
+73,972 tokens, estimated $0.0339 at pay-as-you-go prices ($0 actually paid). That is per search about 2.8 calls, 5,300 tokens,
+$0.0024 and 6.3 s end-to-end (LLM latency included). Details: [EVALUATION.md](EVALUATION.md).
 
-**No paid service is required.** The project runs fully on the Gemini free tier, a local Ollama model, or with
+**No paid service is required.** The project runs fully on the Groq or Gemini free tier, a local Ollama model, or with
 no model at all (the labelled deterministic fallback).
 
 ## Responsible-AI measures
@@ -65,7 +66,7 @@ no model at all (the labelled deterministic fallback).
 
 The working rules allow AI coding assistants, as long as the trainee understands and can modify every component.
 This project was developed with help from **Claude Code** (Anthropic). It drafted code, tests and documentation,
-which were then run, tested (92 automated tests, a 14-query evaluation) and reviewed. Before the live review,
+which were then run, tested (97 automated tests, a 14-query evaluation) and reviewed. Before the live review,
 the trainee should walk through each module, in particular `agent/runner.py`, `agent/ranking.py`,
 `agent/recommend.py` and `agent/tools/base.py`, and practise small modifications, for example changing a ranking
 weight, adding a currency peg, or adding a tool to the registry.

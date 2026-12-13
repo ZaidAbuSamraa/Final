@@ -2,7 +2,7 @@
 
 ```bash
 cd backend
-pytest -q        # → 92 passed (≈30 s), fully offline
+pytest -q        # → 97 passed (≈30 s), fully offline
 ```
 
 The tests need **no network and no API key**:
@@ -12,18 +12,18 @@ The tests need **no network and no API key**:
 - The LLM is a **scripted provider** (`app/llm/mock.py`). It returns realistic structured outputs, or errors on purpose, so every agent branch is reproducible.
 - Every test runs against a fresh, seeded SQLite database in a temp folder.
 
-Latest run: **92 passed, 0 failed** (Windows 11, Python 3.14, 2026-12-12).
+Latest run: **97 passed, 0 failed** (Windows 11, Python 3.14, 2026-12-13).
 
-## Inventory (70 test functions, 92 cases with parametrization)
+## Inventory (75 test functions, 97 cases with parametrization)
 
 | File | Cases | What it proves |
 |---|---|---|
 | `test_rules.py` | 30 | Arabic/English budget parsing (under / around / between / Arabic-Indic digits / `1.5k`), model numbers and spec numbers are **not** budgets, currency detection (₪, شيكل, دينار, €…), spec extraction, brand inference from product lines, brand + model without a category is still searchable, ambiguity flags, clarification in the user's language, prompt-injection detection (EN/AR, tag smuggling) |
-| `test_llm_and_intent.py` | 8 | valid LLM JSON → `SearchRequest`; **an invented budget is discarded**; a schema violation triggers exactly one repair round; LLM outage → rule-parser fallback with bounded retries; non-retryable errors are not retried; JSON-fence tolerance; request validation (length, currency, negative budget, swapped range); prompt versioning/hash |
+| `test_llm_and_intent.py` | 10 | valid LLM JSON → `SearchRequest`; **an invented budget is discarded**; a brand/spec the model missed (ايفون → Apple, noise cancelling) is filled in from the query; a schema violation triggers exactly one repair round; LLM outage → rule-parser fallback with bounded retries; non-retryable errors are not retried; JSON-fence tolerance; request validation (length, currency, negative budget, swapped range); prompt versioning/hash; **a provider rate limit waits for a short `Retry-After` but fails fast (→ fallback) on a long one** |
 | `test_tools.py` | 11 | **unknown tool blocked**, invalid arguments blocked before execution, **timeouts retried a bounded number of times**, non-retryable errors stop immediately, **5xx retried then reported**, API shape change detected, simulated failures, catalog category/budget filtering keeps unknown-price items, external results carry source URL + retrieval time, live FX vs official pegs, external text sanitization |
 | `test_normalize_rank.py` | 9 | **missing price flagged, never invented**; stale detection; currency conversion with rate + source; FX failure leaves the price unconverted; **duplicates merged across sources with a price conflict that prefers the fresher source**; an availability conflict takes stock from the same (fresher) source; different models (`iPhone 13` vs `13 Pro`) not merged; hard constraints exclude with reasons; weights sum to 1; every product has a score breakdown; spec checks (≥, contains, =, unknown) |
-| `test_recommend.py` | 7 | grounded LLM recommendation accepted; **invented price rejected → template with the real price**; unknown product rejected; an unpriced product can't be recommended when a budget exists; data caveats always added; no-match never recommends; Arabic template |
-| `test_agent.py` | 13 | end-to-end runs (below) |
+| `test_recommend.py` | 9 | grounded LLM recommendation accepted; **invented price rejected → template with the real price**; unknown product rejected; an unpriced product can't be recommended when a budget exists; **an out-of-stock product can't be recommended over an available one**; extra alternatives from the model are trimmed instead of failing the search; data caveats always added; no-match never recommends; Arabic template |
+| `test_agent.py` | 14 | end-to-end runs (below), incl. a planned `compare_products` (seen with a real model) being dropped by the guard |
 | `test_api.py` | 14 | persistence + retrieval, history filters, JSON/CSV export, **invalid input → 422**, 404, **API-key enforcement**, **rate limit → 429**, catalog source URL resolves, metrics |
 
 ## Assignment acceptance tests → automated tests

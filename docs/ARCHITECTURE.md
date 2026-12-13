@@ -21,7 +21,7 @@ flowchart LR
   end
   EXT[(DummyJSON<br/>live product API)]
   FX[(Frankfurter<br/>ECB rates)]
-  M[(Claude / Gemini / Ollama)]
+  M[(Claude / Groq / Gemini / Ollama)]
 
   UI --> PX --> API --> AG
   AG --> LLM --> M
@@ -42,13 +42,13 @@ sequenceDiagram
   participant T as Tools
   U->>A: "بدي سماعات عزل ضوضاء تحت 300 شيكل"
   A->>A: prompt-injection screen (flag only)
-  A->>L: intent_extraction@v1 (JSON schema)
+  A->>L: intent_extraction@v2 (JSON schema)
   L-->>A: SearchRequest JSON
   A->>A: Pydantic validation + budget cross-check (rule parser on failure)
   alt needs clarification
     A-->>U: clarification question (no tools run)
   end
-  A->>L: agent_plan@v1 (tools, budget, step limit)
+  A->>L: agent_plan@v2 (tools, budget, step limit)
   L-->>A: plan steps
   A->>A: guard: both sources present, step limit, duplicate calls
   par concurrent
@@ -58,12 +58,12 @@ sequenceDiagram
   end
   T-->>A: raw records (or errors after bounded retries)
   opt nothing relevant or a source failed (≤ AGENT_MAX_REPLANS)
-    A->>L: agent_plan@v1 mode=replan + observations
+    A->>L: agent_plan@v2 mode=replan + observations
     A->>T: broadened search
   end
   A->>A: normalize → de-duplicate (conflicts) → rank (explicit weights)
   A->>T: compare_products(top 5)
-  A->>L: recommendation@v1 (top 5 as data)
+  A->>L: recommendation@v2 (top 5 as data)
   A->>A: grounding check (keys, prices, numbers) → template if it fails
   A-->>U: ranked table, comparison, recommendation, trace
 ```

@@ -1,6 +1,6 @@
 ## Run: rule-based fallback (no LLM)
 
-Run at 2026-12-12T17:27:39+00:00 · 14 queries (6 Arabic/mixed) · 0 LLM calls · 0 tokens · est. cost $0.0000 · avg 0.6s per query
+Run at 2026-12-13T00:43:08+00:00 · 14 queries (6 Arabic/mixed) · 0 LLM calls · 0 tokens · est. cost $0.0000 · avg 0.6s per query
 
 | Metric | Value |
 |---|---|
