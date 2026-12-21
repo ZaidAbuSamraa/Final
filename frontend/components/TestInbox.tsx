@@ -82,7 +82,7 @@ export function TestInbox({ failurePoints, onSent }: { failurePoints: string[]; 
         await api.testInbox({ channel: s.channel, sender: s.sender, subject: s.subject ?? null, text: s.text, event_id: `batch-${s.id}` });
         done += 1;
       }
-      setBatch(`Queued ${done} labelled samples. Re-clicking re-sends the same event IDs, so they are ignored as duplicates.`);
+      setBatch(`Queued ${done} labelled samples. They are processed a few at a time (MAX_CONCURRENT_WORKFLOWS). Re-clicking re-sends the same event IDs, so they are ignored as duplicates.`);
       notifyDataChanged();
       onSent();
     } catch (e) {

@@ -96,6 +96,7 @@ class WorkflowEngine:
         self.settings = settings
         self.provider = provider
         self._locks: dict[str, asyncio.Lock] = {}  # one runner per workflow at a time
+        self._slots = asyncio.Semaphore(max(1, settings.max_concurrent_workflows))  # bounded parallelism
 
     # ------------------------------------------------------------------ helpers
     def _context(self, run_id: str) -> dict[str, Any]:
@@ -120,7 +121,7 @@ class WorkflowEngine:
     # ------------------------------------------------------------------ automatic path
     async def process(self, run_id: str) -> str:
         """Run every automatic step that is due. Safe to call repeatedly (resumes where it stopped)."""
-        async with self._lock(run_id):
+        async with self._slots, self._lock(run_id):
             for step, start_state in AUTOMATIC_STEPS:
                 state = self._state(run_id)
                 if state != start_state:

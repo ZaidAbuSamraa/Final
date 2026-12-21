@@ -293,3 +293,27 @@ async def test_webhook_event_stores_a_hash_not_the_payload(engine):
     await run_sample(engine, "R02")
     ev = rows(select(WebhookEvent))[0]
     assert len(ev.payload_sha256) == 64 and not hasattr(ev, "payload")
+
+
+async def test_bursts_are_processed_with_bounded_parallelism(settings):
+    import asyncio
+    settings.max_concurrent_workflows = 2
+    active = {"now": 0, "max": 0}
+
+    engine = WorkflowEngine(settings, make_llm())
+    original = engine._step_classify
+
+    async def tracked(run_id, attempt, started):  # a slow classify step that counts concurrent runs
+        active["now"] += 1
+        active["max"] = max(active["max"], active["now"])
+        try:
+            await asyncio.sleep(0.05)
+            await original(run_id, attempt, started)
+        finally:
+            active["now"] -= 1
+
+    engine._step_classify = tracked
+    ids = [ingest(inbound(sid), settings, source="test", payload_sha256="0" * 64, signature_checked=False).run_id
+           for sid in ("R01", "R02", "R03", "R05", "P01")]
+    states = await asyncio.gather(*(engine.process(i) for i in ids))
+    assert active["max"] == 2 and all(st == "awaiting_approval" for st in states)

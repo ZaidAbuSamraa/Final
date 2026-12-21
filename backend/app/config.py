@@ -44,6 +44,7 @@ class Settings(BaseSettings):
     step_max_attempts: int = 3  # bounded retries per workflow step (first try included)
     step_retry_backoff_s: float = 0.5
     step_timeout_s: float = 90.0
+    max_concurrent_workflows: int = 2  # bursts queue up instead of overrunning free-tier LLM rate limits
     sla_minutes_high: int = 60
     sla_minutes_medium: int = 8 * 60
     sla_minutes_low: int = 24 * 60
