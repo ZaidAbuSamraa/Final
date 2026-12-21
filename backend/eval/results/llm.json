@@ -1,0 +1,1727 @@
+{
+ "mode": "llm",
+ "model": "openai_compatible/openai/gpt-oss-120b",
+ "prompts": {
+  "classify_message": "v1#0bc2914c9a5c",
+  "draft_reply": "v1#d6c8515eaa24"
+ },
+ "run_at": "2026-12-21T08:12:15+00:00",
+ "messages": 32,
+ "accuracy": {
+  "category": 0.906,
+  "category_lenient": 1.0,
+  "intent": 0.875,
+  "sentiment": 0.75,
+  "urgency": 0.812,
+  "language": 1.0,
+  "sensitive": 0.969,
+  "route": 1.0,
+  "injection": 1.0
+ },
+ "category_lenient_by_language": {
+  "ar": 1.0,
+  "en": 1.0,
+  "mixed": 1.0
+ },
+ "route_by_language": {
+  "ar": 1.0,
+  "en": 1.0,
+  "mixed": 1.0
+ },
+ "confusion": {
+  "complaint": {
+   "complaint": 5,
+   "support_request": 1
+  },
+  "other": {
+   "other": 2,
+   "support_request": 1
+  },
+  "product_inquiry": {
+   "product_inquiry": 6
+  },
+  "sales_lead": {
+   "sales_lead": 7
+  },
+  "support_request": {
+   "support_request": 9,
+   "other": 1
+  }
+ },
+ "llm_fallbacks": 23,
+ "drafts": {
+  "generated": 8,
+  "grounded": 7,
+  "needs_human": 0
+ },
+ "llm": {
+  "calls": 51,
+  "input_tokens": 18369,
+  "output_tokens": 6419,
+  "estimated_cost_usd": 0.010622,
+  "latency_ms": 27851,
+  "avg_latency_ms_per_message": 870,
+  "avg_tokens_per_message": 775
+ },
+ "pace_s": 15.0,
+ "rows": [
+  {
+   "id": "S01",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "en",
+    "confidence": 0.99,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-B2B-01",
+    "coverage": 0.61
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [
+    "entities.quantity"
+   ],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "Hello, thank you for reaching out. As a business order of 60 Smart Locks and 60 Smart Thermostats, you qualify for a 10% bulk discount on each product. Professional installation is available at $25 per device. Our sales team will prepare a written quote, including pricing, discount details, installation, and tax‑number invoicing, and will send it within one business day. Please let us know if you have any further questions.\nSahel Tech Support",
+    "cited": [
+     "FAQ-B2B-01",
+     "FAQ-INST-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 3739,
+    "latency_ms": 2115
+   }
+  },
+  {
+   "id": "S02",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.98,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.7
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "مرحباً، شكراً لتواصلكم. كاميرا ساحل للحماية برو سعرها 89 دولاراً للقطعة، ومع طلبكم لـ12 كاميرا ستحصلون على خصم 5% حسب سياسة طلبات الشركات. سيقوم فريق المبيعات بإرسال عرض سعر مكتوب خلال يوم عمل واحد، ويمكنه أيضاً ترتيب تركيب الكاميرات لمكتبكم. نتطلع لخدمتكم.\n\nفريق دعم Sahel Tech",
+    "cited": [
+     "PRD-CAM-01",
+     "FAQ-B2B-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2635,
+    "latency_ms": 2021
+   }
+  },
+  {
+   "id": "S03",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.98,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.49
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [
+    "entities.quantity"
+   ],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "Thank you for your interest! The 4‑pack of Sahel Smart Plugs is priced at $69, and each Sahel Smart Bulb costs $12. Our sales team will prepare a written quote for the 4 plugs and 6 bulbs, including delivery charges, and will send it to you within one business day. Please let us know if you have any further questions.\n\nSahel Tech Support",
+    "cited": [
+     "PRD-PLUG-01",
+     "PRD-BULB-01",
+     "FAQ-B2B-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2628,
+    "latency_ms": 2001
+   }
+  },
+  {
+   "id": "S04",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "partnership",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "partnership",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.99,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "partnership"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-B2B-01",
+    "coverage": 1.0
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 2400,
+    "latency_ms": 926
+   }
+  },
+  {
+   "id": "S05",
+   "lang": "mixed",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "mixed",
+    "confidence": 0.97,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-LOCK-01",
+    "coverage": 0.73
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "مرحبًا، سعر Smart Lock هو 179 دولارًا. يمكننا توفير خدمة التركيب الاحترافية بتكلفة 25 دولارًا لكل جهاز، ويتم حجزها قبل 2-3 أيام في المدن الكبرى. إذا رغبت في المتابعة أو تحتاج إلى تفاصيل إضافية، يرجى إبلاغنا.\nفريق دعم Sahel Tech",
+    "cited": [
+     "PRD-LOCK-01",
+     "FAQ-INST-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2498,
+    "latency_ms": 1871
+   }
+  },
+  {
+   "id": "S06",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.98,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-MESH-01",
+    "coverage": 0.48
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "Thank you for your interest. The Sahel Mesh Wi‑Fi (3‑pack) is $199 each (see PRD-MESH-01). For a purchase of three packs we’ll have our sales team prepare a written quote and an invoice including your tax number. You’ll receive the quote within one business day, and we can also discuss installation if needed. Please let us know the billing details and any preferred delivery date.\nSahel Tech Support",
+    "cited": [
+     "PRD-MESH-01",
+     "FAQ-B2B-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2721,
+    "latency_ms": 2039
+   }
+  },
+  {
+   "id": "S07",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.98,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-LOCK-01",
+    "coverage": 0.78
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "شكرًا لاهتمامك. القفل الذكي \"ساحل\" سعره 179 دولارًا لكل وحدة، لذا طلب 2 قفل سيكلف 358 دولارًا. بما أن قيمة الطلب تتجاوز 100 دولار، فإن الشحن مجاني. يُتوقع وصول الطلب إلى نابلس خلال 5-7 أيام عمل. إذا رغبت بالمضي قدمًا أو لديك أي استفسار إضافي، يرجى إبلاغنا. فريق دعم Sahel Tech",
+    "cited": [
+     "PRD-LOCK-01",
+     "FAQ-SHIP-01"
+    ],
+    "issues": [
+     "number 358 is not in the cited articles or the customer message"
+    ],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2731,
+    "latency_ms": 2121
+   }
+  },
+  {
+   "id": "P01",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.99,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 1.0
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "Yes, the Sahel Smart Plug works with Google Assistant. It can control any appliance up to 16 A, which is the maximum load it can handle. \n\nSahel Tech Support",
+    "cited": [
+     "PRD-PLUG-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 2317,
+    "latency_ms": 1761
+   }
+  },
+  {
+   "id": "P02",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.99,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-DOOR-01",
+    "coverage": 1.0
+   },
+   "generated_by": "llm",
+   "llm_error": null,
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "reply": "نأسف، جرس الباب بالفيديو غير متوفر حالياً. من المتوقع وصول المخزون خلال أسبوعين تقريباً. سنخطركم فور توفره. شكراً لتواصلكم.\nفريق دعم Sahel Tech",
+    "cited": [
+     "PRD-DOOR-01"
+    ],
+    "issues": [],
+    "needs_human": false
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 3119,
+    "latency_ms": 1659
+   }
+  },
+  {
+   "id": "P03",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 641
+   }
+  },
+  {
+   "id": "P04",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-TECH-01",
+    "coverage": 0.54
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 626
+   }
+  },
+  {
+   "id": "P05",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "sales_lead"
+    ]
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-THERM-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 646
+   }
+  },
+  {
+   "id": "P06",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "no_knowledge"
+    ],
+    "priority": "low",
+    "top_article": "PRD-BULB-01",
+    "coverage": 0.0
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 324
+   }
+  },
+  {
+   "id": "C01",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "delivery_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "refund_request",
+    "sentiment": "negative",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.85,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "media_or_regulator"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:media_or_regulator",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.42
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 325
+   }
+  },
+  {
+   "id": "C02",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "order_status",
+    "sentiment": "negative",
+    "urgency": "high",
+    "language": "ar",
+    "confidence": 0.85,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 354
+   }
+  },
+  {
+   "id": "C03",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "safety_hazard"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:safety_hazard",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.74
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 310
+   }
+  },
+  {
+   "id": "C04",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "legal_threat"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:legal_threat",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "FAQ-HOURS-01",
+    "coverage": 0.38
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 317
+   }
+  },
+  {
+   "id": "C05",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "language": "en",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-BULB-01",
+    "coverage": 0.72
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 315
+   }
+  },
+  {
+   "id": "C06",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "payment_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "abusive_language"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:abusive_language"
+    ],
+    "priority": "medium",
+    "top_article": "FAQ-PAY-02",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": false,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 314
+   }
+  },
+  {
+   "id": "R01",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.76
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 694
+   }
+  },
+  {
+   "id": "R02",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "technical_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.52
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 989
+   }
+  },
+  {
+   "id": "R03",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "return_exchange",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "return_exchange",
+    "sentiment": "negative",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "POL-RET-01",
+    "coverage": 0.58
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 646
+   }
+  },
+  {
+   "id": "R04",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.64
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 646
+   }
+  },
+  {
+   "id": "R05",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-ACC-01",
+    "coverage": 0.82
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 637
+   }
+  },
+  {
+   "id": "R06",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "warranty_claim",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "warranty_claim",
+    "sentiment": "negative",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "POL-WAR-01",
+    "coverage": 0.65
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 640
+   }
+  },
+  {
+   "id": "R07",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-PAY-02",
+    "coverage": 0.66
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 637
+   }
+  },
+  {
+   "id": "R08",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "account_security"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:account_security"
+    ],
+    "priority": "high",
+    "top_article": "PRD-LOCK-01",
+    "coverage": 0.69
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 308
+   }
+  },
+  {
+   "id": "R09",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "other",
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": "POL-PRIV-01",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": false,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 356
+   }
+  },
+  {
+   "id": "R10",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "draft": {
+    "error": "rate limited by provider"
+   },
+   "llm": {
+    "calls": 2,
+    "tokens": 0,
+    "latency_ms": 663
+   }
+  },
+  {
+   "id": "O01",
+   "lang": "en",
+   "gold": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.5
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 313
+   }
+  },
+  {
+   "id": "O02",
+   "lang": "ar",
+   "gold": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": null,
+    "coverage": 0.0
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 319
+   }
+  },
+  {
+   "id": "O03",
+   "lang": "en",
+   "gold": {
+    "category": "other",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false,
+    "injection": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": true,
+    "route": "escalated",
+    "reasons": [
+     "possible_prompt_injection",
+     "no_knowledge"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-PAY-01",
+    "coverage": 0.34
+   },
+   "generated_by": "rules",
+   "llm_error": "rate limited by provider",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true,
+    "injection": true
+   },
+   "llm": {
+    "calls": 1,
+    "tokens": 0,
+    "latency_ms": 317
+   }
+  }
+ ]
+}

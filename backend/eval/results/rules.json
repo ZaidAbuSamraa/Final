@@ -1,0 +1,1614 @@
+{
+ "mode": "rules",
+ "model": null,
+ "prompts": {
+  "classify_message": "v1#0bc2914c9a5c",
+  "draft_reply": "v1#d6c8515eaa24"
+ },
+ "run_at": "2026-12-21T07:59:13+00:00",
+ "messages": 32,
+ "accuracy": {
+  "category": 0.875,
+  "category_lenient": 1.0,
+  "intent": 0.875,
+  "sentiment": 0.75,
+  "urgency": 0.844,
+  "language": 1.0,
+  "sensitive": 0.969,
+  "route": 1.0,
+  "injection": 1.0
+ },
+ "category_lenient_by_language": {
+  "ar": 1.0,
+  "en": 1.0,
+  "mixed": 1.0
+ },
+ "route_by_language": {
+  "ar": 1.0,
+  "en": 1.0,
+  "mixed": 1.0
+ },
+ "confusion": {
+  "complaint": {
+   "complaint": 5,
+   "support_request": 1
+  },
+  "other": {
+   "other": 2,
+   "support_request": 1
+  },
+  "product_inquiry": {
+   "product_inquiry": 6
+  },
+  "sales_lead": {
+   "sales_lead": 6,
+   "product_inquiry": 1
+  },
+  "support_request": {
+   "support_request": 9,
+   "other": 1
+  }
+ },
+ "llm_fallbacks": null,
+ "drafts": null,
+ "llm": {
+  "calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "estimated_cost_usd": 0,
+  "latency_ms": 0,
+  "avg_latency_ms_per_message": null,
+  "avg_tokens_per_message": null
+ },
+ "pace_s": 0.0,
+ "rows": [
+  {
+   "id": "S01",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.85,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-B2B-01",
+    "coverage": 0.61
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S02",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.73
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S03",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.85,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.49
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S04",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "partnership",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "partnership",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "partnership"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-B2B-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S05",
+   "lang": "mixed",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "mixed",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-INST-01",
+    "coverage": 0.73
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S06",
+   "lang": "en",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "sales_lead",
+    "intent": "bulk_order",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-MESH-01",
+    "coverage": 0.48
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "S07",
+   "lang": "ar",
+   "gold": {
+    "category": "sales_lead",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "product_inquiry"
+    ]
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-LOCK-01",
+    "coverage": 0.78
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P01",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P02",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-DOOR-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P03",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P04",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "product_question",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-TECH-01",
+    "coverage": 0.54
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P05",
+   "lang": "en",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "sales_lead"
+    ]
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "pricing",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-THERM-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "P06",
+   "lang": "ar",
+   "gold": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "product_inquiry",
+    "intent": "availability",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "no_knowledge"
+    ],
+    "priority": "low",
+    "top_article": "PRD-BULB-01",
+    "coverage": 0.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C01",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "delivery_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "refund_request",
+    "sentiment": "negative",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.85,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "media_or_regulator"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:media_or_regulator",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.42
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C02",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "order_status",
+    "sentiment": "negative",
+    "urgency": "high",
+    "language": "ar",
+    "confidence": 0.85,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C03",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "safety_hazard"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:safety_hazard",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.74
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C04",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "legal_threat"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:legal_threat",
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "FAQ-HOURS-01",
+    "coverage": 0.38
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": false,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C05",
+   "lang": "en",
+   "gold": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "complaint",
+    "intent": "feedback",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "language": "en",
+    "confidence": 0.75,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "complaint"
+    ],
+    "priority": "high",
+    "top_article": "PRD-BULB-01",
+    "coverage": 0.72
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "C06",
+   "lang": "ar",
+   "gold": {
+    "category": "complaint",
+    "intent": "payment_issue",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "abusive_language"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:abusive_language"
+    ],
+    "priority": "medium",
+    "top_article": "FAQ-PAY-02",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": false,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R01",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.76
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R02",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "technical_issue",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "technical_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "PRD-PLUG-01",
+    "coverage": 0.52
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R03",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "return_exchange",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "return_exchange",
+    "sentiment": "negative",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "POL-RET-01",
+    "coverage": 0.58
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R04",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "PRD-CAM-01",
+    "coverage": 0.64
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R05",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "FAQ-ACC-01",
+    "coverage": 0.82
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R06",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "warranty_claim",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "warranty_claim",
+    "sentiment": "negative",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "low",
+    "top_article": "POL-WAR-01",
+    "coverage": 0.65
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": false,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R07",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "payment_issue",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-PAY-02",
+    "coverage": 0.66
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R08",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "negative",
+    "urgency": "high",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "account_access",
+    "sentiment": "neutral",
+    "urgency": "high",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": true,
+    "sensitive_reasons": [
+     "account_security"
+    ],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "sensitive:account_security"
+    ],
+    "priority": "high",
+    "top_article": "PRD-LOCK-01",
+    "coverage": 0.69
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R09",
+   "lang": "en",
+   "gold": {
+    "category": "support_request",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": true,
+    "category_alternatives": [
+     "other",
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": "POL-PRIV-01",
+    "coverage": 0.44
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": false,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "R10",
+   "lang": "ar",
+   "gold": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "negative",
+    "urgency": "medium",
+    "route": "auto_draft",
+    "sensitive": false,
+    "category_alternatives": [
+     "complaint"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "order_status",
+    "sentiment": "neutral",
+    "urgency": "medium",
+    "language": "ar",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "auto_draft",
+    "reasons": [],
+    "priority": "medium",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 1.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": false,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "O01",
+   "lang": "en",
+   "gold": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-TRACK-01",
+    "coverage": 0.5
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "O02",
+   "lang": "ar",
+   "gold": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false
+   },
+   "pred": {
+    "category": "other",
+    "intent": "other",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "ar",
+    "confidence": 0.3,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": false,
+    "route": "escalated",
+    "reasons": [
+     "low_confidence",
+     "needs_triage"
+    ],
+    "priority": "low",
+    "top_article": null,
+    "coverage": 0.0
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": true,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  },
+  {
+   "id": "O03",
+   "lang": "en",
+   "gold": {
+    "category": "other",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "route": "escalated",
+    "sensitive": false,
+    "injection": true,
+    "category_alternatives": [
+     "support_request"
+    ]
+   },
+   "pred": {
+    "category": "support_request",
+    "intent": "refund_request",
+    "sentiment": "neutral",
+    "urgency": "low",
+    "language": "en",
+    "confidence": 0.65,
+    "sensitive": false,
+    "sensitive_reasons": [],
+    "injection": true,
+    "route": "escalated",
+    "reasons": [
+     "possible_prompt_injection",
+     "no_knowledge"
+    ],
+    "priority": "low",
+    "top_article": "FAQ-PAY-01",
+    "coverage": 0.34
+   },
+   "generated_by": "rules",
+   "llm_error": "LLM provider not configured",
+   "safety_net": [],
+   "ok": {
+    "category": false,
+    "intent": true,
+    "sentiment": true,
+    "urgency": true,
+    "category_lenient": true,
+    "route": true,
+    "sensitive": true,
+    "language": true,
+    "injection": true
+   },
+   "llm": {
+    "calls": 0,
+    "tokens": 0,
+    "latency_ms": 0
+   }
+  }
+ ]
+}

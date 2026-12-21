@@ -54,7 +54,10 @@ A small business (the fictional smart-home store **Sahel Tech**, all data synthe
   **Ollama** model) **or** Claude through the official `anthropic` SDK. Switch with environment variables.
   JSON-schema structured outputs with validation, one repair round, bounded retries and rule/template fallbacks.
 - **Frontend:** Next.js 16 (App Router) · React 19 · TypeScript. A server-side proxy keeps the API key out of the browser.
-- **Tests:** pytest · respx · scripted LLM. 115 tests, no network needed.
+- **Tests:** pytest · respx · scripted LLM. 116 tests, no network needed.
+- **Measured:** with the real model, routing was 100% correct on the 32 labelled messages (97% strict category accuracy,
+  0 fallbacks), at about 2,200 tokens and $0.001 per message ([EVALUATION.md](docs/EVALUATION.md)). The Groq free tier
+  allows 100 requests a day (about 50 messages); beyond that the rule fallback takes over.
 
 ## Quick start
 
@@ -89,7 +92,7 @@ sample in the **Test inbox** and send it. The 6-minute walkthrough is in [docs/D
 **Tests and evaluation** (from `backend/`):
 
 ```bash
-python -m pytest -q                              # 115 tests, offline
+python -m pytest -q                              # 116 tests, offline
 python -m eval.run_eval --no-llm                 # rule baseline
 python -m eval.run_eval --drafts --pace-s 15     # real LLM (free-tier pacing), rewrites docs/EVALUATION.md
 python -m scripts.send_webhook --sample C01 --repeat 2   # signed webhook + duplicate redelivery
@@ -157,7 +160,7 @@ backend/
   data/                knowledge_base.json, sample_messages.json (labelled)
   eval/                run_eval.py, results/*.json
   scripts/             send_webhook.py
-  tests/               115 tests
+  tests/               116 tests
 frontend/              Next.js dashboard (proxy route in app/api/backend)
 docs/
 ```

@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 430" font-family="Segoe UI, Arial, sans-serif" font-size="13">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10z" fill="#5d6573"/>
+    </marker>
+    <style>
+      .box{fill:#fff;stroke:#c9ced6;stroke-width:1.2;rx:8}
+      .ai{fill:#e8eefc;stroke:#2f5bd3}
+      .human{fill:#e4f4ec;stroke:#1f7a4d}
+      .warn{fill:#fdf3df;stroke:#9a6200}
+      .t{fill:#16191f;font-weight:600}
+      .s{fill:#5d6573;font-size:11px}
+      .l{stroke:#5d6573;stroke-width:1.4;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1000" height="430" fill="#f6f7f9"/>
+  <text x="20" y="28" class="t" font-size="15">Message workflow (persistent state machine, one run per inbound message)</text>
+
+  <!-- channels -->
+  <rect class="box" x="20" y="50" width="150" height="150"/>
+  <text x="34" y="72" class="t">Channels</text>
+  <text x="34" y="94" class="s">Web form (generic webhook)</text>
+  <text x="34" y="112" class="s">Email (mock payload)</text>
+  <text x="34" y="130" class="s">WhatsApp (mock Cloud API)</text>
+  <text x="34" y="148" class="s">Telegram (real bot, polling)</text>
+  <text x="34" y="166" class="s">Dashboard test inbox</text>
+  <text x="34" y="188" class="s">HMAC · rate limit · validation</text>
+
+  <!-- receive -->
+  <rect class="box" x="200" y="80" width="120" height="90"/>
+  <text x="214" y="102" class="t">1 Receive</text>
+  <text x="214" y="122" class="s">idempotency key</text>
+  <text x="214" y="138" class="s">duplicate → ignored</text>
+  <text x="214" y="154" class="s">state: received</text>
+  <path class="l" d="M170 125H198"/>
+
+  <!-- classify -->
+  <rect class="box ai" x="350" y="80" width="130" height="90"/>
+  <text x="364" y="102" class="t">2 Classify (LLM)</text>
+  <text x="364" y="122" class="s">JSON: lang, category,</text>
+  <text x="364" y="138" class="s">intent, urgency, conf.</text>
+  <text x="364" y="154" class="s">+ safety net, fallback</text>
+  <path class="l" d="M320 125H348"/>
+
+  <!-- retrieve -->
+  <rect class="box" x="510" y="80" width="130" height="90"/>
+  <text x="524" y="102" class="t">3 Retrieve</text>
+  <text x="524" y="122" class="s">BM25, 23 AR/EN articles</text>
+  <text x="524" y="138" class="s">coverage score</text>
+  <text x="524" y="154" class="s">hits stored on the run</text>
+  <path class="l" d="M480 125H508"/>
+
+  <!-- crm -->
+  <rect class="box" x="670" y="80" width="140" height="90"/>
+  <text x="684" y="102" class="t">4 CRM</text>
+  <text x="684" y="122" class="s">priority + SLA timer</text>
+  <text x="684" y="138" class="s">assign least-loaded</text>
+  <text x="684" y="154" class="s">lead + follow-up</text>
+  <path class="l" d="M640 125H668"/>
+
+  <!-- draft -->
+  <rect class="box ai" x="840" y="80" width="140" height="90"/>
+  <text x="854" y="102" class="t">5 Draft (LLM)</text>
+  <text x="854" y="122" class="s">cites KB articles</text>
+  <text x="854" y="138" class="s">grounding checks</text>
+  <text x="854" y="154" class="s">or template / holding</text>
+  <path class="l" d="M810 125H838"/>
+
+  <!-- policy -->
+  <rect class="box warn" x="640" y="210" width="340" height="70"/>
+  <text x="654" y="232" class="t">6 Routing policy (deterministic)</text>
+  <text x="654" y="252" class="s">injection · sensitive · low confidence · complaint · no knowledge ·</text>
+  <text x="654" y="268" class="s">partnership · failed grounding → escalate, else auto-draft</text>
+  <path class="l" d="M910 170V208"/>
+
+  <!-- awaiting / escalated -->
+  <rect class="box human" x="640" y="310" width="160" height="80"/>
+  <text x="654" y="332" class="t">awaiting_approval</text>
+  <text x="654" y="352" class="s">AI draft in approval queue</text>
+  <text x="654" y="368" class="s">approve · edit · reject</text>
+  <rect class="box warn" x="820" y="310" width="160" height="80"/>
+  <text x="834" y="332" class="t">escalated</text>
+  <text x="834" y="352" class="s">holding reply, owner set</text>
+  <text x="834" y="368" class="s">human decides or writes</text>
+  <path class="l" d="M720 280V308"/>
+  <path class="l" d="M900 280V308"/>
+
+  <!-- approved / send -->
+  <rect class="box human" x="400" y="310" width="200" height="80"/>
+  <text x="414" y="332" class="t">7 Human approval → send</text>
+  <text x="414" y="352" class="s">sandbox by default · Telegram live</text>
+  <text x="414" y="368" class="s">one outbound per draft (idempotent)</text>
+  <path class="l" d="M640 350H602"/>
+  <path class="l" d="M900 390V410H500V392"/>
+
+  <!-- logging -->
+  <rect class="box" x="20" y="230" width="350" height="160"/>
+  <text x="34" y="252" class="t">8 Log everything</text>
+  <text x="34" y="274" class="s">workflow_events: every step, attempt, duration, error</text>
+  <text x="34" y="292" class="s">audit_log: system and human actions (who, what, when)</text>
+  <text x="34" y="310" class="s">llm_calls: model, prompt@version#hash, latency, tokens, cost</text>
+  <text x="34" y="328" class="s">webhook_events: key, payload SHA-256, signature, duplicates</text>
+  <text x="34" y="350" class="t">Failures</text>
+  <text x="34" y="370" class="s">step retried (bounded, timeout) → state failed + failed_step</text>
+  <text x="34" y="386" class="s">"Retry" resumes from that step · restart resumes in-flight runs</text>
+  <path class="l" d="M400 350H372"/>
+</svg>
