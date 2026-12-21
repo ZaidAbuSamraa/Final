@@ -1,0 +1,28 @@
+# Never commit secrets or local data
+# secrets
+.env
+.env.*
+!.env.example
+
+# python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+backend/data/*.db
+backend/data/*.db-*
+
+# node
+node_modules/
+frontend/.next/
+frontend/out/
+*.tsbuildinfo
+next-env.d.ts
+
+# misc
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+.claude/
+# eval results (backend/eval/results/*.json) are committed as test evidence

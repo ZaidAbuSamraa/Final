@@ -1,0 +1,166 @@
+{
+  "_note": "Synthetic knowledge base for the fictional store 'Sahel Tech' (smart-home devices). Prices in USD. Written for this training project; not a real business.",
+  "articles": [
+    {
+      "id": "FAQ-SHIP-01", "kind": "faq",
+      "title_en": "Delivery times and delivery cost", "title_ar": "مدة التوصيل وتكلفته",
+      "body_en": "Orders are delivered within 2-4 business days in major cities and 5-7 business days elsewhere. Delivery is free for orders over $100; otherwise a flat $5 fee applies. Orders placed before 2 PM on a business day ship the same day.",
+      "body_ar": "يتم توصيل الطلبات خلال 2-4 أيام عمل في المدن الرئيسية وخلال 5-7 أيام عمل في باقي المناطق. التوصيل مجاني للطلبات التي تزيد عن 100 دولار، وإلا تُضاف رسوم ثابتة قدرها 5 دولارات. الطلبات التي تتم قبل الساعة 2 ظهراً في يوم عمل تُشحن في نفس اليوم.",
+      "tags": ["delivery", "shipping", "ship", "arrive", "how long", "توصيل", "شحن", "يوصل", "توصل", "مدة", "رسوم التوصيل"]
+    },
+    {
+      "id": "FAQ-TRACK-01", "kind": "faq",
+      "title_en": "Order status and tracking", "title_ar": "حالة الطلب وتتبعه",
+      "body_en": "Every order has an ID like ST-10234. You receive a tracking link by SMS and email once the order ships. If tracking shows no update for 3 business days, send us your order ID and we open an investigation with the courier within 1 business day.",
+      "body_ar": "لكل طلب رقم مثل ST-10234. تصلك رسالة نصية وبريد إلكتروني فيهما رابط التتبع بمجرد شحن الطلب. إذا لم يتغير التتبع لمدة 3 أيام عمل، أرسل لنا رقم الطلب وسنفتح تحقيقاً مع شركة الشحن خلال يوم عمل واحد.",
+      "tags": ["order", "tracking", "track", "status", "late", "delayed", "where is my order", "not arrived", "طلب", "طلبية", "تتبع", "تأخر", "متأخر", "وين الطلب", "لم يصل", "ما وصل"]
+    },
+    {
+      "id": "POL-RET-01", "kind": "policy",
+      "title_en": "Returns and exchanges policy", "title_ar": "سياسة الإرجاع والاستبدال",
+      "body_en": "Unused products in their original packaging can be returned within 14 days of delivery. Opened products can be exchanged within 14 days only if they are defective. Return shipping is free for defective items; otherwise $5 is deducted from the refund. To start a return, reply with your order ID.",
+      "body_ar": "يمكن إرجاع المنتجات غير المستخدمة في عبوتها الأصلية خلال 14 يوماً من التوصيل. المنتجات المفتوحة يمكن استبدالها خلال 14 يوماً فقط إذا كانت معيبة. شحن الإرجاع مجاني للمنتجات المعيبة، وإلا يُخصم 5 دولارات من المبلغ المسترد. لبدء الإرجاع، أرسل لنا رقم الطلب.",
+      "tags": ["return", "exchange", "send back", "replace", "wrong item", "إرجاع", "ارجاع", "استبدال", "تبديل", "رجع", "منتج خطأ"]
+    },
+    {
+      "id": "POL-REF-01", "kind": "policy",
+      "title_en": "Refunds", "title_ar": "استرداد المبالغ",
+      "body_en": "Refunds are issued to the original payment method within 7 business days after the returned item passes inspection. Cash-on-delivery orders are refunded by bank transfer. Support agents cannot approve refunds in chat; every refund is confirmed by the billing team after inspection.",
+      "body_ar": "يُعاد المبلغ إلى وسيلة الدفع الأصلية خلال 7 أيام عمل بعد فحص المنتج المُرجع وقبوله. طلبات الدفع عند الاستلام تُسترد بتحويل بنكي. لا يستطيع موظفو الدعم الموافقة على الاسترداد عبر المحادثة؛ كل استرداد يؤكده فريق المحاسبة بعد الفحص.",
+      "tags": ["refund", "money back", "reimburse", "استرداد", "استرجاع المبلغ", "ارجاع الفلوس", "مصاري", "فلوسي"]
+    },
+    {
+      "id": "POL-WAR-01", "kind": "policy",
+      "title_en": "Warranty", "title_ar": "الضمان",
+      "body_en": "All Sahel devices carry a 12-month warranty against manufacturing defects; the Smart Lock and the Smart Thermostat carry 24 months. A warranty claim needs the order ID or invoice and the device serial number. Physical damage and water damage are not covered.",
+      "body_ar": "جميع أجهزة ساحل مشمولة بضمان 12 شهراً ضد عيوب التصنيع، والقفل الذكي والثرموستات الذكي مشمولان بضمان 24 شهراً. يحتاج طلب الضمان إلى رقم الطلب أو الفاتورة والرقم التسلسلي للجهاز. الأضرار الناتجة عن الكسر أو الماء غير مشمولة.",
+      "tags": ["warranty", "guarantee", "defect", "broken", "faulty", "repair", "ضمان", "كفالة", "عطل", "خربان", "معطل", "تصليح"]
+    },
+    {
+      "id": "FAQ-PAY-01", "kind": "faq",
+      "title_en": "Payment methods", "title_ar": "طرق الدفع",
+      "body_en": "We accept Visa, Mastercard, cash on delivery for orders up to $500, and bank transfer for business orders. We never ask for your card number, CVV or password by chat, email or phone.",
+      "body_ar": "نقبل فيزا وماستركارد والدفع عند الاستلام للطلبات حتى 500 دولار، والتحويل البنكي لطلبات الشركات. لا نطلب أبداً رقم بطاقتك أو رمز CVV أو كلمة المرور عبر المحادثة أو البريد أو الهاتف.",
+      "tags": ["payment", "pay", "visa", "mastercard", "cash on delivery", "card", "دفع", "الدفع عند الاستلام", "بطاقة", "فيزا", "كاش"]
+    },
+    {
+      "id": "FAQ-PAY-02", "kind": "faq",
+      "title_en": "Failed payments and double charges", "title_ar": "فشل الدفع والخصم المزدوج",
+      "body_en": "If a payment failed but money left your account, the bank normally reverses the hold within 5 business days. If you were charged twice, send the order ID and the date of the charge; the billing team checks it within 2 business days.",
+      "body_ar": "إذا فشلت عملية الدفع لكن تم خصم المبلغ من حسابك، يقوم البنك عادةً بإلغاء الحجز خلال 5 أيام عمل. إذا تم الخصم مرتين، أرسل رقم الطلب وتاريخ الخصم وسيتحقق فريق المحاسبة من ذلك خلال يومي عمل.",
+      "tags": ["charged twice", "double charge", "payment failed", "deducted", "خصم مرتين", "انخصم", "خصم", "فشل الدفع", "سحب المبلغ"]
+    },
+    {
+      "id": "FAQ-B2B-01", "kind": "faq",
+      "title_en": "Business and bulk orders", "title_ar": "طلبات الشركات والكميات",
+      "body_en": "Business customers get 5% off orders of 10 or more units of one product and 10% off orders of 50 or more units. Our sales team sends a written quote within 1 business day and can arrange installation for projects. Invoices with a tax number are available.",
+      "body_ar": "تحصل الشركات على خصم 5% على طلبات 10 وحدات أو أكثر من نفس المنتج، وخصم 10% على طلبات 50 وحدة أو أكثر. يرسل فريق المبيعات عرض سعر مكتوباً خلال يوم عمل واحد ويمكنه ترتيب التركيب للمشاريع. تتوفر فواتير برقم ضريبي.",
+      "tags": ["bulk", "wholesale", "business", "company", "quote", "quotation", "discount", "units", "project", "جملة", "شركة", "عرض سعر", "كمية", "خصم", "مشروع", "فندق", "مكتب"]
+    },
+    {
+      "id": "FAQ-INST-01", "kind": "faq",
+      "title_en": "Installation service", "title_ar": "خدمة التركيب",
+      "body_en": "Professional installation is available for $25 per device (cameras, doorbells, locks and thermostats) in major cities and is booked 2-3 days in advance.",
+      "body_ar": "تتوفر خدمة التركيب الاحترافي مقابل 25 دولاراً لكل جهاز (الكاميرات وأجراس الأبواب والأقفال والثرموستات) في المدن الرئيسية، ويتم الحجز قبل 2-3 أيام.",
+      "tags": ["installation", "install", "technician", "setup", "تركيب", "فني", "تركيبه", "يركب"]
+    },
+    {
+      "id": "FAQ-HOURS-01", "kind": "faq",
+      "title_en": "Support hours and channels", "title_ar": "ساعات الدعم وقنوات التواصل",
+      "body_en": "Support is available Sunday to Thursday 9:00-18:00 and Saturday 10:00-14:00 by chat, email and WhatsApp. Complaints receive a reply from a team lead within 24 hours.",
+      "body_ar": "الدعم متاح من الأحد إلى الخميس من 9:00 حتى 18:00 ويوم السبت من 10:00 حتى 14:00 عبر المحادثة والبريد الإلكتروني وواتساب. تحصل الشكاوى على رد من قائد الفريق خلال 24 ساعة.",
+      "tags": ["hours", "open", "working hours", "contact", "phone", "ساعات", "دوام", "تواصل", "رقم", "متى تفتحون"]
+    },
+    {
+      "id": "FAQ-ACC-01", "kind": "faq",
+      "title_en": "App account and password reset", "title_ar": "حساب التطبيق واستعادة كلمة المرور",
+      "body_en": "To reset your Sahel Home app password, tap 'Forgot password' on the login screen and follow the email link, which is valid for 30 minutes. If you no longer have access to your email, contact support; for security we verify ownership before changing account details.",
+      "body_ar": "لاستعادة كلمة مرور تطبيق ساحل هوم، اضغط على \"نسيت كلمة المرور\" في شاشة الدخول واتبع الرابط المرسل إلى بريدك، وهو صالح لمدة 30 دقيقة. إذا لم يعد بريدك متاحاً، تواصل مع الدعم؛ وللأمان نتحقق من ملكية الحساب قبل تغيير بياناته.",
+      "tags": ["password", "login", "account", "app", "sign in", "locked", "كلمة المرور", "كلمة السر", "حساب", "تسجيل الدخول", "التطبيق", "باسورد"]
+    },
+    {
+      "id": "FAQ-TECH-01", "kind": "faq",
+      "title_en": "Device does not connect to Wi-Fi", "title_ar": "الجهاز لا يتصل بشبكة الواي فاي",
+      "body_en": "Sahel devices use 2.4 GHz Wi-Fi only. Make sure the router's 2.4 GHz band is on and keep the device within 10 meters of the router. Then hold the reset button for 5 seconds until the light blinks fast and add the device again in the Sahel Home app.",
+      "body_ar": "أجهزة ساحل تعمل على شبكة واي فاي 2.4 جيجاهرتز فقط. تأكد من تفعيل نطاق 2.4 جيجاهرتز في الراوتر وأن الجهاز على بعد 10 أمتار كحد أقصى من الراوتر. ثم اضغط زر إعادة الضبط لمدة 5 ثوانٍ حتى يومض الضوء بسرعة وأضف الجهاز من جديد في تطبيق ساحل هوم.",
+      "tags": ["wifi", "wi-fi", "connect", "connection", "pairing", "offline", "not working", "reset", "واي فاي", "وايفاي", "اتصال", "يتصل", "ما بيشبك", "شبكة", "لا يعمل", "ريست"]
+    },
+    {
+      "id": "FAQ-TECH-02", "kind": "faq",
+      "title_en": "Camera offline or not recording", "title_ar": "الكاميرا غير متصلة أو لا تسجل",
+      "body_en": "If a Security Camera Pro shows offline, unplug it for 10 seconds and plug it back in, and check that the microSD card (up to 256 GB) is inserted. Cloud recording requires the Sahel Cloud plan at $3 per month per camera.",
+      "body_ar": "إذا ظهرت كاميرا الحماية برو غير متصلة، افصلها عن الكهرباء لمدة 10 ثوانٍ ثم أعد توصيلها، وتأكد من تركيب بطاقة الذاكرة microSD (حتى 256 جيجابايت). التسجيل السحابي يتطلب اشتراك ساحل كلاود بسعر 3 دولارات شهرياً لكل كاميرا.",
+      "tags": ["camera", "recording", "offline", "cloud", "sd card", "كاميرا", "تسجيل", "لا تسجل", "غير متصلة", "ذاكرة"]
+    },
+    {
+      "id": "FAQ-COMP-01", "kind": "policy",
+      "title_en": "How complaints are handled", "title_ar": "آلية التعامل مع الشكاوى",
+      "body_en": "Every complaint gets a ticket and a reply from a team lead within 24 hours. Compensation, refunds outside the policy and goodwill credits are decided only by a team lead after review.",
+      "body_ar": "تحصل كل شكوى على رقم تذكرة ورد من قائد الفريق خلال 24 ساعة. التعويضات والاستردادات خارج السياسة والرصيد التعويضي يقررها قائد الفريق فقط بعد المراجعة.",
+      "tags": ["complaint", "unhappy", "angry", "bad service", "manager", "compensation", "شكوى", "زعلان", "سيئ", "مدير", "تعويض", "خدمة سيئة"]
+    },
+    {
+      "id": "POL-PRIV-01", "kind": "policy",
+      "title_en": "Privacy and personal data", "title_ar": "الخصوصية والبيانات الشخصية",
+      "body_en": "We keep only the data needed to serve your orders. You can ask for a copy or the deletion of your personal data; requests are handled by our data protection officer within 30 days.",
+      "body_ar": "نحتفظ فقط بالبيانات اللازمة لخدمة طلباتك. يمكنك طلب نسخة من بياناتك الشخصية أو حذفها، ويتولى مسؤول حماية البيانات هذه الطلبات خلال 30 يوماً.",
+      "tags": ["privacy", "personal data", "delete my data", "gdpr", "خصوصية", "بياناتي", "حذف بياناتي", "بيانات شخصية"]
+    },
+    {
+      "id": "PRD-PLUG-01", "kind": "product",
+      "title_en": "Sahel Smart Plug", "title_ar": "قابس ساحل الذكي",
+      "body_en": "Price: $19 (pack of 4: $69). Controls any appliance up to 16 A from the app, with energy monitoring. Works with Alexa and Google Assistant. Availability: in stock.",
+      "body_ar": "السعر: 19 دولاراً (عبوة من 4 قطع: 69 دولاراً). يتحكم بأي جهاز حتى 16 أمبير من التطبيق مع مراقبة استهلاك الطاقة. يعمل مع أليكسا ومساعد جوجل. التوفر: متوفر.",
+      "tags": ["smart plug", "plug", "socket", "قابس", "بلج", "فيشة", "مقبس"]
+    },
+    {
+      "id": "PRD-BULB-01", "kind": "product",
+      "title_en": "Sahel Smart Bulb", "title_ar": "مصباح ساحل الذكي",
+      "body_en": "Price: $12. E27 base, 9 W, 16 million colours, dimmable. Availability: in stock.",
+      "body_ar": "السعر: 12 دولاراً. قاعدة E27، قدرة 9 واط، 16 مليون لون، قابل للتعتيم. التوفر: متوفر.",
+      "tags": ["bulb", "light", "lamp", "مصباح", "لمبة", "ضوء", "إضاءة"]
+    },
+    {
+      "id": "PRD-CAM-01", "kind": "product",
+      "title_en": "Sahel Security Camera Pro", "title_ar": "كاميرا ساحل للحماية برو",
+      "body_en": "Price: $89. 2K video, night vision up to 10 m, two-way audio, IP65 outdoor rating, microSD up to 256 GB. Availability: in stock.",
+      "body_ar": "السعر: 89 دولاراً. فيديو بدقة 2K، رؤية ليلية حتى 10 أمتار، صوت باتجاهين، مقاومة للعوامل الخارجية IP65، بطاقة microSD حتى 256 جيجابايت. التوفر: متوفرة.",
+      "tags": ["camera", "security camera", "cctv", "surveillance", "كاميرا", "كاميرات", "مراقبة", "كاميرا مراقبة"]
+    },
+    {
+      "id": "PRD-DOOR-01", "kind": "product",
+      "title_en": "Sahel Video Doorbell", "title_ar": "جرس ساحل بالفيديو",
+      "body_en": "Price: $119. 1080p video, motion alerts, rechargeable battery lasting up to 4 months. Availability: out of stock; restock expected in about 2 weeks.",
+      "body_ar": "السعر: 119 دولاراً. فيديو بدقة 1080p، تنبيهات الحركة، بطارية قابلة للشحن تدوم حتى 4 أشهر. التوفر: غير متوفر حالياً، ومن المتوقع توفره خلال أسبوعين تقريباً.",
+      "tags": ["doorbell", "video doorbell", "bell", "جرس", "جرس الباب", "انتركم"]
+    },
+    {
+      "id": "PRD-THERM-01", "kind": "product",
+      "title_en": "Sahel Smart Thermostat", "title_ar": "ثرموستات ساحل الذكي",
+      "body_en": "Price: $149. Schedules and remote control from the app, works with most 24 V heating and cooling systems, 24-month warranty. Availability: in stock.",
+      "body_ar": "السعر: 149 دولاراً. جدولة وتحكم عن بعد من التطبيق، يعمل مع معظم أنظمة التدفئة والتبريد بجهد 24 فولت، ضمان 24 شهراً. التوفر: متوفر.",
+      "tags": ["thermostat", "ac", "air conditioning", "heating", "ثرموستات", "تكييف", "مكيف", "تدفئة", "حرارة"]
+    },
+    {
+      "id": "PRD-HUB-01", "kind": "product",
+      "title_en": "Sahel Home Hub", "title_ar": "وحدة ساحل المركزية",
+      "body_en": "Price: $79. Connects up to 100 Zigbee devices and runs automations locally without internet. Availability: in stock.",
+      "body_ar": "السعر: 79 دولاراً. تربط حتى 100 جهاز زيجبي وتشغّل الأتمتة محلياً بدون إنترنت. التوفر: متوفرة.",
+      "tags": ["hub", "zigbee", "gateway", "automation", "هب", "وحدة مركزية", "بوابة", "أتمتة"]
+    },
+    {
+      "id": "PRD-MESH-01", "kind": "product",
+      "title_en": "Sahel Mesh Wi-Fi (3-pack)", "title_ar": "شبكة ساحل الشبكية واي فاي (3 قطع)",
+      "body_en": "Price: $199. Covers up to 450 m², Wi-Fi 6, supports up to 150 devices. Availability: low stock.",
+      "body_ar": "السعر: 199 دولاراً. يغطي حتى 450 متراً مربعاً، واي فاي 6، يدعم حتى 150 جهازاً. التوفر: كمية محدودة.",
+      "tags": ["mesh", "router", "wifi system", "coverage", "راوتر", "ميش", "تغطية", "مقوي"]
+    },
+    {
+      "id": "PRD-LOCK-01", "kind": "product",
+      "title_en": "Sahel Smart Lock", "title_ar": "قفل ساحل الذكي",
+      "body_en": "Price: $179. Unlock by fingerprint, PIN code or app, 24-month warranty, batteries last about 8 months. Availability: in stock.",
+      "body_ar": "السعر: 179 دولاراً. فتح بالبصمة أو الرمز السري أو التطبيق، ضمان 24 شهراً، تدوم البطاريات حوالي 8 أشهر. التوفر: متوفر.",
+      "tags": ["lock", "smart lock", "door lock", "fingerprint", "قفل", "قفل ذكي", "بصمة", "باب"]
+    }
+  ]
+}
