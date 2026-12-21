@@ -244,3 +244,36 @@ async def test_safety_net_fills_entities_and_flags_the_model_missed(settings):
     assert res.generated_by == "llm" and e.quantity == 60 and e.products == ["Smart Lock"] and e.order_id == "ST-10234"
     assert res.output.is_sensitive and "legal_threat" in res.output.sensitive_reasons
     assert {"entities.quantity", "entities.products", "sensitive:legal_threat"} <= set(res.safety_net)
+
+
+async def test_telegram_long_polling_ingests_text_updates_once(settings):
+    import asyncio
+
+    from sqlalchemy import func, select
+
+    from app import db
+    from app.channels.telegram_poll import poll_forever
+    from app.models import Message
+
+    settings.telegram_bot_token = "123:TEST"
+    stop, started, calls = asyncio.Event(), [], {"n": 0}
+    text = {"update_id": 10, "message": {"message_id": 1, "chat": {"id": 900000001},
+                                         "from": {"first_name": "Sam"}, "text": "Do you ship to Jenin?"}}
+    sticker = {"update_id": 11, "message": {"message_id": 2, "chat": {"id": 900000001}, "sticker": {}}}
+
+    def updates(request):
+        calls["n"] += 1
+        if calls["n"] == 1:
+            return httpx.Response(200, json={"ok": True, "result": [text, sticker]})
+        if calls["n"] == 2:  # Telegram redelivers when the offset was not acknowledged; must stay idempotent
+            assert request.url.params["offset"] == "12"
+            return httpx.Response(200, json={"ok": True, "result": [text]})
+        stop.set()
+        return httpx.Response(200, json={"ok": True, "result": []})
+
+    with respx.mock() as mock:
+        mock.get("https://api.telegram.org/bot123:TEST/getUpdates").mock(side_effect=updates)
+        await asyncio.wait_for(poll_forever(settings, started.append, stop), timeout=5)
+    assert len(started) == 1
+    with db.SessionLocal() as s:
+        assert s.scalar(select(func.count()).select_from(Message)) == 1
