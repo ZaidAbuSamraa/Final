@@ -38,11 +38,14 @@ from .models import Asset, Brand, Campaign, ContentItem, ItemVersion, ModelCall,
 from .platforms import PLATFORMS
 from .prompts import (ANALYSIS_PROMPT, ARABIC_STYLE, COPY_PROMPT, ENGLISH_STYLE, HARD_RULES, IMAGE_PROMPT, IMAGE_STYLE_SUFFIX,
                       PLAN_PROMPT, REVIEW_PROMPT, REVISE_PROMPT, SECURITY, PromptTemplate, platform_rules)
-from .schemas import (BODY_MODELS, CHECKLIST, STAGES, BriefAnalysis, CampaignBrief, CopyOutput, ImageAttributes,
+from .schemas import (BODY_MODELS, CHECKLIST, STAGES, WEEK, BriefAnalysis, CampaignBrief, CopyOutput, ImageAttributes,
                       PlanOutput, ReviewOutput, RevisionOutput)
 from .textutil import ARABIC_LETTER, detect_injection
 
 log = logging.getLogger("marketing_engine.pipeline")
+PLAN_PARTS = (range(1, 5), range(5, 8))
+PLAN_POSITION = 200  # items are ordered: Arabic copy, English copy, plan
+REVISE_BATCH = 3  # items rewritten per request
 LANG_NAME = {"ar": "Arabic", "en": "English"}
 
 
@@ -274,28 +277,33 @@ class Pipeline:
         with db.SessionLocal() as s:
             campaign, brief, context = self._load(s, campaign_id)
             analysis, fail = campaign.analysis, self._fail(campaign, "plan")
-            if any(i.kind == "plan_day" for i in campaign.items):
-                return "skipped: plan already exists"
         langs, writer = brief.languages, self.providers.writer(brief.language)
         rule = ("Fill both ar and en for every day with the same idea, each written natively." if len(langs) == 2 else
                 f"Fill only {langs[0]}; set {'en' if langs[0] == 'ar' else 'ar'} to null.")
-        plan: PlanOutput = await self._call(
-            writer, PLAN_PROMPT,
-            {**context, "analysis": self._analysis_text(analysis, langs), "platform_rules": platform_rules(brief.platforms),
-             "hard_rules": HARD_RULES, "style": style_for(set(langs)),
-             "language_rule": rule},
-            PlanOutput, campaign_id=campaign_id, purpose="plan", max_tokens=1500 + 900 * len(langs), fail=fail,
-            context={"platforms": brief.platforms, "languages": langs})
-        with db.SessionLocal() as s:
-            campaign = s.get(Campaign, campaign_id)
-            for day in sorted(plan.days, key=lambda d: d.day):
-                item = ContentItem(campaign_id=campaign_id, key=f"plan_day.{day.day}", kind="plan_day",
-                                   language=brief.language, platform=day.platform, position=200 + day.day)
-                s.add(item)
-                s.flush()
-                self._add_version(s, campaign, item, day.model_dump(), source="generated",
-                                  author=writer.model)
-            s.commit()
+        for days in PLAN_PARTS:  # two short answers instead of one long one; a finished part survives a later failure
+            with db.SessionLocal() as s:
+                done = {i.position - PLAN_POSITION: i.current.body for i in s.get(Campaign, campaign_id).items if i.kind == "plan_day"}
+            calendar = {d: brief.platforms[(d - 1) % len(brief.platforms)] for d in days if d not in done}
+            if not calendar:
+                continue
+            earlier = [f"day {d}: " + " / ".join(b[x]["theme"] for x in ("ar", "en") if b.get(x)) for d, b in sorted(done.items())]
+            plan: PlanOutput = await self._call(
+                writer, PLAN_PROMPT,
+                {**context, "analysis": self._analysis_text(analysis, langs), "hard_rules": HARD_RULES, "style": style_for(set(langs)),
+                 "platform_rules": platform_rules(sorted(set(calendar.values()), key=brief.platforms.index)), "language_rule": rule,
+                 "calendar": "\n".join(f"day {d}: {p}, role: {WEEK[d - 1]}" for d, p in calendar.items()),
+                 "already_planned": _xml_safe("\n".join(earlier)) or "nothing yet"},
+                PlanOutput, campaign_id=campaign_id, purpose="plan", max_tokens=600 + 200 * len(langs) * len(calendar), fail=fail,
+                context={"calendar": calendar, "languages": langs})
+            with db.SessionLocal() as s:
+                campaign = s.get(Campaign, campaign_id)
+                for day in plan.days:
+                    item = ContentItem(campaign_id=campaign_id, key=f"plan_day.{day.day}", kind="plan_day",
+                                       language=brief.language, platform=day.platform, position=PLAN_POSITION + day.day)
+                    s.add(item)
+                    s.flush()
+                    self._add_version(s, campaign, item, day.model_dump(), source="generated", author=writer.model)
+                s.commit()
         return "seven days planned"
 
     async def _review(self, campaign_id: str) -> str:
@@ -319,7 +327,19 @@ class Pipeline:
         copy = [k for k in keys if k not in plan]
         for language, group in (("ar", [k for k in copy if ".ar" in k]), ("en", [k for k in copy if ".en" in k]), ("plan", plan)):
             if group:
-                await self._ai_review_group(campaign_id, group, language, fail=fail, interactive=interactive)
+                await self._in_parts(group, lambda part, language=language: self._ai_review_group(
+                    campaign_id, part, language, fail=fail, interactive=interactive))
+
+    @staticmethod
+    async def _in_parts(keys: list[str], work: Callable[[list[str]], Awaitable[Any]]) -> list[Any]:
+        """Run `work` for all keys; if the answer does not fit in one response, halve the list and try again."""
+        try:
+            return [await work(keys)]
+        except LLMError as exc:
+            if not exc.truncated or len(keys) < 2:
+                raise
+        half = (len(keys) + 1) // 2
+        return await Pipeline._in_parts(keys[:half], work) + await Pipeline._in_parts(keys[half:], work)
 
     async def _ai_review_group(self, campaign_id: str, keys: list[str], group: str, *, fail: bool, interactive: bool) -> None:
         with db.SessionLocal() as s:
@@ -373,8 +393,10 @@ class Pipeline:
             changed: list[str] = []
             english = [k for k in keys if ".en" in k]
             for group in (english, [k for k in keys if k not in english]):  # one writer model per request
-                for start in range(0, len(group), 4):
-                    changed += await self._revise(campaign_id, group[start:start + 4], source="revised")
+                for start in range(0, len(group), REVISE_BATCH):
+                    for done in await self._in_parts(group[start:start + REVISE_BATCH],
+                                                     lambda part: self._revise(campaign_id, part, source="revised")):
+                        changed += done
             revised_total += len(changed)
             self._event(campaign_id, "revision", "warning" if len(changed) < len(keys) else "completed",
                         f"round {round_no}: {len(changed)} of {len(keys)} items rewritten", keys=keys)

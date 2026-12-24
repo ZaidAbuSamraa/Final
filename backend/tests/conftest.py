@@ -106,8 +106,8 @@ def good_plan(system: str, user: str) -> dict:
     brief = json.loads(_between(user, "brief"))
     langs = ["ar", "en"] if brief["language"] == "both" else [brief["language"]]
     days = []
-    for d in range(1, 8):
-        p = brief["platforms"][d % len(brief["platforms"])]
+    for d, p in re.findall(r"^day (\d): (\w+), role", _between(user, "calendar"), re.M):
+        d = int(d)
         days.append({"day": d, "platform": p, "format": "video" if p == "tiktok" else "post", "slot": "evening", "goal": f"Goal {d}",
                      "visual_idea": "A close-up of the table", "fact_ids": ["F1"],
                      "ar": {"theme": f"فكرة اليوم {'أبجدهوز'[d - 1]}", "caption": "نشارككم تفاصيل يومنا ببساطة.", "hashtags": ["#بساطة"]} if "ar" in langs else None,

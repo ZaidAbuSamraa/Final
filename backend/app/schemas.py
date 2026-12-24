@@ -227,17 +227,20 @@ class CopyOutput(Strict):
         return self
 
 
+WEEK = ("introduce", "explain how it is made or works", "show the product or service in use", "engage with a question",
+        "prove one point with facts", "present the offer or the price", "close with a clear invitation")
+
+
 class PlanOutput(Strict):
+    """A part of the week. The calendar (which day goes to which platform) is decided in code and passed as context."""
+
     days: list[PlanDayBody]
 
     @model_validator(mode="after")
-    def seven_days(self, info: ValidationInfo):
-        if sorted(d.day for d in self.days) != list(range(1, 8)):
-            raise ValueError("need exactly 7 entries, one for each day 1-7")
-        wanted = set((info.context or {}).get("platforms") or [])
-        used = {d.platform for d in self.days}
-        if wanted and used != wanted:
-            raise ValueError(f"use every requested platform and no other: {', '.join(sorted(wanted))}")
+    def follows_the_calendar(self, info: ValidationInfo):
+        wanted: dict[int, str] = (info.context or {}).get("calendar") or {}
+        if {d.day: d.platform for d in self.days} != wanted or len(self.days) != len(wanted):
+            raise ValueError("return exactly these days: " + ", ".join(f"day {d} on {p}" for d, p in wanted.items()))
         return self
 
 

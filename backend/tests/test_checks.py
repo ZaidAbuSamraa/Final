@@ -172,12 +172,12 @@ def _day(n, platform="instagram", fmt="post"):
             "ar": None, "en": {"theme": "Theme", "caption": "A caption for today", "hashtags": []}}
 
 
-def test_plan_needs_seven_different_days_all_platforms_and_languages():
-    good = {"days": [_day(n, "facebook" if n == 3 else "instagram") for n in range(1, 8)]}
-    ctx = {"platforms": ["instagram", "facebook"], "languages": ["en"]}
+def test_plan_must_follow_the_calendar_and_languages():
+    good = {"days": [_day(1), _day(2, "facebook")]}
+    ctx = {"calendar": {1: "instagram", 2: "facebook"}, "languages": ["en"]}
     assert PlanOutput.model_validate(good, context=ctx)
-    for bad, context in (({"days": good["days"][:6]}, ctx), ({"days": [_day(1)] * 7}, ctx), ({"days": [_day(n) for n in range(1, 8)]}, ctx),
-                         (good, {**ctx, "languages": ["ar", "en"]})):
+    for bad, context in (({"days": good["days"][:1]}, ctx), ({"days": [_day(1)] * 2}, ctx), ({"days": [_day(1), _day(2)]}, ctx),
+                         ({"days": [*good["days"], _day(1)]}, ctx), (good, {**ctx, "languages": ["ar", "en"]})):
         with pytest.raises(ValidationError):
             PlanOutput.model_validate(bad, context=context)
     with pytest.raises(ValidationError):

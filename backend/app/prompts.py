@@ -168,18 +168,18 @@ COPY_PROMPT = PromptTemplate(
 )
 
 PLAN_PROMPT = PromptTemplate(
-    name="plan_week", version="v3", schema=PLAN_SCHEMA, temperature=0.5,
-    system="""You plan a seven-day social content calendar and return one JSON object with exactly 7 days (day 1 to 7).
+    name="plan_week", version="v4", schema=PLAN_SCHEMA, temperature=0.5,
+    system="""You write part of a seven-day social content calendar and return one JSON object with exactly the days
+listed in <calendar>, each on the platform given there and with the role given there.
 
-- Tell a story over the week: introduce, explain, show, engage, prove with facts, offer, close. No two days share a theme.
-- Use only these platforms, and each at least once. format must be one of the formats listed for the platform:
+- Together the days tell one story. No two days share a theme or an opening, including the days in <already_planned>.
+- format must be one of the formats listed for the platform:
 {platform_rules}
 - goal: what the post should achieve (English). visual_idea: one concrete shot or layout (English).
 - slot: a suggested part of the day. {language_rule}
-- theme: a 2-6 word title in the same language as the caption (never the step name "introduce", "offer"...).
+- theme: a 2-6 word title in the same language as the caption (never the role itself).
 - caption: ready to post, 1-3 short sentences (max 220 characters, max 180 for X), without hashtags. hashtags: 1-3 in the
-  caption's language,
-  plus the brand's required hashtags on day 1 and day 7.
+  caption's language, plus the brand's required hashtags on day 1 and day 7.
 
 {hard_rules}
 {style}
@@ -187,7 +187,13 @@ PLAN_PROMPT = PromptTemplate(
     user_template=CONTEXT + """
 <analysis>
 {analysis}
-</analysis>""",
+</analysis>
+<calendar>
+{calendar}
+</calendar>
+<already_planned>
+{already_planned}
+</already_planned>""",
 )
 
 REVIEW_PROMPT = PromptTemplate(

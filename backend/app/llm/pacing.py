@@ -4,20 +4,20 @@ Groq (and other OpenAI-compatible providers) report the remaining token budget i
 `max_tokens` for every request. Waiting before sending is better than sending a request that is certain to be rejected:
 rejected requests cost time and count against the daily quota.
 
-Some models also have an output-tokens-per-minute limit (OTPM) that is not in the headers, only in the text of the error.
-A request whose expected output is above it can never succeed, however long we wait, so the limit is learned from the
-first error; later requests are kept below it and spread over time.
+Some models also have an output-tokens-per-minute limit (OTPM) that is not in the headers, only in the text of a 429.
+Measured on Groq (24 December 2026): the counter drains evenly over a minute, and the size of a new request is estimated
+from our recent answers, not from max_tokens. When that estimate is above the limit, waiting never helps. So the limit is
+learned from the first error, and from then on every request asks for less than one minute's worth of output.
 """
 from __future__ import annotations
 
 import asyncio
 import re
 import time
-from collections import deque
 from collections.abc import Mapping
 from dataclasses import dataclass, field
 
-_OTPM = re.compile(r"output tokens per minute.*?Limit (\d+).*?Requested (\d+)", re.S)
+_OTPM = re.compile(r"output tokens per minute.*?Limit (\d+)(?:, Used (\d+))?, Requested (\d+)", re.S)
 CHARS_PER_TOKEN = 2.5  # deliberately low: Arabic needs more tokens per character than English
 
 
@@ -27,40 +27,32 @@ class TokenPacer:
     remaining: float = 0.0
     updated: float = field(default_factory=time.monotonic)
     out_limit: float = 0.0  # output tokens per minute; 0 = none seen
-    out_ratio: float = 0.0  # expected output / max_tokens, as the provider estimates it
-    out_used: deque[tuple[float, float]] = field(default_factory=deque)  # (time, output tokens) of the last minute
+    out_expected: float = 0.0  # what the provider expects the next answer to use
+    out_used: float = 0.0
+    out_updated: float = field(default_factory=time.monotonic)
 
-    def learn_output_limit(self, error_text: str, max_tokens: int) -> bool:
-        """Read an OTPM limit from a 429 body. True if this request was too large to ever pass."""
+    def learn_output_limit(self, error_text: str) -> bool:
+        """Read an OTPM limit from a 429 body. True if the request was too large to ever pass."""
         if not (m := _OTPM.search(error_text)):
             return False
-        limit, requested = float(m[1]), float(m[2])
-        self.out_limit, self.out_ratio = limit, max(self.out_ratio, requested / max(1, max_tokens))
-        return requested > limit
+        self.out_limit, self.out_expected = float(m[1]), float(m[3])
+        self.out_used, self.out_updated = float(m[2] or 0), time.monotonic()
+        return self.out_expected > self.out_limit
 
     def cap(self, max_tokens: int) -> int:
-        """The largest max_tokens the output limit accepts."""
-        if not self.out_limit or not self.out_ratio:
-            return max_tokens
-        return min(max_tokens, int(self.out_limit * 0.95 / self.out_ratio))
+        return min(max_tokens, int(self.out_limit * 0.95)) if self.out_limit else max_tokens
 
     def used_output(self, tokens: int) -> None:
-        self.out_used.append((time.monotonic(), tokens))
+        self.out_used, self.out_updated = self._output_now() + tokens, time.monotonic()
+
+    def _output_now(self) -> float:
+        return max(0.0, self.out_used - (time.monotonic() - self.out_updated) * self.out_limit / 60)
 
     def _output_wait_s(self, max_tokens: int) -> float:
         if not self.out_limit:
             return 0.0
-        now = time.monotonic()
-        while self.out_used and now - self.out_used[0][0] > 60:
-            self.out_used.popleft()
-        free = self.out_limit - max_tokens * self.out_ratio - sum(n for _, n in self.out_used)
-        for at, n in self.out_used:
-            if free >= 0:
-                return 0.0
-            free += n
-            if free >= 0:
-                return 61 - (now - at)
-        return 0.0
+        need = min(max_tokens, self.out_expected)
+        return min(90.0, max(0.0, self._output_now() + need - self.out_limit) / (self.out_limit / 60) + 1)
 
     def observe(self, headers: Mapping[str, str]) -> None:
         try:

@@ -16,7 +16,8 @@ from app.config import get_settings
 from app.imaging.reference import ImageRejected, store_reference
 from app.llm import CallRecorder, LLMError, build_provider, call_structured
 from app.llm.base import ImageInput
-from app.llm.pacing import _pacers
+from app.llm.pacing import _pacers, pacer_for
+from app.pipeline import Pipeline
 from app.prompts import IMAGE_PROMPT
 from app.schemas import ImageAttributes
 from app.security import redact
@@ -314,10 +315,31 @@ async def test_hidden_output_token_limit_is_learned_and_respected(groq):
     provider, route = groq
     body = {"error": {"message": "Request too large for model on output tokens per minute (OTPM): Limit 1000, Requested 1448."}}
     route.mock(side_effect=[httpx.Response(429, json=body, headers={"retry-after": "30"}), _answer(json.dumps(SEEN))])
-    _, rec = await _call(provider, max_tokens=3500)
-    sent = [json.loads(c.request.content)["max_tokens"] for c in route.calls]
-    assert sent[0] == 3500 and 2000 < sent[1] < 2417, "2417 tokens would be expected to use the full 1000"
-    pacer = next(iter(_pacers.values()))
-    assert pacer.cap(500) == 500 and list(pacer.out_used)[0][1] == 5
-    pacer.used_output(990)
-    assert 50 < pacer._output_wait_s(1000) <= 61, "the next request waits until the last minute's output has expired"
+    waits = []
+    pacer = pacer_for(provider.base_url, provider.model)
+
+    async def reserve(chars, max_tokens):
+        waits.append(pacer._output_wait_s(max_tokens))
+    pacer.reserve = reserve
+    await _call(provider, max_tokens=3500)
+    assert [json.loads(c.request.content)["max_tokens"] for c in route.calls] == [3500, 950]
+    assert waits[0] == 0 and waits[1] <= 1, "nothing used yet, so no long wait"
+
+    pacer.used_output(500)
+    assert 26 < pacer._output_wait_s(950) < 30, "455 tokens too many at 1000 per minute"
+    assert pacer.learn_output_limit("output tokens per minute (OTPM): Limit 1000, Used 553, Requested 950") is False
+
+
+async def test_answer_cut_at_the_cap_is_not_retried_but_split(groq, models):
+    provider, route = groq
+    pacer_for(provider.base_url, provider.model).learn_output_limit("output tokens per minute: Limit 1000, Requested 1448")
+    route.mock(return_value=httpx.Response(200, json={"choices": [{"message": {"content": "{"}, "finish_reason": "length"}]}))
+    with pytest.raises(LLMError, match="truncated") as caught:
+        await _call(provider, max_tokens=3000)
+    assert route.call_count == 1 and caught.value.truncated
+
+    async def work(keys):
+        if len(keys) > 2:
+            raise caught.value
+        return keys
+    assert await Pipeline._in_parts(["a", "b", "c", "d", "e"], work) == [["a", "b"], ["c"], ["d", "e"]]
