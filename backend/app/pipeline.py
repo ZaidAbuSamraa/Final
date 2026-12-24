@@ -348,6 +348,9 @@ class Pipeline:
             items = [i for i in campaign.items if i.key in keys]
             content = "\n".join(f"### {i.key}" + (f" ({i.platform})" if i.platform else "") + "\n"
                                 + _xml_safe(full_text(i.kind, i.language, i.current.body)) for i in items)
+            brief_doc = json.loads(context["brief"])
+            brief_doc.pop("must_include", None)  # checked in code, word for word
+            context["brief"] = _xml_safe(json.dumps(brief_doc, ensure_ascii=False))
         out: ReviewOutput = await self._call(
             reviewer, REVIEW_PROMPT,
             {**context, "checklist": "\n".join(f"- {k}: {v}" for k, v in CHECKLIST.items()), "content": content},

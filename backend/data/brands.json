@@ -5,7 +5,7 @@
     "name_ar": "وادي الزيتون",
     "description": "A fictional family olive-oil producer that sells directly to households.",
     "voice": "Warm, generous and grounded. Speaks like a family member who invites you to the table. Simple words, real places and hands, no luxury clichés.",
-    "dos": ["Mention the family grove and the harvest", "Address the reader in the plural in Arabic (مائدتكم)"],
+    "dos": ["Mention the family grove and the harvest", "Address the reader in the plural in Arabic", "المفردات المعتمدة: «بستان العائلة» وليس «الحديقة»، «نكهة فاكهية»، «لمسة فلفلية خفيفة»، «معصور على البارد»، «توصيل مجاني»"],
     "donts": ["No health or medical claims", "No comparison with other brands", "No pressure selling"],
     "banned_terms": ["cheap", "luxury", "superfood", "رخيص", "فاخر"],
     "required_hashtags": ["#ZaytounValley"],

@@ -150,7 +150,7 @@ export default function NewCampaign() {
           )}
           <ErrorBanner error={error} />
           <button type="submit" className="primary" disabled={busy || !brief.platforms.length || !brief.objectives.length}>{busy ? <span className="spinner" /> : "Generate campaign"}</button>
-          <p className="muted small">Takes one to three minutes on the free tier. You review everything before it can be exported as approved.</p>
+          <p className="muted small">Takes about three to eight minutes on the free tier, mostly waiting for its per-minute limits. You review everything before it can be exported as approved.</p>
         </div>
       </div>
     </form>
