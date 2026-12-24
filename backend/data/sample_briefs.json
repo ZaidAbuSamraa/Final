@@ -1,0 +1,58 @@
+[
+  {
+    "key": "olive-oil", "name": "Zaytoun Valley: new-harvest olive oil", "sample_image": "olive-oil",
+    "brief": {
+      "title": "New harvest at your table",
+      "brand_id": "br-zaytoun",
+      "product_name": "Zaytoun Valley Extra Virgin Olive Oil",
+      "product_name_ar": "زيت زيتون بكر ممتاز من وادي الزيتون",
+      "product_type": "product",
+      "description": "Extra virgin olive oil from this season's harvest, bottled by the family that grows the olives and sold directly to households.",
+      "facts": [
+        "Cold-pressed within 24 hours of picking",
+        "Olives come only from the family's own grove",
+        "Sold in a 500 ml dark glass bottle",
+        "Price: 14 USD per bottle",
+        "Harvest season: October and November 2026",
+        "Fruity taste with a light peppery finish"
+      ],
+      "offer": "Free delivery on orders of 3 bottles or more until 31 January 2027",
+      "audience": "Families who cook at home every day and care about where their food comes from, ages 28-55",
+      "objectives": ["launch", "sales"],
+      "tone": "warm",
+      "language": "both",
+      "platforms": ["instagram", "facebook"],
+      "constraints": ["No health claims of any kind", "Always state the end date when the delivery offer is mentioned"],
+      "must_include": ["new harvest", "الموسم الجديد"],
+      "link": "https://zaytoun-valley.example/harvest"
+    }
+  },
+  {
+    "key": "clinic-app", "name": "Rafeeq Desk: clinic appointment scheduling", "sample_image": "clinic-app",
+    "brief": {
+      "title": "A calmer front desk",
+      "brand_id": "br-rafeeq",
+      "product_name": "Rafeeq Desk",
+      "product_name_ar": "رفيق ديسك",
+      "product_type": "service",
+      "description": "Online appointment scheduling for small clinics: patients book a free slot, the front desk sees one shared calendar, and reminders go out automatically.",
+      "facts": [
+        "14-day free trial, no credit card needed",
+        "9 USD per month for each front-desk user after the trial",
+        "Automatic appointment reminders by SMS",
+        "The interface is available in Arabic and English",
+        "One shared calendar for all doctors in the clinic",
+        "Setup takes one working day with help from the support team"
+      ],
+      "offer": "",
+      "audience": "Owners and receptionists of small private clinics with 1 to 10 doctors",
+      "objectives": ["leads", "awareness"],
+      "tone": "professional",
+      "language": "both",
+      "platforms": ["linkedin", "x"],
+      "constraints": ["No promises about revenue, growth or fewer missed appointments", "Do not name competitors"],
+      "must_include": ["free trial", "تجربة مجانية"],
+      "link": "https://rafeeq-desk.example/trial"
+    }
+  }
+]

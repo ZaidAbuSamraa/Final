@@ -1,0 +1,26 @@
+[
+  {
+    "id": "br-zaytoun",
+    "name": "Zaytoun Valley",
+    "name_ar": "وادي الزيتون",
+    "description": "A fictional family olive-oil producer that sells directly to households.",
+    "voice": "Warm, generous and grounded. Speaks like a family member who invites you to the table. Simple words, real places and hands, no luxury clichés.",
+    "dos": ["Mention the family grove and the harvest", "Address the reader in the plural in Arabic (مائدتكم)"],
+    "donts": ["No health or medical claims", "No comparison with other brands", "No pressure selling"],
+    "banned_terms": ["cheap", "luxury", "superfood", "رخيص", "فاخر"],
+    "required_hashtags": ["#ZaytounValley"],
+    "colors": {"primary": "#4a5d23", "accent": "#d9a441", "background": "#faf6ec", "text": "#2b2b22"}
+  },
+  {
+    "id": "br-rafeeq",
+    "name": "Rafeeq Desk",
+    "name_ar": "رفيق ديسك",
+    "description": "A fictional appointment-scheduling service for small clinics.",
+    "voice": "Clear, calm and professional. Talks about the clinic's working day, not about technology. Short sentences, no jargon.",
+    "dos": ["Show the time and calm the front desk gains", "Speak to clinic owners and receptionists"],
+    "donts": ["No medical outcomes or patient-health claims", "No promises about revenue", "No jokes about patients"],
+    "banned_terms": ["revolutionary", "disrupt", "ثوري", "hack"],
+    "required_hashtags": ["#RafeeqDesk"],
+    "colors": {"primary": "#0f4c5c", "accent": "#fb8b24", "background": "#f4f8f9", "text": "#12262b"}
+  }
+]

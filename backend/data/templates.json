@@ -1,0 +1,14 @@
+[
+  {"key": "launch", "name": "Product launch", "name_ar": "إطلاق منتج", "description": "Introduce something new and explain why it exists.",
+   "defaults": {"objectives": ["launch", "awareness"], "tone": "warm", "platforms": ["instagram", "facebook"], "constraints": ["Do not say the product is the first or only one of its kind"]},
+   "ask_for": ["What is new about it?", "Price and size", "Where and from when is it available?"]},
+  {"key": "offer", "name": "Limited offer", "name_ar": "عرض لفترة محدودة", "description": "Promote a real discount with clear conditions.",
+   "defaults": {"objectives": ["sales"], "tone": "bold", "platforms": ["instagram", "x", "facebook"], "constraints": ["State the end date of the offer wherever the offer is mentioned", "No false urgency"]},
+   "ask_for": ["Exact discount", "End date", "Who can use it, and any conditions"]},
+  {"key": "service", "name": "B2B service", "name_ar": "خدمة للشركات", "description": "Explain a service to business buyers and collect leads.",
+   "defaults": {"objectives": ["leads", "awareness"], "tone": "professional", "platforms": ["linkedin", "x"], "constraints": ["No promises about revenue or results", "Do not name competitors"]},
+   "ask_for": ["Which daily problem does it solve?", "Price or trial terms", "What does setup need?"]},
+  {"key": "education", "name": "Educational series", "name_ar": "سلسلة توعوية", "description": "Teach the audience something useful related to the product.",
+   "defaults": {"objectives": ["engagement", "awareness"], "tone": "educational", "platforms": ["instagram", "tiktok"], "constraints": ["Advice must come from the listed facts"]},
+   "ask_for": ["Which questions do customers ask most?", "Facts you can prove"]}
+]
