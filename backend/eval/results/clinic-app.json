@@ -1,0 +1,1575 @@
+{
+ "id": "7622019709354065",
+ "title": "A calmer front desk",
+ "status": "in_review",
+ "stage": "done",
+ "error": null,
+ "brand": {
+  "id": "br-rafeeq",
+  "name": "Rafeeq Desk",
+  "name_ar": "رفيق ديسك",
+  "description": "A fictional appointment-scheduling service for small clinics.",
+  "voice": "Clear, calm and professional. Talks about the clinic's working day, not about technology. Short sentences, no jargon.",
+  "dos": [
+   "Show the time and calm the front desk gains",
+   "Speak to clinic owners and receptionists"
+  ],
+  "donts": [
+   "No medical outcomes or patient-health claims",
+   "No promises about revenue",
+   "No jokes about patients"
+  ],
+  "banned_terms": [
+   "revolutionary",
+   "disrupt",
+   "ثوري",
+   "hack"
+  ],
+  "required_hashtags": [
+   "#RafeeqDesk"
+  ],
+  "colors": {
+   "primary": "#0f4c5c",
+   "accent": "#fb8b24",
+   "background": "#f4f8f9",
+   "text": "#12262b"
+  },
+  "is_synthetic": true
+ },
+ "product_name": "Rafeeq Desk",
+ "language": "both",
+ "platforms": [
+  "linkedin",
+  "x"
+ ],
+ "items": {
+  "total": 17,
+  "approved": 0,
+  "pending": 17,
+  "rejected": 0,
+  "blocked": 0
+ },
+ "cover_asset_id": "d4854d1b153f4f08",
+ "created_at": "2026-12-24T10:26:33.514475+00:00",
+ "updated_at": "2026-12-24T10:29:23.768869+00:00",
+ "approved_by": null,
+ "brief": {
+  "title": "A calmer front desk",
+  "brand_id": "br-rafeeq",
+  "product_name": "Rafeeq Desk",
+  "product_name_ar": "رفيق ديسك",
+  "product_type": "service",
+  "description": "Online appointment scheduling for small clinics: patients book a free slot, the front desk sees one shared calendar, and reminders go out automatically.",
+  "facts": [
+   "14-day free trial, no credit card needed",
+   "9 USD per month for each front-desk user after the trial",
+   "Automatic appointment reminders by SMS",
+   "The interface is available in Arabic and English",
+   "One shared calendar for all doctors in the clinic",
+   "Setup takes one working day with help from the support team"
+  ],
+  "offer": "",
+  "audience": "Owners and receptionists of small private clinics with 1 to 10 doctors",
+  "objectives": [
+   "leads",
+   "awareness"
+  ],
+  "tone": "professional",
+  "language": "both",
+  "platforms": [
+   "linkedin",
+   "x"
+  ],
+  "constraints": [
+   "No promises about revenue, growth or fewer missed appointments",
+   "Do not name competitors"
+  ],
+  "must_include": [
+   "free trial",
+   "تجربة مجانية"
+  ],
+  "link": "https://rafeeq-desk.example/trial"
+ },
+ "analysis": {
+  "audience_insight": "Clinic owners and receptionists value a calm, organized front-desk experience that lets patients book easily without adding complexity.",
+  "key_messages": [
+   "Start a 14-day free trial with no credit-card required, so you can test the system risk-free. [F1]",
+   "After the trial, each front-desk user costs only $9 per month, keeping costs predictable for small clinics. [F2]",
+   "Automatic SMS reminders keep patients informed and reduce manual follow-up work. [F3]",
+   "All doctors share one calendar, simplifying coordination across the whole practice. [F5]"
+  ],
+  "angles": [
+   "A day-in-the-life view of a front desk that runs smoothly from the first patient call to the last appointment.",
+   "A side-by-side comparison of a paper-based schedule versus the shared digital calendar, highlighting calm and clarity.",
+   "A short story of a receptionist gaining back minutes each day thanks to automatic reminders and quick setup."
+  ],
+  "tone_guide_ar": "صوت واضح، هادئ ومهني. جمل قصيرة، لا تستخدم مصطلحات تقنية، وركز على تحسين يوم العمل في العيادة وليس على التكنولوجيا.",
+  "tone_guide_en": "Clear, calm and professional. Use short sentences, avoid jargon, and focus on the clinic’s workflow rather than technology.",
+  "risks": [
+   "Do not claim the service will increase revenue or reduce missed appointments.",
+   "Avoid mentioning any competitor names or making comparative statements.",
+   "Do not use banned terms such as “revolutionary” or “disrupt”.",
+   "Do not promise medical outcomes or patient-health benefits."
+  ],
+  "missing_info": [
+   "Exact support hours and response time for the one-day setup assistance.",
+   "Whether there are volume discounts for clinics with more than one front-desk user."
+  ],
+  "visual_concepts": [
+   {
+    "title": "Calm Front-Desk Workspace",
+    "prompt": "A tidy clinic reception desk with a sleek laptop displaying a light-green calendar grid, soft natural light from a window, empty space on the right for a headline, minimalistic composition, brand colors teal and orange subtly reflected in the screen."
+   },
+   {
+    "title": "Shared Calendar Overview",
+    "prompt": "A close-up of a tablet screen showing a shared appointment calendar with colored blocks for booked and free slots, soft overhead lighting, white background, ample negative space on the left for headline text, colors teal, orange, light green, and light blue."
+   }
+  ]
+ },
+ "approved_at": null,
+ "items_detail": [
+  {
+   "id": "947f4d369bf44cdc",
+   "key": "headlines.ar",
+   "kind": "headlines",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "يوم عمل هادئ لعيادتك",
+       "تجربة مجانية لمدة 14 يوماً",
+       "تذكيرات تلقائية للمواعيد"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:40.330930+00:00",
+     "rendered": {
+      "ar": "يوم عمل هادئ لعيادتك\nتجربة مجانية لمدة 14 يوماً\nتذكيرات تلقائية للمواعيد"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fc8026f4aa5540e6",
+   "key": "description.ar",
+   "kind": "description",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "short": "نظام مواعيد إلكتروني يسهّل عمل الاستقبال في العيادات الصغيرة. ابدأ تجربتك المجانية الآن.",
+      "long": "رفيق ديسك هو نظام مواعيد إلكتروني مصمم خصيصاً للعيادات الصغيرة. يتيح للمرضى حجز المواعيد بسهولة، ويوفر تقويماً مشتركاً لجميع الأطباء. التذكيرات تُرسل تلقائياً عبر الرسائل النصية لتقليل المتابعة اليدوية.\n\nتبدأ تجربتك بتجربة مجانية لمدة 14 يوماً دون الحاجة لبطاقة ائتمان. بعد انتهاء التجربة، يبلغ سعر الاشتراك 9 دولارات شهرياً لكل مستخدم في الاستقبال. النظام متاح باللغتين العربية والإنجليزية، ويتم تشغيله بالكامل في يوم عمل واحد بمساعدة فريق الدعم.",
+      "fact_ids": [
+       "F1",
+       "F2"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "format",
+       "field": "text",
+       "message": "The word \"تقويماً\" is a misspelling; the intended word is \"تقويمًا\" (shared calendar). This typo makes the Arabic read unnaturally. Suggestion: Replace with \"يوفر تقويمًا مشتركًا لجميع الأطباء.\"",
+       "quote": "يوفر تقويماً مشتركاً لجميع الأطباء.",
+       "source": "ai"
+      },
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "brand_tone",
+       "field": "text",
+       "message": "Sentence is longer than the brand's preference for short, calm statements. Suggestion: Split into two short sentences, e.g., \"يتيح للمرضى حجز المواعيد بسهولة. التذكيرات تُرسل تلقائيًا عبر الرسائل النصية لتقليل المتابعة اليدوية.\"",
+       "quote": "يتيح للمرضى حجز المواعيد بسهولة، ويوفر تقويماً مشتركاً لجميع الأطباء. التذكيرات تُرسل تلقائياً عبر الرسائل النصية لتقليل المتابعة اليدوية.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 4,
+      "format": 4
+     },
+     "created_at": "2026-12-24T10:26:40.339775+00:00",
+     "rendered": {
+      "ar": "نظام مواعيد إلكتروني يسهّل عمل الاستقبال في العيادات الصغيرة. ابدأ تجربتك المجانية الآن.\nرفيق ديسك هو نظام مواعيد إلكتروني مصمم خصيصاً للعيادات الصغيرة. يتيح للمرضى حجز المواعيد بسهولة، ويوفر تقويماً مشتركاً لجميع الأطباء. التذكيرات تُرسل تلقائياً عبر الرسائل النصية لتقليل المتابعة اليدوية.\n\nتبدأ تجربتك بتجربة مجانية لمدة 14 يوماً دون الحاجة لبطاقة ائتمان. بعد انتهاء التجربة، يبلغ سعر الاشتراك 9 دولارات شهرياً لكل مستخدم في الاستقبال. النظام متاح باللغتين العربية والإنجليزية، ويتم تشغيله بالكامل في يوم عمل واحد بمساعدة فريق الدعم."
+     }
+    }
+   ]
+  },
+  {
+   "id": "7da0d723bac849f6",
+   "key": "ctas.ar",
+   "kind": "ctas",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "ابدأ تجربتك المجانية",
+       "سجّل للتجربة المجانية",
+       "جرّب النظام مجاناً"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:40.344077+00:00",
+     "rendered": {
+      "ar": "ابدأ تجربتك المجانية\nسجّل للتجربة المجانية\nجرّب النظام مجاناً"
+     }
+    }
+   ]
+  },
+  {
+   "id": "c3416f7a91394c73",
+   "key": "caption.ar.linkedin",
+   "kind": "caption",
+   "language": "ar",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "hook": "هل يستهلك تنظيم المواعيد وقت فريق الاستقبال؟",
+      "body": "تخيل أن يتولى النظام متابعة المواعيد بدلاً من الاستقبال.\n\nتبدأ تجربتك مع رفيق ديسك بتجربة مجانية لمدة 14 يوماً. لا حاجة لإدخال بيانات بطاقة ائتمان.\n\nيوفر النظام تذكيرات تلقائية عبر الرسائل النصية، ويجمع مواعيد جميع الأطباء في تقويم مشترك واحد. هذا يضمن وضوحاً كاملاً في يوم عمل العيادة.\n\nالتشغيل الكامل يتم في يوم عمل واحد بمساعدة فريق الدعم.",
+      "cta": "ابدأ تجربتك الآن",
+      "hashtags": [
+       "#RafeeqDesk",
+       "#إدارة_العيادات"
+      ],
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5",
+       "F6"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "brand_tone",
+       "field": "text",
+       "message": "The rhetorical question and phrase \"بدلاً من الاستقبال\" adds a slightly informal tone; the brand prefers calm, factual statements. Suggestion: Rewrite as \"تنظيم المواعيد قد يستهلك وقت فريق الاستقبال. نظام رفيق ديسك يدير المتابعة تلقائيًا.\"",
+       "quote": "هل يستهلك تنظيم المواعيد وقت فريق الاستقبال؟ تخيل أن يتولى النظام متابعة المواعيد بدلاً من الاستقبال.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 4,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:40.351579+00:00",
+     "rendered": {
+      "ar": "هل يستهلك تنظيم المواعيد وقت فريق الاستقبال؟\n\nتخيل أن يتولى النظام متابعة المواعيد بدلاً من الاستقبال.\n\nتبدأ تجربتك مع رفيق ديسك بتجربة مجانية لمدة 14 يوماً. لا حاجة لإدخال بيانات بطاقة ائتمان.\n\nيوفر النظام تذكيرات تلقائية عبر الرسائل النصية، ويجمع مواعيد جميع الأطباء في تقويم مشترك واحد. هذا يضمن وضوحاً كاملاً في يوم عمل العيادة.\n\nالتشغيل الكامل يتم في يوم عمل واحد بمساعدة فريق الدعم.\n\nابدأ تجربتك الآن\n\n#RafeeqDesk #إدارة_العيادات"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d0759c14da3a4648",
+   "key": "caption.ar.x",
+   "kind": "caption",
+   "language": "ar",
+   "platform": "x",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "hook": "يوم عمل أبسط لعيادتك مع رفيق ديسك.",
+      "body": "تجربة مجانية لمدة 14 يوماً.\n\nتذكيرات تلقائية عبر الرسائل النصية، وتقويم مشترك لكل الأطباء.\n\nتشغيل النظام في يوم عمل واحد.",
+      "cta": "جرّبها الآن",
+      "hashtags": [
+       "#RafeeqDesk"
+      ],
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5",
+       "F6"
+      ]
+     },
+     "source": "revised",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": "the required phrase must appear word for word: “تجربة مجانية”",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:10.292955+00:00",
+     "rendered": {
+      "ar": "يوم عمل أبسط لعيادتك مع رفيق ديسك. تجربة مجانية لمدة 14 يوماً.\n\nتذكيرات تلقائية عبر الرسائل النصية، وتقويم مشترك لكل الأطباء.\n\nتشغيل النظام في يوم عمل واحد. جرّبها الآن #RafeeqDesk"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "hook": "يوم عمل أبسط لعيادتك مع رفيق ديسك.",
+      "body": "تجربتك مجانية لمدة 14 يوماً.\n\nتذكيرات تلقائية عبر الرسائل النصية، وتقويم مشترك لكل الأطباء.\n\nتشغيل النظام في يوم عمل واحد.",
+      "cta": "جرّبها الآن",
+      "hashtags": [
+       "#RafeeqDesk"
+      ],
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5",
+       "F6"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "missing_phrase",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "the required phrase must appear word for word: “تجربة مجانية”",
+       "quote": "",
+       "source": "rule"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:40.355660+00:00",
+     "rendered": {
+      "ar": "يوم عمل أبسط لعيادتك مع رفيق ديسك. تجربتك مجانية لمدة 14 يوماً.\n\nتذكيرات تلقائية عبر الرسائل النصية، وتقويم مشترك لكل الأطباء.\n\nتشغيل النظام في يوم عمل واحد. جرّبها الآن #RafeeqDesk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1d059816eb85422b",
+   "key": "headlines.en",
+   "kind": "headlines",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "Calm Your Front Desk with a 14-Day Free Trial",
+       "One Shared Calendar for Every Doctor – Try It Free",
+       "Automatic SMS Reminders, No Credit Card Needed"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:42.787420+00:00",
+     "rendered": {
+      "en": "Calm Your Front Desk with a 14-Day Free Trial\nOne Shared Calendar for Every Doctor – Try It Free\nAutomatic SMS Reminders, No Credit Card Needed"
+     }
+    }
+   ]
+  },
+  {
+   "id": "6417387d7b7446ad",
+   "key": "description.en",
+   "kind": "description",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "short": "Rafeeq Desk lets small clinics schedule appointments online. Try the 14-day free trial, then $9 per user each month.",
+      "long": "Rafeeq Desk is an online appointment-scheduling service designed for small clinics. With a 14-day free trial and no credit-card requirement, you can test the system. After the trial each front-desk user costs $9 per month, giving predictable pricing. The service provides a single shared calendar for all doctors and sends automatic SMS reminders, keeping patients informed without extra work. Setup is completed in one working day with support help.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F5",
+       "F6"
+      ]
+     },
+     "source": "revised",
+     "author": "openai/gpt-oss-120b",
+     "instruction": "guarantee claim without evidence in the brief",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:06.381085+00:00",
+     "rendered": {
+      "en": "Rafeeq Desk lets small clinics schedule appointments online. Try the 14-day free trial, then $9 per user each month.\nRafeeq Desk is an online appointment-scheduling service designed for small clinics. With a 14-day free trial and no credit-card requirement, you can test the system. After the trial each front-desk user costs $9 per month, giving predictable pricing. The service provides a single shared calendar for all doctors and sends automatic SMS reminders, keeping patients informed without extra work. Setup is completed in one working day with support help."
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "short": "Rafeeq Desk lets small clinics schedule appointments online. Try the 14-day free trial, then $9 per user each month.",
+      "long": "Rafeeq Desk is an online appointment-scheduling service designed for small clinics. With a 14-day free trial and no credit-card requirement, you can test the system risk-free. After the trial each front-desk user costs $9 per month, giving predictable pricing. The service provides a single shared calendar for all doctors and sends automatic SMS reminders, keeping patients informed without extra work. Setup is completed in one working day with support help.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F5"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "unsupported_claim",
+       "severity": "block",
+       "checklist": "accuracy",
+       "field": "long",
+       "message": "guarantee claim without evidence in the brief",
+       "quote": "risk-free",
+       "source": "rule"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:42.790629+00:00",
+     "rendered": {
+      "en": "Rafeeq Desk lets small clinics schedule appointments online. Try the 14-day free trial, then $9 per user each month.\nRafeeq Desk is an online appointment-scheduling service designed for small clinics. With a 14-day free trial and no credit-card requirement, you can test the system risk-free. After the trial each front-desk user costs $9 per month, giving predictable pricing. The service provides a single shared calendar for all doctors and sends automatic SMS reminders, keeping patients informed without extra work. Setup is completed in one working day with support help."
+     }
+    }
+   ]
+  },
+  {
+   "id": "752badbcb4174f66",
+   "key": "ctas.en",
+   "kind": "ctas",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "Start Free Trial",
+       "See Pricing",
+       "Book a Demo"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:42.792601+00:00",
+     "rendered": {
+      "en": "Start Free Trial\nSee Pricing\nBook a Demo"
+     }
+    }
+   ]
+  },
+  {
+   "id": "21cadb50e75e4b7c",
+   "key": "caption.en.linkedin",
+   "kind": "caption",
+   "language": "en",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "hook": "Managing appointments manually can overwhelm a small clinic.",
+      "body": "Front-desk staff spend valuable minutes juggling paper schedules and phone calls. That pressure can affect the whole day.\n\nRafeeq Desk offers a shared digital calendar for all doctors and automatic SMS reminders. The interface works in Arabic and English, and setup is completed in one working day with support help.\n\nStart a 14-day free trial, no credit-card needed, and see how calm the front desk can become.",
+      "cta": "Start your free trial today.",
+      "hashtags": [
+       "#RafeeqDesk",
+       "#ClinicManagement",
+       "#FrontDesk",
+       "#AppointmentScheduling"
+      ],
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:42.796532+00:00",
+     "rendered": {
+      "en": "Managing appointments manually can overwhelm a small clinic.\n\nFront-desk staff spend valuable minutes juggling paper schedules and phone calls. That pressure can affect the whole day.\n\nRafeeq Desk offers a shared digital calendar for all doctors and automatic SMS reminders. The interface works in Arabic and English, and setup is completed in one working day with support help.\n\nStart a 14-day free trial, no credit-card needed, and see how calm the front desk can become.\n\nStart your free trial today.\n\n#RafeeqDesk #ClinicManagement #FrontDesk #AppointmentScheduling"
+     }
+    }
+   ]
+  },
+  {
+   "id": "15e0aded0436435e",
+   "key": "caption.en.x",
+   "kind": "caption",
+   "language": "en",
+   "platform": "x",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "hook": "Small clinics: simplify scheduling",
+      "body": "Rafeeq Desk offers a shared calendar and automatic SMS reminders. Begin a 14-day free trial, no credit card needed.",
+      "cta": "Try it now",
+      "hashtags": [
+       "#RafeeqDesk",
+       "#FreeTrial"
+      ],
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:26:42.800044+00:00",
+     "rendered": {
+      "en": "Small clinics: simplify scheduling. Rafeeq Desk offers a shared calendar and automatic SMS reminders. Begin a 14-day free trial, no credit card needed. Try it now #RafeeqDesk #FreeTrial"
+     }
+    }
+   ]
+  },
+  {
+   "id": "904e015aa3b843fb",
+   "key": "plan_day.1",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 1,
+      "platform": "linkedin",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Introduce Rafeeq Desk and drive sign-ups for the free trial.",
+      "visual_idea": "A clean screenshot of the Rafeeq Desk interface showing a shared calendar with green free slots and orange booked blocks.",
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5"
+      ],
+      "ar": {
+       "theme": "يوم العمل في العيادة",
+       "caption": "صوت واضح، هادئ ومهني. جمل قصيرة، لا تستخدم مصطلحات تقنية، وركز على تحسين يوم العمل في العيادة وليس على التكنولوجيا.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#إدارة_العيادات"
+       ]
+      },
+      "en": {
+       "theme": "A Calm Front Desk",
+       "caption": "A calm front desk starts with a clear plan. Rafeeq Desk gives your team one shared calendar and automatic reminders. Start your 14-day free trial today.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#ClinicManagement"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "format",
+       "field": "text",
+       "message": "Arabic word \"مهني\" is misspelled as \"مهني\" (extra \"ي\"). Suggestion: Replace with \"صوت واضح، هادئ ومهني.\"",
+       "quote": "صوت واضح، هادئ ومهني.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 4
+     },
+     "created_at": "2026-12-24T10:27:23.340052+00:00",
+     "rendered": {
+      "ar": "صوت واضح، هادئ ومهني. جمل قصيرة، لا تستخدم مصطلحات تقنية، وركز على تحسين يوم العمل في العيادة وليس على التكنولوجيا.\n\n#RafeeqDesk #إدارة_العيادات",
+      "en": "A calm front desk starts with a clear plan. Rafeeq Desk gives your team one shared calendar and automatic reminders. Start your 14-day free trial today.\n\n#RafeeqDesk #ClinicManagement"
+     }
+    }
+   ]
+  },
+  {
+   "id": "fda82923a8864fc8",
+   "key": "plan_day.2",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "x",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 2,
+      "platform": "x",
+      "format": "post",
+      "slot": "midday",
+      "goal": "Explain the core workflow of the service simply.",
+      "visual_idea": "A simple three-step infographic showing a patient booking, a calendar update, and an SMS notification.",
+      "fact_ids": [
+       "F3",
+       "F5"
+      ],
+      "ar": {
+       "theme": "كيف يعمل النظام",
+       "caption": "كيف يعمل رفيق ديسك؟ المرضى يحجزون موعداً، تظهر المواعيد في تقويم مشترك، وتُرسل تذكيرات تلقائية.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      },
+      "en": {
+       "theme": "How It Works",
+       "caption": "How Rafeeq Desk works: Patients book a slot. It appears on your shared calendar. Automatic SMS reminders go out. Simple and clear.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:27:23.343881+00:00",
+     "rendered": {
+      "ar": "كيف يعمل رفيق ديسك؟ المرضى يحجزون موعداً، تظهر المواعيد في تقويم مشترك، وتُرسل تذكيرات تلقائية. #RafeeqDesk",
+      "en": "How Rafeeq Desk works: Patients book a slot. It appears on your shared calendar. Automatic SMS reminders go out. Simple and clear. #RafeeqDesk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "9c4a5fd42323406b",
+   "key": "plan_day.3",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 3,
+      "platform": "linkedin",
+      "format": "post",
+      "slot": "evening",
+      "goal": "Show the service in use and encourage trial sign-ups.",
+      "visual_idea": "A photo of a receptionist smiling while looking at a tablet displaying the Rafeeq Desk calendar.",
+      "fact_ids": [
+       "F1",
+       "F3",
+       "F5"
+      ],
+      "ar": {
+       "theme": "يوم عمل هادئ",
+       "caption": "تخيل يوم عمل هادئ. تقويم واحد واضح لكل الأطباء، وتذكيرات تُرسل تلقائياً. جرّب رفيق ديسك مجاناً لمدة 14 يوماً.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#تجربة_مجانية"
+       ]
+      },
+      "en": {
+       "theme": "A Calm Workday",
+       "caption": "Imagine a calm workday. One clear calendar for all doctors, and automatic reminders. Try Rafeeq Desk free for 14 days.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#FreeTrial"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:27:23.349847+00:00",
+     "rendered": {
+      "ar": "تخيل يوم عمل هادئ. تقويم واحد واضح لكل الأطباء، وتذكيرات تُرسل تلقائياً. جرّب رفيق ديسك مجاناً لمدة 14 يوماً.\n\n#RafeeqDesk #تجربة_مجانية",
+      "en": "Imagine a calm workday. One clear calendar for all doctors, and automatic reminders. Try Rafeeq Desk free for 14 days.\n\n#RafeeqDesk #FreeTrial"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2db2d6e87c504610",
+   "key": "plan_day.4",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "x",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 4,
+      "platform": "x",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Engage the audience and gather insights on their pain points.",
+      "visual_idea": "A simple text-based post with a question mark icon in the brand's dark teal color.",
+      "fact_ids": [],
+      "ar": {
+       "theme": "سؤال للمتابعين",
+       "caption": "ما أكبر تحدٍّ تواجهه في استقبال المرضى؟ أخبرنا في التعليقات.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      },
+      "en": {
+       "theme": "Your Challenge",
+       "caption": "What is your biggest challenge when receiving patients? Tell us in the comments.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:27:23.355283+00:00",
+     "rendered": {
+      "ar": "ما أكبر تحدٍّ تواجهه في استقبال المرضى؟ أخبرنا في التعليقات. #RafeeqDesk",
+      "en": "What is your biggest challenge when receiving patients? Tell us in the comments. #RafeeqDesk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "8bcde1305867459f",
+   "key": "plan_day.5",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 5,
+      "platform": "linkedin",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Demonstrate ease of implementation and language support to build confidence.",
+      "visual_idea": "Split screen showing the Arabic and English interface side-by-side with a '1 Day Setup' badge.",
+      "fact_ids": [
+       "F1",
+       "F4",
+       "F6"
+      ],
+      "ar": {
+       "theme": "إعداد سريع وسهل",
+       "caption": "تتطلب الإعداد يوم عمل واحد بمساعدة فريق الدعم. الواجهة متوفرة بالعربية والإنجليزية. جرّبها مجاناً لمدة 14 يوماً دون بطاقة ائتمانية.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#إدارة_العيادات"
+       ]
+      },
+      "en": {
+       "theme": "Quick and Easy Setup",
+       "caption": "Setup takes one working day with help from our support team. The interface is available in Arabic and English. Start your 14-day free trial, no credit card needed.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#ClinicManagement"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:28:10.819170+00:00",
+     "rendered": {
+      "ar": "تتطلب الإعداد يوم عمل واحد بمساعدة فريق الدعم. الواجهة متوفرة بالعربية والإنجليزية. جرّبها مجاناً لمدة 14 يوماً دون بطاقة ائتمانية.\n\n#RafeeqDesk #إدارة_العيادات",
+      "en": "Setup takes one working day with help from our support team. The interface is available in Arabic and English. Start your 14-day free trial, no credit card needed.\n\n#RafeeqDesk #ClinicManagement"
+     }
+    }
+   ]
+  },
+  {
+   "id": "89f47f8411e24c23",
+   "key": "plan_day.6",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "x",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 6,
+      "platform": "x",
+      "format": "post",
+      "slot": "midday",
+      "goal": "Present the simple pricing structure to remove cost barriers.",
+      "visual_idea": "Minimalist graphic with large text '$9/month' and a subtle calendar icon.",
+      "fact_ids": [
+       "F2"
+      ],
+      "ar": {
+       "theme": "سعر واضح ومباشر",
+       "caption": "بعد التجربة المجانية، التكلفة 9 دولارات شهرياً لكل مستخدم. بدون مفاجآت في الفاتورة. ابدأ تجربتك الآن.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      },
+      "en": {
+       "theme": "Clear Pricing",
+       "caption": "After your free trial, it's $9 per month per user. No hidden costs. Start your trial today.",
+       "hashtags": [
+        "#RafeeqDesk"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:28:10.822272+00:00",
+     "rendered": {
+      "ar": "بعد التجربة المجانية، التكلفة 9 دولارات شهرياً لكل مستخدم. بدون مفاجآت في الفاتورة. ابدأ تجربتك الآن. #RafeeqDesk",
+      "en": "After your free trial, it's $9 per month per user. No hidden costs. Start your trial today. #RafeeqDesk"
+     }
+    }
+   ]
+  },
+  {
+   "id": "48f9384322184fa3",
+   "key": "plan_day.7",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "linkedin",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 7,
+      "platform": "linkedin",
+      "format": "post",
+      "slot": "evening",
+      "goal": "Drive sign-ups for the free trial with a direct call to action.",
+      "visual_idea": "Clean image of a tidy front desk with a laptop open to the Rafeeq Dashboard and a 'Start Free Trial' button overlay.",
+      "fact_ids": [
+       "F1"
+      ],
+      "ar": {
+       "theme": "ابدأ تجربتك المجانية",
+       "caption": "جاهز لتجربة يوم عمل هادئ؟ ابدأ تجربتك المجانية لمدة 14 يوماً اليوم. لا حاجة لبطاقة ائتمانية. رابط في التعليقات.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#حجز_مواعيد"
+       ]
+      },
+      "en": {
+       "theme": "Start Your Free Trial",
+       "caption": "Ready for a calmer workday? Start your 14-day free trial today. No credit card required. Link in comments.",
+       "hashtags": [
+        "#RafeeqDesk",
+        "#AppointmentScheduling"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:28:10.825428+00:00",
+     "rendered": {
+      "ar": "جاهز لتجربة يوم عمل هادئ؟ ابدأ تجربتك المجانية لمدة 14 يوماً اليوم. لا حاجة لبطاقة ائتمانية. رابط في التعليقات.\n\n#RafeeqDesk #حجز_مواعيد",
+      "en": "Ready for a calmer workday? Start your 14-day free trial today. No credit card required. Link in comments.\n\n#RafeeqDesk #AppointmentScheduling"
+     }
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "8215e45f0b8e4255",
+   "campaign_id": "7622019709354065",
+   "kind": "reference",
+   "status": "ready",
+   "approval": "pending",
+   "media_type": "image/jpeg",
+   "width": 1024,
+   "height": 768,
+   "size_bytes": 44909,
+   "sha256": "fd4f93bb08548eaf71abbadd9d557006aa08a74a34d9979cc5daa0e8de36e00a",
+   "ai_generated": false,
+   "details": {
+    "rights": "synthetic",
+    "rights_note": "drawn by backend/scripts/make_samples.py",
+    "rights_confirmed": true,
+    "uploaded_by": "script"
+   },
+   "attributes": {
+    "product_type": "app screenshot of a scheduling interface",
+    "summary": "A digital scheduling interface titled 'Rafeeq Desk' for 'Monday', displaying a grid with columns for 'Dr. A', 'Dr. B', and 'Dr. C' and rows for times from 09:00 to 13:00. The grid contains colored blocks indicating 'Booked' (orange and dark teal) or 'Free slot' (light green) appointments.",
+    "colors": [
+     "white",
+     "dark teal",
+     "orange",
+     "light green",
+     "light blue"
+    ],
+    "materials": [],
+    "shape": "rectangular",
+    "visible_text": [
+     "Rafeeq Desk",
+     "Monday",
+     "Dr. A",
+     "Dr. B",
+     "Dr. C",
+     "09:00",
+     "Booked",
+     "Booked",
+     "10:00",
+     "Booked",
+     "11:00",
+     "Booked",
+     "Free slot",
+     "12:00",
+     "Free slot",
+     "13:00",
+     "Free slot",
+     "Booked"
+    ],
+    "setting": "digital interface",
+    "uncertain": []
+   },
+   "error": null,
+   "reviewed_by": null,
+   "created_at": "2026-12-24T10:26:33.497567+00:00"
+  },
+  {
+   "id": "d4854d1b153f4f08",
+   "campaign_id": "7622019709354065",
+   "kind": "generated",
+   "status": "ready",
+   "approval": "pending",
+   "media_type": "image/jpeg",
+   "width": 768,
+   "height": 768,
+   "size_bytes": 40054,
+   "sha256": "f659c5859ca6492b94adfda1d38106ee652182bef3f1b38a36e039cce82a81cf",
+   "ai_generated": true,
+   "details": {
+    "concept": "Calm Front-Desk Workspace",
+    "prompt": "A tidy clinic reception desk with a sleek laptop displaying a light-green calendar grid, soft natural light from a window, empty space on the right for a headline, minimalistic composition, brand colors teal and orange subtly reflected in the screen. Photographic, natural light, clean composition, copy space. No text, no letters, no logos, no watermark, no people's faces.",
+    "platform": "linkedin",
+    "seed": 274647016,
+    "requested_size": [
+     1024,
+     1024
+    ],
+    "provider": "pollinations",
+    "model": "pollinations-default",
+    "note": "Illustrative AI-generated scene. It is not a photograph of the actual product."
+   },
+   "attributes": null,
+   "error": null,
+   "reviewed_by": null,
+   "created_at": "2026-12-24T10:29:19.265528+00:00"
+  }
+ ],
+ "usage": {
+  "calls": 15,
+  "failed": 0,
+  "rate_limit_waits": 1,
+  "input_tokens": 22893,
+  "output_tokens": 6673,
+  "latency_ms": 26636,
+  "estimated_cost_usd": 0.026731,
+  "cost_complete": true
+ },
+ "events": [
+  {
+   "id": 1,
+   "stage": "vision",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:26:33.581688+00:00"
+  },
+  {
+   "id": 2,
+   "stage": "vision",
+   "status": "completed",
+   "message": "1 reference image(s) described by qwen/qwen3.8-27b",
+   "details": {},
+   "duration_ms": 1871,
+   "created_at": "2026-12-24T10:26:35.457593+00:00"
+  },
+  {
+   "id": 3,
+   "stage": "analysis",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:26:35.460569+00:00"
+  },
+  {
+   "id": 4,
+   "stage": "analysis",
+   "status": "completed",
+   "message": "4 key messages, 2 visual concepts",
+   "details": {},
+   "duration_ms": 1781,
+   "created_at": "2026-12-24T10:26:37.245443+00:00"
+  },
+  {
+   "id": 5,
+   "stage": "copy",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:26:37.254995+00:00"
+  },
+  {
+   "id": 6,
+   "stage": "copy",
+   "status": "completed",
+   "message": "copy written in Arabic and English for linkedin, x",
+   "details": {},
+   "duration_ms": 5546,
+   "created_at": "2026-12-24T10:26:42.812771+00:00"
+  },
+  {
+   "id": 7,
+   "stage": "plan",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:26:42.818687+00:00"
+  },
+  {
+   "id": 8,
+   "stage": "plan",
+   "status": "completed",
+   "message": "seven days planned",
+   "details": {},
+   "duration_ms": 88008,
+   "created_at": "2026-12-24T10:28:10.832278+00:00"
+  },
+  {
+   "id": 9,
+   "stage": "review",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:28:10.835106+00:00"
+  },
+  {
+   "id": 10,
+   "stage": "review",
+   "status": "completed",
+   "message": "17 items checked by the rules and by the model that did not write them: 2 blocking, 4 warnings",
+   "details": {},
+   "duration_ms": 38755,
+   "created_at": "2026-12-24T10:28:49.593238+00:00"
+  },
+  {
+   "id": 11,
+   "stage": "revision",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:28:49.596573+00:00"
+  },
+  {
+   "id": 12,
+   "stage": "revision",
+   "status": "completed",
+   "message": "round 1: 2 of 2 items rewritten",
+   "details": {
+    "keys": [
+     "caption.ar.x",
+     "description.en"
+    ]
+   },
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:10.296379+00:00"
+  },
+  {
+   "id": 13,
+   "stage": "revision",
+   "status": "completed",
+   "message": "2 revision(s); no blocking issue is left",
+   "details": {},
+   "duration_ms": 29657,
+   "created_at": "2026-12-24T10:29:19.256506+00:00"
+  },
+  {
+   "id": 14,
+   "stage": "visual",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:19.259643+00:00"
+  },
+  {
+   "id": 15,
+   "stage": "visual",
+   "status": "completed",
+   "message": "visual generated and labelled as AI-generated",
+   "details": {},
+   "duration_ms": 4500,
+   "created_at": "2026-12-24T10:29:23.762743+00:00"
+  }
+ ],
+ "model_calls": [
+  {
+   "id": 1,
+   "purpose": "vision",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "extract_image_attributes@v1#0527e3b2c59e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1822,
+   "input_tokens": 1981,
+   "output_tokens": 240,
+   "estimated_cost_usd": 0.002545,
+   "created_at": "2026-12-24T10:26:35.438175+00:00"
+  },
+  {
+   "id": 2,
+   "purpose": "analysis",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "analyse_brief@v1#c162fb7f27eb",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1754,
+   "input_tokens": 1189,
+   "output_tokens": 662,
+   "estimated_cost_usd": 0.000862,
+   "created_at": "2026-12-24T10:26:37.221173+00:00"
+  },
+  {
+   "id": 3,
+   "purpose": "copy_ar",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "write_copy@v2#e831785a53a3",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1927,
+   "input_tokens": 1640,
+   "output_tokens": 554,
+   "estimated_cost_usd": 0.003528,
+   "created_at": "2026-12-24T10:26:40.314701+00:00"
+  },
+  {
+   "id": 4,
+   "purpose": "copy_en",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "write_copy@v2#e831785a53a3",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2413,
+   "input_tokens": 1812,
+   "output_tokens": 1123,
+   "estimated_cost_usd": 0.001395,
+   "created_at": "2026-12-24T10:26:42.777856+00:00"
+  },
+  {
+   "id": 5,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": false,
+   "error": "rate limited by provider",
+   "latency_ms": 541,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": 0.0,
+   "created_at": "2026-12-24T10:26:59.591702+00:00"
+  },
+  {
+   "id": 6,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2210,
+   "input_tokens": 1749,
+   "output_tokens": 793,
+   "estimated_cost_usd": 0.004571,
+   "created_at": "2026-12-24T10:27:23.331830+00:00"
+  },
+  {
+   "id": 7,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1893,
+   "input_tokens": 1790,
+   "output_tokens": 623,
+   "estimated_cost_usd": 0.003924,
+   "created_at": "2026-12-24T10:28:10.811374+00:00"
+  },
+  {
+   "id": 8,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v4#714d79b5abe1",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2040,
+   "input_tokens": 1913,
+   "output_tokens": 1050,
+   "estimated_cost_usd": 0.001377,
+   "created_at": "2026-12-24T10:28:12.890275+00:00"
+  },
+  {
+   "id": 9,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v4#714d79b5abe1",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1521,
+   "input_tokens": 1528,
+   "output_tokens": 220,
+   "estimated_cost_usd": 0.002102,
+   "created_at": "2026-12-24T10:28:47.817779+00:00"
+  },
+  {
+   "id": 10,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v4#714d79b5abe1",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1724,
+   "input_tokens": 2161,
+   "output_tokens": 721,
+   "estimated_cost_usd": 0.001225,
+   "created_at": "2026-12-24T10:28:49.569223+00:00"
+  },
+  {
+   "id": 11,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 907,
+   "input_tokens": 1955,
+   "output_tokens": 273,
+   "estimated_cost_usd": 0.000839,
+   "created_at": "2026-12-24T10:29:06.370339+00:00"
+  },
+  {
+   "id": 12,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1319,
+   "input_tokens": 1909,
+   "output_tokens": 165,
+   "estimated_cost_usd": 0.002187,
+   "created_at": "2026-12-24T10:29:10.284397+00:00"
+  },
+  {
+   "id": 13,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v4#714d79b5abe1",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1061,
+   "input_tokens": 1642,
+   "output_tokens": 201,
+   "estimated_cost_usd": 0.000685,
+   "created_at": "2026-12-24T10:29:11.366124+00:00"
+  },
+  {
+   "id": 14,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v4#714d79b5abe1",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1039,
+   "input_tokens": 1624,
+   "output_tokens": 48,
+   "estimated_cost_usd": 0.001491,
+   "created_at": "2026-12-24T10:29:19.226322+00:00"
+  },
+  {
+   "id": 15,
+   "purpose": "image_generation",
+   "provider": "pollinations",
+   "model": "pollinations-default",
+   "prompt": "visual_concept@v1#c162fb7f27eb",
+   "ok": true,
+   "error": null,
+   "latency_ms": 4465,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": 0.0,
+   "created_at": "2026-12-24T10:29:23.735298+00:00"
+  }
+ ],
+ "audit": [
+  {
+   "id": 5,
+   "actor": "system",
+   "action": "campaign_ready_for_review",
+   "details": {},
+   "created_at": "2026-12-24T10:29:23.768621+00:00"
+  },
+  {
+   "id": 2,
+   "actor": "script",
+   "action": "campaign_created",
+   "details": {
+    "brand_id": "br-rafeeq"
+   },
+   "created_at": "2026-12-24T10:26:33.521355+00:00"
+  },
+  {
+   "id": 1,
+   "actor": "script",
+   "action": "reference_uploaded",
+   "details": {
+    "rights": "synthetic"
+   },
+   "created_at": "2026-12-24T10:26:33.500151+00:00"
+  }
+ ],
+ "sample_key": "clinic-app"
+}

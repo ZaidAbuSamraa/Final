@@ -141,6 +141,7 @@ def report(campaigns: list[dict[str, Any]], manual: dict[str, Any]) -> str:
     out += ["", "## 3. Checklist review of individual outputs", "", manual["note"], "", f"Reviewer: {manual['reviewer']}", ""]
     out += [f"- **{k.replace('_', ' ')}**: {v}" for k, v in CHECKLIST.items()]
     passed = total = 0
+    failures: list[tuple[str, str, str, bool, int]] = []
     body: list[str] = []
     for r in manual["reviews"]:
         c = next((x for x in campaigns if x["sample_key"] == r["campaign"]), None)
@@ -152,11 +153,21 @@ def report(campaigns: list[dict[str, Any]], manual: dict[str, Any]) -> str:
         stale = r["fingerprint"] != fingerprint(text)
         total += 1
         passed += not stale and all(r[k] for k in CHECKLIST_KEYS)
+        if failed := [k.replace("_", " ") for k in CHECKLIST_KEYS if not r[k]]:
+            failures.append((c["brand"]["name"], r["key"], ", ".join(failed), bool(rule_blocks(item, v, c)), min((v["scores"] or {"-": 0}).values())))
         marks = " | ".join("pass" if r[k] else "**fail**" for k in CHECKLIST_KEYS)
         body += ["", f"### {total}. {c['brand']['name']}: `{r['key']}` (version {v['version']})", "",
-                 "\n".join("> " + x for x in text.split("\n")), "", "| accuracy | relevance | brand tone | format |", "|---|---|---|---|",
+                 "\n".join("> " + x + ("  " if x else "") for x in text.split("\n")), "", "| accuracy | relevance | brand tone | format |", "|---|---|---|---|",
                  f"| {marks} |" if not stale else "| the text changed after this review | | | |", "", f"{r['comment']}"]
-    out += ["", f"**{passed} of {total}** reviewed outputs pass all four points.", *body, ""]
+    out += ["", f"**{passed} of {total}** reviewed outputs pass all four points as the pipeline wrote them.", "",
+            "### What the automatic review missed", "",
+            f"The pipeline had marked all {total} outputs as free of blocking issues. The {len(failures)} outputs below failed this reading. "
+            f"The rules were then extended; **{sum(f[3] for f in failures)} of {len(failures)}** are now blocked in code. "
+            "They were written after seeing these texts, so this is not a measure for new campaigns. The others need a person: "
+            "this is why no text can be exported as approved without one.", "",
+            "| Output | Fails on | AI reviewer's lowest score | Blocked by today's rules |", "|---|---|---|---|"]
+    out += [f"| {brand}: `{key}` | {points} | {low}/5 | {'yes' if now else 'no'} |" for brand, key, points, now, low in failures]
+    out += [*body, ""]
     return "\n".join(out)
 
 

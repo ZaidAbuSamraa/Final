@@ -1,11 +1,14 @@
 """The deterministic checklist, platform rules, text helpers and schemas."""
 from __future__ import annotations
 
+import re
+
 import pytest
 from pydantic import ValidationError
 
 from app.checks import blocking, check_item, contains, merge_ai_review
 from app.llm.pacing import TokenPacer, duration_s
+from app.pipeline import prompt_context
 from app.platforms import clean_hashtag, post_length, render_caption
 from app.schemas import BODY_MODELS, CampaignBrief, CaptionBody, ItemReview, PlanDayBody, PlanOutput
 from app.textutil import arabic_readability, detect_injection, normalize, numbers_in
@@ -59,6 +62,7 @@ def test_problems_in_english_are_blocked(text, code):
     ("زيت وادي الزيتون طبيعي وعضوي.", "unsupported_claim"),
     ("زيت وادي الزيتون بسعر ٢٠ دولاراً.", "unsupported_number"),
     ("زيت وادي الزيتون بخصم ٣٠٪.", "unsupported_number"),
+    ("زيت وادي الزيتون يضمن لكم طعماً رائعاً.", "unsupported_claim"),
     ("زيت وادي الزيتون بدون مفاجآت في الفاتورة.", "unsupported_claim"),
     ("زيت وادي الزيتون الفاخر.", "banned_term"),
     ("زيت وادي الزيتون fresh and tasty delivered today", "arabic_mixed_with_latin"),
@@ -102,6 +106,23 @@ def test_platform_limits():
     assert "too_few_hashtags" in codes(caption(hashtags=["#ZaytounValley"]), "warn")
 
 
+@pytest.mark.parametrize("lang,text,ok", [
+    ("en", "Zaytoun Valley: free delivery until 31 January 2027.", False),
+    ("en", "Zaytoun Valley: free delivery on 3 bottles.", False),
+    ("en", "Zaytoun Valley: free delivery when you order three bottles, until 31 January.", True),
+    ("en", "Zaytoun Valley: harvested by three generations.", True),
+    ("ar", "وادي الزيتون: توصيل مجاني حتى 31 يناير 2027.", False),
+    ("ar", "وادي الزيتون: توصيل مجاني لثلاث زجاجات أو أكثر حتى ٣١ يناير ٢٠٢٧.", True)])
+def test_offer_is_quoted_with_its_conditions(lang, text, ok):
+    assert ("incomplete_offer" not in codes(caption(lang, body=text), "block")) is ok
+
+
+def test_english_writer_gets_no_arabic_guidance():
+    docs = {x: prompt_context(BRIEF, get_brand(), [], x) for x in ("ar", "en")}
+    assert "Arabic" not in docs["en"]["brand"] and not re.search("[ء-ي]", docs["en"]["brand"] + docs["en"]["brief"])
+    assert "بستان العائلة" in docs["ar"]["brand"]
+
+
 def test_writing_instructions_returned_as_copy_are_blocked():
     """Seen with a real model: day 1 of a plan was the Arabic tone guide, and the reviewer model scored it 5/5."""
     guide = "صوت واضح وهادئ ومهني. جمل قصيرة، لا تستخدم مصطلحات تقنية."
@@ -122,9 +143,10 @@ def test_long_arabic_sentences_are_flagged():
 def test_ai_finding_needs_a_real_quote():
     review = ItemReview.model_validate({"key": "k", "scores": dict.fromkeys(("accuracy", "relevance", "brand_tone", "format"), 4), "findings": [
         {"checklist": "accuracy", "quote": "“from our grove”", "problem": "p", "suggestion": "s"},
-        {"checklist": "format", "quote": "not in the text", "problem": "p", "suggestion": ""}]})
+        {"checklist": "format", "quote": "not in the text", "problem": "p", "suggestion": ""},
+        {"checklist": "format", "quote": "Olives from", "problem": "typo", "suggestion": "Replace with “Olives from”."}]})
     issues, dropped = merge_ai_review(review, "Olives from our grove")
-    assert dropped == 1 and issues[0]["severity"] == "block" and issues[0]["source"] == "ai"
+    assert len(issues) == 1 and dropped == 2 and issues[0]["severity"] == "block" and issues[0]["source"] == "ai"
 
 
 def test_same_content_is_formatted_per_platform():

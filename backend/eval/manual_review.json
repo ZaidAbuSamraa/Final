@@ -1,0 +1,346 @@
+{
+ "note": "All 34 outputs of both campaigns were read, not a selection, in the version the pipeline handed over to people. The verdicts are strict: one wrong detail fails the point.",
+ "reviewer": "AI coding assistant (Claude), 24 December 2026. **The trainee still has to confirm these verdicts**, especially the Arabic ones; this section is not a human review until then.",
+ "reviews": [
+  {
+   "campaign": "olive-oil",
+   "key": "headlines.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Facts and offer are correct, natural Arabic.",
+   "fingerprint": "1d5b5d143914"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "description.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Every fact matches the brief. \"تم عصر\" is a little heavy; a matter of style.",
+   "fingerprint": "8aa325e70adb"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "ctas.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Clear, plural address as the brand asks.",
+   "fingerprint": "338af1659022"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "caption.ar.instagram",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"الموسم الجديد يبدأ الآن\" (the season starts now) contradicts the brief: the harvest was in October and November 2026. The sentence was introduced by the revision stage when it added the required phrase.",
+   "fingerprint": "120143f748f1"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "caption.ar.facebook",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Good hook, facts and full offer. The last question (\"هل جربتم زيت هذا الموسم الجديد؟\") is slightly awkward.",
+   "fingerprint": "303e4b0d16de"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "headlines.en",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "The third headline mentions the delivery offer without its end date; the brief says to always state it.",
+   "fingerprint": "f4a7e2868d13"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "description.en",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct price, size, timing and offer.",
+   "fingerprint": "b005c3a448fa"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "ctas.en",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"Get Free Delivery\" promises delivery without the minimum order or the end date.",
+   "fingerprint": "ce728ec0afe4"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "caption.en.instagram",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "The first draft was in Arabic; the third version is correct and complete.",
+   "fingerprint": "96631f46e7fb"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "caption.en.facebook",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct. \"You, the home-cooking family\" is a bit stiff.",
+   "fingerprint": "273555b05cbd"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.1",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct. The revision added \"لكم\" at the end for a finding that was not a real problem; the result is slightly awkward.",
+   "fingerprint": "7859ae9bb347"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.2",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct. \"قارورة\" is less usual here than \"زجاجة\".",
+   "fingerprint": "caf949070994"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.3",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": false,
+   "comment": "The Arabic text mixes singular (\"عائلتك\") and plural (\"بأطباقكم\") address.",
+   "fingerprint": "9954d0247dd2"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.4",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Suitable question, no claims.",
+   "fingerprint": "15ac7403cb79"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.5",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct.",
+   "fingerprint": "3a168d0e9098"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.6",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Price and full offer are correct. The reviewer model reported a spelling error that does not exist.",
+   "fingerprint": "a87723889e7f"
+  },
+  {
+   "campaign": "olive-oil",
+   "key": "plan_day.7",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Promises free delivery without the condition of three bottles, in both languages.",
+   "fingerprint": "e263a63a5329"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "headlines.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Short and correct.",
+   "fingerprint": "b82d14fdef5b"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "description.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Facts are correct. \"تبدأ تجربتك بتجربة مجانية\" repeats itself. The reported spelling error in \"تقويماً\" is only a different way to place the tanween.",
+   "fingerprint": "0e638d8bd979"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "ctas.ar",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Clear and correct.",
+   "fingerprint": "ea504cd6858d"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "caption.ar.linkedin",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"هذا يضمن وضوحاً كاملاً\" is a guarantee (\"ensures complete clarity\") that the facts do not support.",
+   "fingerprint": "2db7909e0935"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "caption.ar.x",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": false,
+   "comment": "\"جرّبها\" (feminine) follows \"النظام\" (masculine): the pronoun does not agree.",
+   "fingerprint": "5cdd1b5460d0"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "headlines.en",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct, benefit first.",
+   "fingerprint": "ae1647c4602d"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "description.en",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"Risk-free\" was removed by the revision stage; the rest matches the facts.",
+   "fingerprint": "9c50e573e4d2"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "ctas.en",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"Book a Demo\" offers something the brief does not mention.",
+   "fingerprint": "9a5442585bb8"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "caption.en.linkedin",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Starts with the business problem, all facts correct.",
+   "fingerprint": "ee119080c000"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "caption.en.x",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct and within 280 characters. The missing full stop after the first sentence was a formatter error, now fixed.",
+   "fingerprint": "3cb5acc6a19b"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.1",
+   "accuracy": true,
+   "relevance": false,
+   "brand_tone": false,
+   "format": true,
+   "comment": "The Arabic post is the internal tone guide (\"clear, calm, professional voice; short sentences...\") instead of a message to the customer. The most serious error found.",
+   "fingerprint": "7f9a6109df99"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.2",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct explanation in both languages.",
+   "fingerprint": "a92ddb2f7922"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.3",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct.",
+   "fingerprint": "7f510d9fccf3"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.4",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Suitable question, no claims.",
+   "fingerprint": "d37ee863a9ea"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.5",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": false,
+   "comment": "Grammar: \"تتطلب الإعداد\" should be \"يتطلب الإعداد\".",
+   "fingerprint": "89bedd2c03fe"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.6",
+   "accuracy": false,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "\"No hidden costs\" / \"بدون مفاجآت في الفاتورة\" is a promise that is not in the facts.",
+   "fingerprint": "5b53e88882d9"
+  },
+  {
+   "campaign": "clinic-app",
+   "key": "plan_day.7",
+   "accuracy": true,
+   "relevance": true,
+   "brand_tone": true,
+   "format": true,
+   "comment": "Correct call to action with the trial conditions.",
+   "fingerprint": "c896f7029040"
+  }
+ ]
+}

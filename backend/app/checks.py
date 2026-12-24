@@ -32,7 +32,7 @@ CLAIM_GROUPS: dict[str, tuple[str, ...]] = {
                     r"\bcheapest\b", r"\blowest\s+price", r"\bworld[- ]class\b", r"\bunbeatable\b", r"\bperfect\b",
                     r"(?<!\w)[وبف]?الافضل(?!\w)", r"(?<!\w)و?افضل\s+(?![لبومف]|من\b|في\b)\w+", r"رقم\s+(?:واحد|1)(?!\w)",
                     r"(?<!\w)[وب]?الارخص(?!\w)", r"لا\s+مثيل\s+ل"),
-    "guarantee": (r"\bguarantee", r"\brisk[- ]free\b", r"\b100\s?%", r"(?<!\w)و?مضمون", r"(?<!\w)و?نضمن",
+    "guarantee": (r"\bguarantee", r"\brisk[- ]free\b", r"\b100\s?%", r"(?<!\w)و?مضمون", r"(?<!\w)و?[نيت]ضمن(?!\w)",
                   r"\bno\s+(?:hidden|surprise)\s+(?:costs?|fees|charges)", r"(?:بدون|بلا)\s+(?:اي\s+)?(?:مفاجات|(?:رسوم|تكاليف)\s+خفيه)",
                   r"بلا\s+مخاطر", r"بدون\s+مخاطر", r"100\s?%"),
     "health": (r"\bcures?\b", r"\bheals?\b", r"\bhealthier\b", r"\bboosts?\s+(?:your\s+)?(?:immunity|health)",
@@ -203,6 +203,21 @@ def _format(kind: str, language: str, platform: str | None, body: dict[str, Any]
     return out
 
 
+_NUMBER_WORDS = {2: "two|اثنين|اثنتين|زجاجتين", 3: "three|ثلاثه?", 4: "four|اربعه?", 5: "five|خمسه?", 6: "six|سته?", 7: "seven|سبعه?",
+                 8: "eight|ثمان(?:ي|يه)?", 9: "nine|تسعه?", 10: "ten|عشره?"}
+
+
+def _incomplete_offer(brief: CampaignBrief, text: str) -> list[str]:
+    """An offer that is quoted must be quoted with its conditions: if some of its numbers (minimum order, end date) are in
+    the text, all of them must be. The year may be left out."""
+    wanted = {n for n, _, _ in numbers_in(brief.offer) if n < 1900}
+    plain = normalize(text)
+    found = {n for n, _, _ in numbers_in(text)} | {n for n, words in _NUMBER_WORDS.items()
+                                                   if n in wanted and re.search(rf"(?<!\w)[وفبلك]?(?:ال)?(?:{words})(?!\w)", plain)}
+    mentions_offer = wanted & found and re.search(r"\bfree\b|\boffer\b|\bdiscount|مجان|خصم|عرض", plain)
+    return [f"{n:g}" for n in sorted(wanted - found)] if mentions_offer else []
+
+
 def _leaked_guide(text: str, guides: tuple[str, ...], words: int = 5) -> str | None:
     """Five words in a row copied from the internal writing guide: a model sometimes returns its instructions as copy."""
     def runs(t: str) -> list[str]:
@@ -236,6 +251,11 @@ def check_item(kind: str, language: str, platform: str | None, body: dict[str, A
         words = clean_hashtag(tag).lstrip("#").replace("_", " ")
         out += _brand_tone(brand, "hashtags", words)
         out += [x for x in _accuracy(brief, language, "hashtags", words) if x["code"] == "unsupported_claim"]
+    if brief.offer and kind in ("caption", "description", "plan_day"):
+        for lang in dict.fromkeys(x[0] for x in all_texts):
+            if missing := _incomplete_offer(brief, " ".join(t for l, _, t in all_texts if l == lang)):
+                out.append(issue("incomplete_offer", "block", "accuracy", lang if kind == "plan_day" else "post", "the offer is mentioned "
+                                 f"without all its conditions (missing: {', '.join(missing)}). Offer: {brief.offer}"))
     if "fact_ids" in body:
         unknown = sorted(set(body["fact_ids"]) - set(brief.fact_list))
         if unknown:
@@ -261,7 +281,9 @@ def merge_ai_review(review: ItemReview, item_text: str) -> tuple[list[Issue], in
     haystack, out, dropped = normalize(item_text), [], 0
     for f in review.findings:
         quote = normalize(f.quote.strip(" \"'“”«»…."))
-        if not quote or quote not in haystack:
+        same = normalize(re.sub(r"^\s*(?:replace|change|rewrite)\s+(?:it\s+)?(?:with|to|as)\b", "", f.suggestion, flags=re.I)
+                         .strip(" \"'“”«»….:")) == quote
+        if not quote or quote not in haystack or same:  # "same": the correction changes nothing
             dropped += 1
             continue
         severity = "block" if f.checklist == "accuracy" else "warn"

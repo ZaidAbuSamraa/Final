@@ -5,7 +5,7 @@ cd backend
 python -m pytest
 ```
 
-Result on 24 December 2026: **130 passed** (Python 3.14, Windows 11). Tests use scripted models, a temporary database and a
+Result on 24 December 2026: **138 passed** (Python 3.14, Windows 11). Tests use scripted models, a temporary database and a
 fake image server. They need no key and no network; any unexpected request fails the test.
 
 | Area | Examples | File |
@@ -30,7 +30,7 @@ The frontend is checked with `npm run typecheck` and `npm run build`, and by han
 |---|---|---|
 | The revision stage failed | short rate-limit pauses used up the three attempts | pauses are counted separately from failures |
 | Campaigns still stopped in the review stage | a limit of 1,000 output tokens a minute, visible only in the error text | the limit is learned and respected; the plan is written in two parts |
-| English captions written in Arabic | Arabic guidance in the brand rules | the English writer gets only English guidance |
+| English captions written in Arabic | Arabic guidance in the brand rules, later also an English sentence about Arabic | the English writer gets neither |
 | `زجاجةكم`, `ثلاثة زجاجات` | weak Arabic of the first model | a different model writes Arabic |
 | "Hand-picked" passed the review | the reviewer missed it | added to the claim rules |
 | Hashtags printed twice | the model also added them to the caption | trailing hashtags are moved to their field |
@@ -38,3 +38,5 @@ The frontend is checked with `npm run typecheck` and `npm run build`, and by han
 | "No hidden costs" passed the review | wording missing from the claim rules | added to the guarantee rules |
 | Two sentences ran together in X posts | parts were joined without punctuation | the formatter adds a full stop |
 | Part of the plan was cut at the output limit | four bilingual days did not fit | the part is halved automatically |
+| Free delivery promised without the minimum order | the reviewer model did not notice | an offer must be quoted with all its numbers |
+| The reviewer model "corrected" a word to the same word | invented finding | corrections that change nothing are dropped |

@@ -85,7 +85,7 @@ def prompt_context(brief: CampaignBrief, brand: Brand, attributes: list[dict[str
         brief_doc["must_include"] = [p for p in brief.must_include if bool(ARABIC_LETTER.search(p)) == (language == "ar")]
     brief_doc = {k: v for k, v in brief_doc.items() if v not in ("", [], None)}
     if language == "en":  # Arabic guidance in the brand kit pulls the English writer into Arabic
-        brand_doc = {k: [x for x in v if not ARABIC_LETTER.search(x)] if isinstance(v, list) else v
+        brand_doc = {k: [x for x in v if not ARABIC_LETTER.search(x) and "arabic" not in x.lower()] if isinstance(v, list) else v
                      for k, v in brand_doc.items() if k != "name_ar"}
         brief_doc.pop("product_name_ar", None)
     images = "\n".join(f"- seen in reference image: {compact(a)}" for a in attributes) or "none"

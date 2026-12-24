@@ -1,0 +1,2135 @@
+{
+ "id": "03cba5bd8f024e06",
+ "title": "New harvest at your table",
+ "status": "in_review",
+ "stage": "done",
+ "error": null,
+ "brand": {
+  "id": "br-zaytoun",
+  "name": "Zaytoun Valley",
+  "name_ar": "وادي الزيتون",
+  "description": "A fictional family olive-oil producer that sells directly to households.",
+  "voice": "Warm, generous and grounded. Speaks like a family member who invites you to the table. Simple words, real places and hands, no luxury clichés.",
+  "dos": [
+   "Mention the family grove and the harvest",
+   "Address the reader in the plural in Arabic",
+   "المفردات المعتمدة: «بستان العائلة» وليس «الحديقة»، «نكهة فاكهية»، «لمسة فلفلية خفيفة»، «معصور على البارد»، «توصيل مجاني»"
+  ],
+  "donts": [
+   "No health or medical claims",
+   "No comparison with other brands",
+   "No pressure selling"
+  ],
+  "banned_terms": [
+   "cheap",
+   "luxury",
+   "superfood",
+   "رخيص",
+   "فاخر"
+  ],
+  "required_hashtags": [
+   "#ZaytounValley"
+  ],
+  "colors": {
+   "primary": "#4a5d23",
+   "accent": "#d9a441",
+   "background": "#faf6ec",
+   "text": "#2b2b22"
+  },
+  "is_synthetic": true
+ },
+ "product_name": "Zaytoun Valley Extra Virgin Olive Oil",
+ "language": "both",
+ "platforms": [
+  "instagram",
+  "facebook"
+ ],
+ "items": {
+  "total": 17,
+  "approved": 0,
+  "pending": 17,
+  "rejected": 0,
+  "blocked": 0
+ },
+ "cover_asset_id": "0f37f0bef5e541ce",
+ "created_at": "2026-12-24T10:28:20.138032+00:00",
+ "updated_at": "2026-12-24T10:36:52.450854+00:00",
+ "approved_by": null,
+ "brief": {
+  "title": "New harvest at your table",
+  "brand_id": "br-zaytoun",
+  "product_name": "Zaytoun Valley Extra Virgin Olive Oil",
+  "product_name_ar": "زيت زيتون بكر ممتاز من وادي الزيتون",
+  "product_type": "product",
+  "description": "Extra virgin olive oil from this season's harvest, bottled by the family that grows the olives and sold directly to households.",
+  "facts": [
+   "Cold-pressed within 24 hours of picking",
+   "Olives come only from the family's own grove",
+   "Sold in a 500 ml dark glass bottle",
+   "Price: 14 USD per bottle",
+   "Harvest season: October and November 2026",
+   "Fruity taste with a light peppery finish"
+  ],
+  "offer": "Free delivery on orders of 3 bottles or more until 31 January 2027",
+  "audience": "Families who cook at home every day and care about where their food comes from, ages 28-55",
+  "objectives": [
+   "launch",
+   "sales"
+  ],
+  "tone": "warm",
+  "language": "both",
+  "platforms": [
+   "instagram",
+   "facebook"
+  ],
+  "constraints": [
+   "No health claims of any kind",
+   "Always state the end date when the delivery offer is mentioned"
+  ],
+  "must_include": [
+   "new harvest",
+   "الموسم الجديد"
+  ],
+  "link": "https://zaytoun-valley.example/harvest"
+ },
+ "analysis": {
+  "audience_insight": "Families who cook daily and value knowing the origin of their ingredients, seeking authentic, home-grown olive oil for everyday meals.",
+  "key_messages": [
+   "Our extra-virgin olive oil is cold-pressed within 24 hours of picking, preserving its fresh flavor [F1].",
+   "All olives come from the family's own grove, guaranteeing traceability and tradition [F2].",
+   "The new harvest delivers a fruity taste with a light peppery finish, perfect for family dishes [F6].",
+   "Order 3 bottles and enjoy free delivery until 31 January 2027, so you can stock up for the season [OFFER]."
+  ],
+  "angles": [
+   "Family heritage: highlight the generations of growers and the personal touch of the harvest.",
+   "Everyday culinary magic: show how the oil transforms simple home-cooked meals with its fresh, fruity-peppery profile.",
+   "Seasonal freshness: emphasize the limited-time new harvest and the urgency of the free-delivery offer."
+  ],
+  "tone_guide_ar": "دافئ ومضياف، كأن أحد أفراد العائلة يدعوكم إلى المائدة. استخدم مفردات بسيطة مثل «بستان العائلة» و«نكهة فاكهية» و«لمسة فلفلية خفيفة»، وتحدث بصيغة الجمع للمخاطب.",
+  "tone_guide_en": "Warm and generous, sounding like a family member inviting you to the table. Use simple, grounded language, mention the family grove and harvest, and keep the tone friendly and sincere.",
+  "risks": [
+   "Do not make any health or medical claims about the oil.",
+   "Avoid comparing Zaytoun Valley to other brands.",
+   "Never use banned terms such as cheap, luxury, superfood, رخيص, فاخر.",
+   "When mentioning the free-delivery offer, always include the end date (31 January 2027).",
+   "Do not imply that the oil cures or prevents any condition."
+  ],
+  "missing_info": [
+   "Payment methods accepted on the website.",
+   "Delivery coverage area beyond free delivery threshold.",
+   "Stock availability after the offer period.",
+   "Return or refund policy."
+  ],
+  "visual_concepts": [
+   {
+    "title": "Family Harvest Table",
+    "prompt": "A rustic wooden kitchen table at golden hour light, a dark green glass olive-oil bottle centered, surrounded by fresh olives, a loaf of bread, and a bowl of salad, soft shadows, composition leaves empty space above bottle for headline."
+   },
+   {
+    "title": "Seasonal Olive Grove",
+    "prompt": "Sunlit olive grove in autumn, rows of trees with ripe olives, a 500 ml dark glass bottle placed on a beige stone slab, warm light filtering through leaves, minimal background, space above bottle for headline."
+   }
+  ]
+ },
+ "approved_at": null,
+ "items_detail": [
+  {
+   "id": "1d5a87c341dc4440",
+   "key": "headlines.ar",
+   "kind": "headlines",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "زيت الزيتون من بستان العائلة، معصور على البارد",
+       "نكهة فاكهية ولمسة فلفلية خفيفة على مائدتكم",
+       "توصيل مجاني مع ثلاث زجاجات حتى 31 يناير 2027"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:34.325159+00:00",
+     "rendered": {
+      "ar": "زيت الزيتون من بستان العائلة، معصور على البارد\nنكهة فاكهية ولمسة فلفلية خفيفة على مائدتكم\nتوصيل مجاني مع ثلاث زجاجات حتى 31 يناير 2027"
+     }
+    }
+   ]
+  },
+  {
+   "id": "b333c760d3534786",
+   "key": "description.ar",
+   "kind": "description",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "short": "زيت زيتون بكر ممتاز من وادي الزيتون، معصور على البارد من بستان العائلة.",
+      "long": "هذا الموسم الجديد، نقدم لكم زيت زيتون بكر ممتاز من بستان العائلة. تم عصر الزيت على البارد خلال 24 ساعة من قطف الثمار، ليحافظ على نكهته الفاكهية ولمسته الفلفلية الخفيفة. يأتي الزيت في زجاجة زجاجية داكنة بسعة 500 مل، بسعر 14 دولاراً للزجاجة. اطلبوا ثلاث زجاجات أو أكثر واستمتعوا بالتوصيل المجاني حتى 31 يناير 2027.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:34.336592+00:00",
+     "rendered": {
+      "ar": "زيت زيتون بكر ممتاز من وادي الزيتون، معصور على البارد من بستان العائلة.\nهذا الموسم الجديد، نقدم لكم زيت زيتون بكر ممتاز من بستان العائلة. تم عصر الزيت على البارد خلال 24 ساعة من قطف الثمار، ليحافظ على نكهته الفاكهية ولمسته الفلفلية الخفيفة. يأتي الزيت في زجاجة زجاجية داكنة بسعة 500 مل، بسعر 14 دولاراً للزجاجة. اطلبوا ثلاث زجاجات أو أكثر واستمتعوا بالتوصيل المجاني حتى 31 يناير 2027."
+     }
+    }
+   ]
+  },
+  {
+   "id": "8ae0b52439e1475d",
+   "key": "ctas.ar",
+   "kind": "ctas",
+   "language": "ar",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "اطلبوا الآن",
+       "اكتشفوا الموسم الجديد",
+       "اطلبوا ثلاث زجاجات"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:34.345690+00:00",
+     "rendered": {
+      "ar": "اطلبوا الآن\nاكتشفوا الموسم الجديد\nاطلبوا ثلاث زجاجات"
+     }
+    }
+   ]
+  },
+  {
+   "id": "8f305f67fbff4806",
+   "key": "caption.ar.instagram",
+   "kind": "caption",
+   "language": "ar",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "hook": "من بستان العائلة إلى مائدتكم 🫒",
+      "body": "زيت الزيتون البكر الممتاز من وادي الزيتون، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة، في زجاجة زجاجية داكنة بسعة 500 مل. الموسم الجديد يبدأ الآن.",
+      "cta": "اطلبوا ثلاث زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+      "hashtags": [
+       "#ZaytounValley",
+       "#زيت_زيتون",
+       "#الموسم_الجديد",
+       "#طبخ_عائلي"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "revised",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": "the required phrase must appear word for word: “الموسم الجديد”",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:35:27.151580+00:00",
+     "rendered": {
+      "ar": "من بستان العائلة إلى مائدتكم 🫒\n\nزيت الزيتون البكر الممتاز من وادي الزيتون، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة، في زجاجة زجاجية داكنة بسعة 500 مل. الموسم الجديد يبدأ الآن.\n\nاطلبوا ثلاث زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley #زيت_زيتون #الموسم_الجديد #طبخ_عائلي"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "hook": "من بستان العائلة إلى مائدتكم 🫒",
+      "body": "زيت الزيتون البكر الممتاز من وادي الزيتون، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة، في زجاجة زجاجية داكنة بسعة 500 مل. موسم 2026 يبدأ الآن.",
+      "cta": "اطلبوا ثلاث زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+      "hashtags": [
+       "#ZaytounValley",
+       "#زيت_زيتون",
+       "#موسم_الجديد",
+       "#طبخ_عائلي"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "missing_phrase",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "the required phrase must appear word for word: “الموسم الجديد”",
+       "quote": "",
+       "source": "rule"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:34.357178+00:00",
+     "rendered": {
+      "ar": "من بستان العائلة إلى مائدتكم 🫒\n\nزيت الزيتون البكر الممتاز من وادي الزيتون، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة، في زجاجة زجاجية داكنة بسعة 500 مل. موسم 2026 يبدأ الآن.\n\nاطلبوا ثلاث زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley #زيت_زيتون #موسم_الجديد #طبخ_عائلي"
+     }
+    }
+   ]
+  },
+  {
+   "id": "83c74d1055e44799",
+   "key": "caption.ar.facebook",
+   "kind": "caption",
+   "language": "ar",
+   "platform": "facebook",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "hook": "هل تعرفون من أين يأتي زيتكم؟",
+      "body": "في وادي الزيتون، نقطف الزيتون من بستان العائلة ونعصره على البارد خلال 24 ساعة. النتيجة؟ نكهة فاكهية مع لمسة فلفلية خفيفة، تناسب كل وجبة على مائدتكم. زجاجة 500 مل بسعر 14 دولاراً.",
+      "cta": "اطلبوا ثلاث زجاجات أو أكثر للاستفادة من التوصيل المجاني حتى 31 يناير 2027. هل جربتم زيت هذا الموسم الجديد؟",
+      "hashtags": [
+       "#ZaytounValley",
+       "#زيت_زيتون_بكر"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:34.362325+00:00",
+     "rendered": {
+      "ar": "هل تعرفون من أين يأتي زيتكم؟\n\nفي وادي الزيتون، نقطف الزيتون من بستان العائلة ونعصره على البارد خلال 24 ساعة. النتيجة؟ نكهة فاكهية مع لمسة فلفلية خفيفة، تناسب كل وجبة على مائدتكم. زجاجة 500 مل بسعر 14 دولاراً.\n\nاطلبوا ثلاث زجاجات أو أكثر للاستفادة من التوصيل المجاني حتى 31 يناير 2027. هل جربتم زيت هذا الموسم الجديد؟\n\n#ZaytounValley #زيت_زيتون_بكر"
+     }
+    }
+   ]
+  },
+  {
+   "id": "70e2ec2ddf1347af",
+   "key": "headlines.en",
+   "kind": "headlines",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "Taste the new harvest: 500 ml of family-grown olive oil",
+       "From our grove to your kitchen – fresh October olives",
+       "Free delivery on 3 bottles of the season’s extra-virgin oil"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:42.403250+00:00",
+     "rendered": {
+      "en": "Taste the new harvest: 500 ml of family-grown olive oil\nFrom our grove to your kitchen – fresh October olives\nFree delivery on 3 bottles of the season’s extra-virgin oil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "a73ecb52f77a43c9",
+   "key": "description.en",
+   "kind": "description",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "short": "Zaytoun Valley Extra Virgin Olive Oil, cold-pressed within 24 hours from our family grove, is now available for $14 per 500 ml bottle.",
+      "long": "From the family grove of Zaytoun Valley comes our Extra Virgin Olive Oil, pressed within 24 hours of picking to keep the new harvest fresh and fruity with a light peppery finish. Bottled in a 500 ml dark glass bottle, it brings the taste of October-November 2026 olives straight to your table. At $14 per bottle, you can share the heritage of our family with every meal.\n\nOrder three bottles and enjoy free delivery until 31 January 2027, so the whole family can stock up on this seasonal treasure.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:42.409749+00:00",
+     "rendered": {
+      "en": "Zaytoun Valley Extra Virgin Olive Oil, cold-pressed within 24 hours from our family grove, is now available for $14 per 500 ml bottle.\nFrom the family grove of Zaytoun Valley comes our Extra Virgin Olive Oil, pressed within 24 hours of picking to keep the new harvest fresh and fruity with a light peppery finish. Bottled in a 500 ml dark glass bottle, it brings the taste of October-November 2026 olives straight to your table. At $14 per bottle, you can share the heritage of our family with every meal.\n\nOrder three bottles and enjoy free delivery until 31 January 2027, so the whole family can stock up on this seasonal treasure."
+     }
+    }
+   ]
+  },
+  {
+   "id": "1d6b920893ff428d",
+   "key": "ctas.en",
+   "kind": "ctas",
+   "language": "en",
+   "platform": null,
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "variants": [
+       "Shop Now",
+       "Add to Cart",
+       "Get Free Delivery"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:29:42.413262+00:00",
+     "rendered": {
+      "en": "Shop Now\nAdd to Cart\nGet Free Delivery"
+     }
+    }
+   ]
+  },
+  {
+   "id": "7a8c672c09ff45aa",
+   "key": "caption.en.instagram",
+   "kind": "caption",
+   "language": "en",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 3,
+   "versions": [
+    {
+     "version": 3,
+     "body": {
+      "hook": "🌿 New harvest from our family grove!",
+      "body": "Zaytoun Valley brings you olive oil pressed within 24 hours of picking. Fruity taste with a light peppery finish, in a 500 ml dark glass bottle. Order three bottles and enjoy free delivery until 31 January 2027.",
+      "cta": "Explore the flavor today",
+      "hashtags": [
+       "#ZaytounValley",
+       "#newharvest",
+       "#familygrove",
+       "#oliveoil"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "revised",
+     "author": "openai/gpt-oss-120b",
+     "instruction": "write “Zaytoun Valley” in the text (a hashtag does not count)",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:36:42.560354+00:00",
+     "rendered": {
+      "en": "🌿 New harvest from our family grove!\n\nZaytoun Valley brings you olive oil pressed within 24 hours of picking. Fruity taste with a light peppery finish, in a 500 ml dark glass bottle. Order three bottles and enjoy free delivery until 31 January 2027.\n\nExplore the flavor today\n\n#ZaytounValley #newharvest #familygrove #oliveoil"
+     }
+    },
+    {
+     "version": 2,
+     "body": {
+      "hook": "🌿 Discover our new harvest of family-grown olive oil!",
+      "body": "From our family grove to your table – cold-pressed within 24 hours, delivering a fruity taste with a light peppery finish. Each 500 ml dark glass bottle is priced at $14. Order three bottles and enjoy free delivery until 31 January 2027.",
+      "cta": "Explore the flavor today",
+      "hashtags": [
+       "#ZaytounValley",
+       "#newharvest",
+       "#familygrove",
+       "#oliveoil"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "revised",
+     "author": "openai/gpt-oss-120b",
+     "instruction": "English text contains Arabic words; English text contains Arabic words; English text contains Arabic words; write “Zaytoun Valley” in the text (a hashtag does not count); the required phrase must appear word for word: “new harvest”; The Arabic text contains a redundant and awkward repetition of the word 'zaytun' (olive) in the brand name translation. Suggestion: زيت زيتون زياتون فالي",
+     "issues": [
+      {
+       "code": "brand_not_named",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "write “Zaytoun Valley” in the text (a hashtag does not count)",
+       "quote": "",
+       "source": "rule"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:35:21.903080+00:00",
+     "rendered": {
+      "en": "🌿 Discover our new harvest of family-grown olive oil!\n\nFrom our family grove to your table – cold-pressed within 24 hours, delivering a fruity taste with a light peppery finish. Each 500 ml dark glass bottle is priced at $14. Order three bottles and enjoy free delivery until 31 January 2027.\n\nExplore the flavor today\n\n#ZaytounValley #newharvest #familygrove #oliveoil"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "hook": "🌿 أنتم مدعوون لتذوق حصادنا الجديد مع زيت زيتون زيتون فالي!",
+      "body": "من بستان عائلتنا إلى مائدتكم – زيت بكر ممتاز مضغوط بارد خلال 24 ساعة، بطعم فواكه مع لمسة فلفلية خفيفة. كل زجاجة 500 ml بسعر 14 دولار، ومتوفر الآن.\n\nاطلبوا 3 زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+      "cta": "اكتشفوا النكهة اليوم",
+      "hashtags": [
+       "#ZaytounValley",
+       "#newharvest",
+       "#familygrove",
+       "#oliveoil"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "hook",
+       "message": "English text contains Arabic words",
+       "quote": "أنتم مدعوون لتذوق حصادنا الجديد مع زيت زيتون زيتون فالي",
+       "source": "rule"
+      },
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "body",
+       "message": "English text contains Arabic words",
+       "quote": "من بستان عائلتنا إلى مائدتكم زيت بكر ممتاز مضغوط بارد خلال ساعة، بطعم فواكه مع لمسة فلفلية خفيفة كل زجاجة بسعر دولار، ومتوفر الآن اطلبوا زجاجات واحصلوا على توصيل مجاني حتى يناير",
+       "source": "rule"
+      },
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "cta",
+       "message": "English text contains Arabic words",
+       "quote": "اكتشفوا النكهة اليوم",
+       "source": "rule"
+      },
+      {
+       "code": "brand_not_named",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "write “Zaytoun Valley” in the text (a hashtag does not count)",
+       "quote": "",
+       "source": "rule"
+      },
+      {
+       "code": "missing_phrase",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "the required phrase must appear word for word: “new harvest”",
+       "quote": "",
+       "source": "rule"
+      },
+      {
+       "code": "ai_review",
+       "severity": "block",
+       "checklist": "format",
+       "field": "text",
+       "message": "The Arabic text contains a redundant and awkward repetition of the word 'zaytun' (olive) in the brand name translation. Suggestion: زيت زيتون زياتون فالي",
+       "quote": "زيت زيتون زيتون فالي",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 2
+     },
+     "created_at": "2026-12-24T10:29:42.421854+00:00",
+     "rendered": {
+      "en": "🌿 أنتم مدعوون لتذوق حصادنا الجديد مع زيت زيتون زيتون فالي!\n\nمن بستان عائلتنا إلى مائدتكم – زيت بكر ممتاز مضغوط بارد خلال 24 ساعة، بطعم فواكه مع لمسة فلفلية خفيفة. كل زجاجة 500 ml بسعر 14 دولار، ومتوفر الآن.\n\nاطلبوا 3 زجاجات واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\nاكتشفوا النكهة اليوم\n\n#ZaytounValley #newharvest #familygrove #oliveoil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "cb8e4a9d35044746",
+   "key": "caption.en.facebook",
+   "kind": "caption",
+   "language": "en",
+   "platform": "facebook",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 3,
+   "versions": [
+    {
+     "version": 3,
+     "body": {
+      "hook": "You, the home-cooking family, deserve oil from our new harvest.",
+      "body": "Zaytoun Valley Extra Virgin Olive Oil comes straight from our family’s own grove, cold-pressed within 24 hours to preserve its fruity notes and a subtle peppery finish.\n\nEach 500 ml dark glass bottle is $14. Purchase three bottles and receive free delivery through 31 January 2027.",
+      "cta": "Order now",
+      "hashtags": [
+       "#ZaytounValley"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "revised",
+     "author": "openai/gpt-oss-120b",
+     "instruction": "superlative claim without evidence in the brief",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:36:42.560367+00:00",
+     "rendered": {
+      "en": "You, the home-cooking family, deserve oil from our new harvest.\n\nZaytoun Valley Extra Virgin Olive Oil comes straight from our family’s own grove, cold-pressed within 24 hours to preserve its fruity notes and a subtle peppery finish.\n\nEach 500 ml dark glass bottle is $14. Purchase three bottles and receive free delivery through 31 January 2027.\n\nOrder now\n\n#ZaytounValley"
+     }
+    },
+    {
+     "version": 2,
+     "body": {
+      "hook": "You, the home-cooking family, deserve oil from our new harvest.",
+      "body": "Zaytoun Valley Extra Virgin Olive Oil comes straight from our family’s own grove, cold-pressed within 24 hours to preserve its fruity notes and a subtle peppery finish. Each 500 ml dark glass bottle is $14. Purchase three bottles and receive free delivery through 31 January 2027 – perfect for stocking up for the season.",
+      "cta": "Order now",
+      "hashtags": [
+       "#ZaytounValley"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "revised",
+     "author": "openai/gpt-oss-120b",
+     "instruction": "English text contains Arabic words; English text contains Arabic words; English text contains Arabic words; write “Zaytoun Valley” in the text (a hashtag does not count); the required phrase must appear word for word: “new harvest”; The Arabic text contains a redundant and awkward repetition of the word 'zaytun' (olive) in the brand name translation. Suggestion: زيت زيتون بكر ممتاز من زياتون فالي",
+     "issues": [
+      {
+       "code": "unsupported_claim",
+       "severity": "block",
+       "checklist": "accuracy",
+       "field": "body",
+       "message": "superlative claim without evidence in the brief",
+       "quote": "perfect",
+       "source": "rule"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:35:21.903086+00:00",
+     "rendered": {
+      "en": "You, the home-cooking family, deserve oil from our new harvest.\n\nZaytoun Valley Extra Virgin Olive Oil comes straight from our family’s own grove, cold-pressed within 24 hours to preserve its fruity notes and a subtle peppery finish. Each 500 ml dark glass bottle is $14. Purchase three bottles and receive free delivery through 31 January 2027 – perfect for stocking up for the season.\n\nOrder now\n\n#ZaytounValley"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "hook": "أنتم، عائلة الطباخين في المنزل، تستحقون زيتًا من حصادنا الجديد.",
+      "body": "زيت زيتون بكر ممتاز من زيتون فالي يأتي من بستان عائلتنا، مضغوط بارد خلال 24 ساعة ليحافظ على نكهة الفاكهة ولمسة الفلفل الخفيفة. كل زجاجة 500 ml في زجاجة داكنة، بسعر 14 دولار.\n\nإذا طلبتم 3 زجاجات، ستحصلون على توصيل مجاني حتى 31 يناير 2027 – فرصة لتخزين الزيت الطازج للموسم.",
+      "cta": "اطلبوا الآن",
+      "hashtags": [
+       "#ZaytounValley"
+      ],
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F3",
+       "F4",
+       "F5",
+       "F6",
+       "OFFER"
+      ]
+     },
+     "source": "generated",
+     "author": "openai/gpt-oss-120b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "hook",
+       "message": "English text contains Arabic words",
+       "quote": "أنتم، عائلة الطباخين في المنزل، تستحقون زيتًا من حصادنا الجديد",
+       "source": "rule"
+      },
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "body",
+       "message": "English text contains Arabic words",
+       "quote": "زيت زيتون بكر ممتاز من زيتون فالي يأتي من بستان عائلتنا، مضغوط بارد خلال ساعة ليحافظ على نكهة الفاكهة ولمسة الفلفل الخفيفة كل زجاجة في زجاجة داكنة، بسعر دولار إذا طلبتم زجاجات، ستحصلون على توصيل مجاني",
+       "source": "rule"
+      },
+      {
+       "code": "wrong_language",
+       "severity": "block",
+       "checklist": "format",
+       "field": "cta",
+       "message": "English text contains Arabic words",
+       "quote": "اطلبوا الآن",
+       "source": "rule"
+      },
+      {
+       "code": "brand_not_named",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "write “Zaytoun Valley” in the text (a hashtag does not count)",
+       "quote": "",
+       "source": "rule"
+      },
+      {
+       "code": "missing_phrase",
+       "severity": "block",
+       "checklist": "relevance",
+       "field": "post",
+       "message": "the required phrase must appear word for word: “new harvest”",
+       "quote": "",
+       "source": "rule"
+      },
+      {
+       "code": "ai_review",
+       "severity": "block",
+       "checklist": "format",
+       "field": "text",
+       "message": "The Arabic text contains a redundant and awkward repetition of the word 'zaytun' (olive) in the brand name translation. Suggestion: زيت زيتون بكر ممتاز من زياتون فالي",
+       "quote": "زيت زيتون بكر ممتاز من زيتون فالي",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 2
+     },
+     "created_at": "2026-12-24T10:29:42.425890+00:00",
+     "rendered": {
+      "en": "أنتم، عائلة الطباخين في المنزل، تستحقون زيتًا من حصادنا الجديد.\n\nزيت زيتون بكر ممتاز من زيتون فالي يأتي من بستان عائلتنا، مضغوط بارد خلال 24 ساعة ليحافظ على نكهة الفاكهة ولمسة الفلفل الخفيفة. كل زجاجة 500 ml في زجاجة داكنة، بسعر 14 دولار.\n\nإذا طلبتم 3 زجاجات، ستحصلون على توصيل مجاني حتى 31 يناير 2027 – فرصة لتخزين الزيت الطازج للموسم.\n\nاطلبوا الآن\n\n#ZaytounValley"
+     }
+    }
+   ]
+  },
+  {
+   "id": "ec2408830a834a6f",
+   "key": "plan_day.1",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "day": 1,
+      "platform": "instagram",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Introduce the new harvest and the free delivery offer",
+      "visual_idea": "Close-up of the dark glass bottle on a wooden table with fresh olives.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F6",
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "وصول الموسم الجديد",
+       "caption": "الموسم الجديد وصل من بستان العائلة لكم. نكهة فاكهية ولمسة فلفلية خفيفة، معصور على البارد خلال 24 ساعة من القطف. توصيل مجاني للطلبات من 3 زجاجات حتى 31 يناير 2027.",
+       "hashtags": [
+        "#زيت_زيتون",
+        "#الموسم_الجديد",
+        "#ZaytounValley"
+       ]
+      },
+      "en": {
+       "theme": "New Harvest Arrival",
+       "caption": "The new harvest is here from our family grove. Fruity taste with a light peppery finish, cold-pressed within 24 hours of picking. Free delivery on 3+ bottles until 31 January 2027.",
+       "hashtags": [
+        "#NewHarvest",
+        "#OliveOil",
+        "#ZaytounValley"
+       ]
+      }
+     },
+     "source": "revised",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": "Arabic copy does not address the reader in the plural as required (e.g., using \"أنتم\" or plural verbs). Suggestion: Change to \"الموسم الجديد وصل من بستان العائلة لكم.\"",
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 4
+     },
+     "created_at": "2026-12-24T10:35:27.151589+00:00",
+     "rendered": {
+      "ar": "الموسم الجديد وصل من بستان العائلة لكم. نكهة فاكهية ولمسة فلفلية خفيفة، معصور على البارد خلال 24 ساعة من القطف. توصيل مجاني للطلبات من 3 زجاجات حتى 31 يناير 2027.\n\n#زيت_زيتون #الموسم_الجديد #ZaytounValley",
+      "en": "The new harvest is here from our family grove. Fruity taste with a light peppery finish, cold-pressed within 24 hours of picking. Free delivery on 3+ bottles until 31 January 2027.\n\n#NewHarvest #OliveOil #ZaytounValley"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "day": 1,
+      "platform": "instagram",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Introduce the new harvest and the free delivery offer",
+      "visual_idea": "Close-up of the dark glass bottle on a wooden table with fresh olives.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F6",
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "وصول الموسم الجديد",
+       "caption": "الموسم الجديد وصل من بستان العائلة. نكهة فاكهية ولمسة فلفلية خفيفة، معصور على البارد خلال 24 ساعة من القطف. توصيل مجاني للطلبات من 3 زجاجات حتى 31 يناير 2027.",
+       "hashtags": [
+        "#زيت_زيتون",
+        "#الموسم_الجديد",
+        "#ZaytounValley"
+       ]
+      },
+      "en": {
+       "theme": "New Harvest Arrival",
+       "caption": "The new harvest is here from our family grove. Fruity taste with a light peppery finish, cold-pressed within 24 hours of picking. Free delivery on 3+ bottles until 31 January 2027.",
+       "hashtags": [
+        "#NewHarvest",
+        "#OliveOil",
+        "#ZaytounValley"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "block",
+       "checklist": "format",
+       "field": "text",
+       "message": "Arabic copy does not address the reader in the plural as required (e.g., using \"أنتم\" or plural verbs). Suggestion: Change to \"الموسم الجديد وصل من بستان العائلة لكم.\"",
+       "quote": "الموسم الجديد وصل من بستان العائلة.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 2
+     },
+     "created_at": "2026-12-24T10:33:51.379971+00:00",
+     "rendered": {
+      "ar": "الموسم الجديد وصل من بستان العائلة. نكهة فاكهية ولمسة فلفلية خفيفة، معصور على البارد خلال 24 ساعة من القطف. توصيل مجاني للطلبات من 3 زجاجات حتى 31 يناير 2027.\n\n#زيت_زيتون #الموسم_الجديد #ZaytounValley",
+      "en": "The new harvest is here from our family grove. Fruity taste with a light peppery finish, cold-pressed within 24 hours of picking. Free delivery on 3+ bottles until 31 January 2027.\n\n#NewHarvest #OliveOil #ZaytounValley"
+     }
+    }
+   ]
+  },
+  {
+   "id": "d81b607c60634e2a",
+   "key": "plan_day.2",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "facebook",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 2,
+      "platform": "facebook",
+      "format": "post",
+      "slot": "midday",
+      "goal": "Explain the production process and freshness",
+      "visual_idea": "Split image showing olives in the grove and the pressing process.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F6"
+      ],
+      "ar": {
+       "theme": "طريقة صنع الزيت",
+       "caption": "كيف نصنع الزيت؟ نقطف الزيتون من بستان العائلة، ثم نعصره على البارد خلال 24 ساعة. النتيجة: نكهة فاكهية ولمسة فلفلية خفيفة في كل قارورة.",
+       "hashtags": [
+        "#وادي_الزيتون",
+        "#زيت_زيتون"
+       ]
+      },
+      "en": {
+       "theme": "How We Make It",
+       "caption": "How do we make it? We pick the olives from our family grove and cold-press them within 24 hours. The result is a fruity taste with a light peppery finish in every bottle.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#OliveOil"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:33:51.388245+00:00",
+     "rendered": {
+      "ar": "كيف نصنع الزيت؟ نقطف الزيتون من بستان العائلة، ثم نعصره على البارد خلال 24 ساعة. النتيجة: نكهة فاكهية ولمسة فلفلية خفيفة في كل قارورة.\n\n#وادي_الزيتون #زيت_زيتون",
+      "en": "How do we make it? We pick the olives from our family grove and cold-press them within 24 hours. The result is a fruity taste with a light peppery finish in every bottle.\n\n#ZaytounValley #OliveOil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "8aaa62cac3024a00",
+   "key": "plan_day.3",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 3,
+      "platform": "instagram",
+      "format": "reel",
+      "slot": "evening",
+      "goal": "Show the oil being used in a home cooking context",
+      "visual_idea": "Short video of oil being poured over a fresh salad in a home kitchen.",
+      "fact_ids": [
+       "F6"
+      ],
+      "ar": {
+       "theme": "زيت على المائدة",
+       "caption": "زيت الموسم الجديد على مائدة عائلتك. نكهة فاكهية ولمسة فلفلية خفيفة تليق بأطباقكم اليومية.",
+       "hashtags": [
+        "#مائدة_العائلة",
+        "#زيت_زيتون",
+        "#الموسم_الجديد"
+       ]
+      },
+      "en": {
+       "theme": "Oil on the Table",
+       "caption": "This season's oil on your family table. A fruity taste with a light peppery finish that suits your daily dishes.",
+       "hashtags": [
+        "#FamilyTable",
+        "#OliveOil",
+        "#NewHarvest"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:33:51.394358+00:00",
+     "rendered": {
+      "ar": "زيت الموسم الجديد على مائدة عائلتك. نكهة فاكهية ولمسة فلفلية خفيفة تليق بأطباقكم اليومية.\n\n#مائدة_العائلة #زيت_زيتون #الموسم_الجديد",
+      "en": "This season's oil on your family table. A fruity taste with a light peppery finish that suits your daily dishes.\n\n#FamilyTable #OliveOil #NewHarvest"
+     }
+    }
+   ]
+  },
+  {
+   "id": "f7efb5ccd84d4ec7",
+   "key": "plan_day.4",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "facebook",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 4,
+      "platform": "facebook",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Engage the audience with a simple question",
+      "visual_idea": "Simple graphic with a bowl of salad and a question mark.",
+      "fact_ids": [],
+      "ar": {
+       "theme": "سؤال عن الأطباق",
+       "caption": "ما الطبق الذي تحبون إضافة زيت الزيتون إليه؟ شاركوا أفكاركم في التعليقات.",
+       "hashtags": [
+        "#وصفات_عائلية",
+        "#زيت_زيتون"
+       ]
+      },
+      "en": {
+       "theme": "Dish Question",
+       "caption": "What dish do you love adding olive oil to? Share your ideas in the comments.",
+       "hashtags": [
+        "#FamilyRecipes",
+        "#OliveOil"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:33:51.399379+00:00",
+     "rendered": {
+      "ar": "ما الطبق الذي تحبون إضافة زيت الزيتون إليه؟ شاركوا أفكاركم في التعليقات.\n\n#وصفات_عائلية #زيت_زيتون",
+      "en": "What dish do you love adding olive oil to? Share your ideas in the comments.\n\n#FamilyRecipes #OliveOil"
+     }
+    }
+   ]
+  },
+  {
+   "id": "7a9ed999c5cb446c",
+   "key": "plan_day.5",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 1,
+   "versions": [
+    {
+     "version": 1,
+     "body": {
+      "day": 5,
+      "platform": "instagram",
+      "format": "post",
+      "slot": "morning",
+      "goal": "Establish trust by highlighting the cold-pressing process and direct sourcing from the family grove.",
+      "visual_idea": "Close-up of a dark glass bottle on a wooden table with fresh olives and a small bowl of oil.",
+      "fact_ids": [
+       "F1",
+       "F2",
+       "F6"
+      ],
+      "ar": {
+       "theme": "من البستان إلى المائدة",
+       "caption": "من بستان العائلة إلى زجاجتكم، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#الموسم_الجديد"
+       ]
+      },
+      "en": {
+       "theme": "From Grove to Table",
+       "caption": "From our family grove to your table, cold-pressed within 24 hours of picking. Enjoy a fresh fruity taste with a light peppery finish.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#NewHarvest"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 5
+     },
+     "created_at": "2026-12-24T10:33:53.492467+00:00",
+     "rendered": {
+      "ar": "من بستان العائلة إلى زجاجتكم، معصور على البارد خلال 24 ساعة من القطف. نكهة فاكهية ولمسة فلفلية خفيفة.\n\n#ZaytounValley #الموسم_الجديد",
+      "en": "From our family grove to your table, cold-pressed within 24 hours of picking. Enjoy a fresh fruity taste with a light peppery finish.\n\n#ZaytounValley #NewHarvest"
+     }
+    }
+   ]
+  },
+  {
+   "id": "2d9aa3169f6440ed",
+   "key": "plan_day.6",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "facebook",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "day": 6,
+      "platform": "facebook",
+      "format": "post",
+      "slot": "evening",
+      "goal": "Drive sales by clearly stating the price and the free delivery offer with its end date.",
+      "visual_idea": "Three dark glass bottles arranged neatly with a simple text overlay showing the price and offer details.",
+      "fact_ids": [
+       "F4",
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "عرض الموسم الجديد",
+       "caption": "زيت زيتون بكر ممتاز من الموسم الجديد بسعر 14 دولاراً للزجاجة. اطلبوا 3 زجاجات أو أكثر واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "hashtags": [
+        "#ZaytounValley"
+       ]
+      },
+      "en": {
+       "theme": "New Harvest Offer",
+       "caption": "Our new harvest extra virgin olive oil is $14 per bottle. Order 3 bottles or more and enjoy free delivery until 31 January 2027.",
+       "hashtags": [
+        "#ZaytounValley"
+       ]
+      }
+     },
+     "source": "revised",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": "The required phrase is \"توصيل مجاني\"; the copy misspells it as \"توصل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027.\"",
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "format",
+       "field": "text",
+       "message": "The word \"توصل\" is a typo; the correct term is \"توصيل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027\".",
+       "quote": "احصلوا على توصيل مجاني حتى 31 يناير 2027",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 4
+     },
+     "created_at": "2026-12-24T10:35:27.151593+00:00",
+     "rendered": {
+      "ar": "زيت زيتون بكر ممتاز من الموسم الجديد بسعر 14 دولاراً للزجاجة. اطلبوا 3 زجاجات أو أكثر واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley",
+      "en": "Our new harvest extra virgin olive oil is $14 per bottle. Order 3 bottles or more and enjoy free delivery until 31 January 2027.\n\n#ZaytounValley"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "day": 6,
+      "platform": "facebook",
+      "format": "post",
+      "slot": "evening",
+      "goal": "Drive sales by clearly stating the price and the free delivery offer with its end date.",
+      "visual_idea": "Three dark glass bottles arranged neatly with a simple text overlay showing the price and offer details.",
+      "fact_ids": [
+       "F4",
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "عرض الموسم الجديد",
+       "caption": "زيت زيتون بكر ممتاز من الموسم الجديد بسعر 14 دولاراً للزجاجة. اطلبوا 3 زجاجات أو أكثر واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "hashtags": [
+        "#ZaytounValley"
+       ]
+      },
+      "en": {
+       "theme": "New Harvest Offer",
+       "caption": "Our new harvest extra virgin olive oil is $14 per bottle. Order 3 bottles or more and enjoy free delivery until 31 January 2027.",
+       "hashtags": [
+        "#ZaytounValley"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "block",
+       "checklist": "format",
+       "field": "text",
+       "message": "The required phrase is \"توصيل مجاني\"; the copy misspells it as \"توصل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027.\"",
+       "quote": "احصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 2
+     },
+     "created_at": "2026-12-24T10:33:53.501769+00:00",
+     "rendered": {
+      "ar": "زيت زيتون بكر ممتاز من الموسم الجديد بسعر 14 دولاراً للزجاجة. اطلبوا 3 زجاجات أو أكثر واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley",
+      "en": "Our new harvest extra virgin olive oil is $14 per bottle. Order 3 bottles or more and enjoy free delivery until 31 January 2027.\n\n#ZaytounValley"
+     }
+    }
+   ]
+  },
+  {
+   "id": "1bb2d507d195454a",
+   "key": "plan_day.7",
+   "kind": "plan_day",
+   "language": "both",
+   "platform": "instagram",
+   "status": "pending",
+   "review_note": null,
+   "human_checklist": null,
+   "reviewed_by": null,
+   "reviewed_at": null,
+   "current_version": 2,
+   "versions": [
+    {
+     "version": 2,
+     "body": {
+      "day": 7,
+      "platform": "instagram",
+      "format": "reel",
+      "slot": "morning",
+      "goal": "Encourage final purchases with a warm invitation and a reminder of the free delivery offer.",
+      "visual_idea": "A short video of a hand pouring olive oil over a fresh salad, ending with the brand logo and offer text.",
+      "fact_ids": [
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "دعوة للمشاركة",
+       "caption": "دعونا نشارككم نكهة الموسم الجديد. اطلبوا الآن واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#الموسم_الجديد"
+       ]
+      },
+      "en": {
+       "theme": "An Invitation to Share",
+       "caption": "Let us share the taste of the new harvest with you. Order now and enjoy free delivery until 31 January 2027.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#NewHarvest"
+       ]
+      }
+     },
+     "source": "revised",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": "The required phrase is \"توصيل مجاني\"; the copy misspells it as \"توصل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027.\"",
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "warn",
+       "checklist": "format",
+       "field": "text",
+       "message": "The word \"توصل\" is a typo; the correct term is \"توصيل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027\".",
+       "quote": "احصلوا على توصيل مجاني حتى 31 يناير 2027",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 4
+     },
+     "created_at": "2026-12-24T10:36:21.264290+00:00",
+     "rendered": {
+      "ar": "دعونا نشارككم نكهة الموسم الجديد. اطلبوا الآن واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley #الموسم_الجديد",
+      "en": "Let us share the taste of the new harvest with you. Order now and enjoy free delivery until 31 January 2027.\n\n#ZaytounValley #NewHarvest"
+     }
+    },
+    {
+     "version": 1,
+     "body": {
+      "day": 7,
+      "platform": "instagram",
+      "format": "reel",
+      "slot": "morning",
+      "goal": "Encourage final purchases with a warm invitation and a reminder of the free delivery offer.",
+      "visual_idea": "A short video of a hand pouring olive oil over a fresh salad, ending with the brand logo and offer text.",
+      "fact_ids": [
+       "OFFER"
+      ],
+      "ar": {
+       "theme": "دعوة للمشاركة",
+       "caption": "دعونا نشارككم نكهة الموسم الجديد. اطلبوا الآن واحصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#الموسم_الجديد"
+       ]
+      },
+      "en": {
+       "theme": "An Invitation to Share",
+       "caption": "Let us share the taste of the new harvest with you. Order now and enjoy free delivery until 31 January 2027.",
+       "hashtags": [
+        "#ZaytounValley",
+        "#NewHarvest"
+       ]
+      }
+     },
+     "source": "generated",
+     "author": "qwen/qwen3.8-27b",
+     "instruction": null,
+     "issues": [
+      {
+       "code": "ai_review",
+       "severity": "block",
+       "checklist": "format",
+       "field": "text",
+       "message": "The required phrase is \"توصيل مجاني\"; the copy misspells it as \"توصل\". Suggestion: Replace with \"احصلوا على توصيل مجاني حتى 31 يناير 2027.\"",
+       "quote": "احصلوا على توصيل مجاني حتى 31 يناير 2027.",
+       "source": "ai"
+      }
+     ],
+     "scores": {
+      "accuracy": 5,
+      "relevance": 5,
+      "brand_tone": 5,
+      "format": 2
+     },
+     "created_at": "2026-12-24T10:33:53.510708+00:00",
+     "rendered": {
+      "ar": "دعونا نشارككم نكهة الموسم الجديد. اطلبوا الآن واحصلوا على توصيل مجاني حتى 31 يناير 2027.\n\n#ZaytounValley #الموسم_الجديد",
+      "en": "Let us share the taste of the new harvest with you. Order now and enjoy free delivery until 31 January 2027.\n\n#ZaytounValley #NewHarvest"
+     }
+    }
+   ]
+  }
+ ],
+ "assets": [
+  {
+   "id": "a5b5fc0c5acf4539",
+   "campaign_id": "03cba5bd8f024e06",
+   "kind": "reference",
+   "status": "ready",
+   "approval": "pending",
+   "media_type": "image/jpeg",
+   "width": 1024,
+   "height": 1024,
+   "size_bytes": 28233,
+   "sha256": "8aadc69ec33f60283a45be95d4b1afdd991d4b93597f6b3749c7e367e46165e7",
+   "ai_generated": false,
+   "details": {
+    "rights": "synthetic",
+    "rights_note": "drawn by backend/scripts/make_samples.py",
+    "rights_confirmed": true,
+    "uploaded_by": "script"
+   },
+   "attributes": {
+    "product_type": "illustration of a bottle",
+    "summary": "A flat vector illustration of a dark green glass bottle with a gold cap and a white label, standing on a tan surface with scattered green olives.",
+    "colors": [
+     "dark green",
+     "beige",
+     "white",
+     "gold",
+     "brown"
+    ],
+    "materials": [
+     "glass"
+    ],
+    "shape": "cylindrical",
+    "visible_text": [
+     "ZAYTOUN",
+     "VALLEY",
+     "زيت زيتون بكر ممتاز",
+     "500 ml"
+    ],
+    "setting": "studio",
+    "uncertain": [
+     "exact material of the bottle",
+     "specific olive variety"
+    ]
+   },
+   "error": null,
+   "reviewed_by": null,
+   "created_at": "2026-12-24T10:28:20.128761+00:00"
+  },
+  {
+   "id": "0f37f0bef5e541ce",
+   "campaign_id": "03cba5bd8f024e06",
+   "kind": "generated",
+   "status": "ready",
+   "approval": "pending",
+   "media_type": "image/jpeg",
+   "width": 685,
+   "height": 860,
+   "size_bytes": 62422,
+   "sha256": "6ccbc28cab3fb1a735d3cb45f5e314ce43d580ea6a2e1b39a530e4675af49fed",
+   "ai_generated": true,
+   "details": {
+    "concept": "Family Harvest Table",
+    "prompt": "A rustic wooden kitchen table at golden hour light, a dark green glass olive-oil bottle centered, surrounded by fresh olives, a loaf of bread, and a bowl of salad, soft shadows, composition leaves empty space above bottle for headline. Photographic, natural light, clean composition, copy space. No text, no letters, no logos, no watermark, no people's faces.",
+    "platform": "instagram",
+    "seed": 1252543051,
+    "requested_size": [
+     816,
+     1024
+    ],
+    "provider": "pollinations",
+    "model": "pollinations-default",
+    "note": "Illustrative AI-generated scene. It is not a photograph of the actual product."
+   },
+   "attributes": null,
+   "error": null,
+   "reviewed_by": null,
+   "created_at": "2026-12-24T10:36:48.344700+00:00"
+  }
+ ],
+ "usage": {
+  "calls": 20,
+  "failed": 1,
+  "rate_limit_waits": 1,
+  "input_tokens": 33456,
+  "output_tokens": 10512,
+  "latency_ms": 36481,
+  "estimated_cost_usd": 0.040821,
+  "cost_complete": true
+ },
+ "events": [
+  {
+   "id": 16,
+   "stage": "vision",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:23.775083+00:00"
+  },
+  {
+   "id": 17,
+   "stage": "vision",
+   "status": "completed",
+   "message": "1 reference image(s) described by qwen/qwen3.8-27b",
+   "details": {},
+   "duration_ms": 2441,
+   "created_at": "2026-12-24T10:29:26.219688+00:00"
+  },
+  {
+   "id": 18,
+   "stage": "analysis",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:26.222788+00:00"
+  },
+  {
+   "id": 19,
+   "stage": "analysis",
+   "status": "completed",
+   "message": "4 key messages, 2 visual concepts",
+   "details": {},
+   "duration_ms": 1816,
+   "created_at": "2026-12-24T10:29:28.043410+00:00"
+  },
+  {
+   "id": 20,
+   "stage": "copy",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:28.047254+00:00"
+  },
+  {
+   "id": 21,
+   "stage": "copy",
+   "status": "completed",
+   "message": "copy written in Arabic and English for instagram, facebook",
+   "details": {},
+   "duration_ms": 14381,
+   "created_at": "2026-12-24T10:29:42.433923+00:00"
+  },
+  {
+   "id": 22,
+   "stage": "plan",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:29:42.436844+00:00"
+  },
+  {
+   "id": 23,
+   "stage": "plan",
+   "status": "failed",
+   "message": "model output was truncated (max_tokens)",
+   "details": {},
+   "duration_ms": 36754,
+   "created_at": "2026-12-24T10:30:19.194013+00:00"
+  },
+  {
+   "id": 24,
+   "stage": "plan",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:33:48.518698+00:00"
+  },
+  {
+   "id": 25,
+   "stage": "plan",
+   "status": "completed",
+   "message": "seven days planned",
+   "details": {},
+   "duration_ms": 5001,
+   "created_at": "2026-12-24T10:33:53.523357+00:00"
+  },
+  {
+   "id": 26,
+   "stage": "review",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:33:53.526928+00:00"
+  },
+  {
+   "id": 27,
+   "stage": "review",
+   "status": "warning",
+   "message": "0 item(s) not scored, 1 finding(s) dropped (quote not in the text)",
+   "details": {
+    "missing": []
+   },
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:34:56.352039+00:00"
+  },
+  {
+   "id": 28,
+   "stage": "review",
+   "status": "completed",
+   "message": "17 items checked by the rules and by the model that did not write them: 16 blocking, 0 warnings",
+   "details": {},
+   "duration_ms": 62837,
+   "created_at": "2026-12-24T10:34:56.367484+00:00"
+  },
+  {
+   "id": 29,
+   "stage": "revision",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:34:56.370162+00:00"
+  },
+  {
+   "id": 30,
+   "stage": "revision",
+   "status": "completed",
+   "message": "round 1: 6 of 6 items rewritten",
+   "details": {
+    "keys": [
+     "caption.ar.instagram",
+     "caption.en.instagram",
+     "caption.en.facebook",
+     "plan_day.1",
+     "plan_day.6",
+     "plan_day.7"
+    ]
+   },
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:36:21.266950+00:00"
+  },
+  {
+   "id": 31,
+   "stage": "review",
+   "status": "warning",
+   "message": "0 item(s) not scored, 1 finding(s) dropped (quote not in the text)",
+   "details": {
+    "missing": []
+   },
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:36:41.232950+00:00"
+  },
+  {
+   "id": 32,
+   "stage": "revision",
+   "status": "completed",
+   "message": "round 2: 2 of 2 items rewritten",
+   "details": {
+    "keys": [
+     "caption.en.instagram",
+     "caption.en.facebook"
+    ]
+   },
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:36:42.564129+00:00"
+  },
+  {
+   "id": 33,
+   "stage": "revision",
+   "status": "completed",
+   "message": "8 revision(s); no blocking issue is left",
+   "details": {},
+   "duration_ms": 111965,
+   "created_at": "2026-12-24T10:36:48.337881+00:00"
+  },
+  {
+   "id": 34,
+   "stage": "visual",
+   "status": "started",
+   "message": "",
+   "details": {},
+   "duration_ms": null,
+   "created_at": "2026-12-24T10:36:48.340160+00:00"
+  },
+  {
+   "id": 35,
+   "stage": "visual",
+   "status": "completed",
+   "message": "visual generated and labelled as AI-generated",
+   "details": {},
+   "duration_ms": 4103,
+   "created_at": "2026-12-24T10:36:52.446507+00:00"
+  }
+ ],
+ "model_calls": [
+  {
+   "id": 16,
+   "purpose": "vision",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "extract_image_attributes@v1#0527e3b2c59e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1420,
+   "input_tokens": 1474,
+   "output_tokens": 131,
+   "estimated_cost_usd": 0.001703,
+   "created_at": "2026-12-24T10:29:26.209799+00:00"
+  },
+  {
+   "id": 17,
+   "purpose": "analysis",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "analyse_brief@v1#c162fb7f27eb",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1803,
+   "input_tokens": 1279,
+   "output_tokens": 746,
+   "estimated_cost_usd": 0.000952,
+   "created_at": "2026-12-24T10:29:28.031700+00:00"
+  },
+  {
+   "id": 18,
+   "purpose": "copy_ar",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "write_copy@v2#e831785a53a3",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2229,
+   "input_tokens": 2080,
+   "output_tokens": 735,
+   "estimated_cost_usd": 0.004604,
+   "created_at": "2026-12-24T10:29:34.312558+00:00"
+  },
+  {
+   "id": 19,
+   "purpose": "copy_en",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "write_copy@v2#e831785a53a3",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2292,
+   "input_tokens": 1928,
+   "output_tokens": 1228,
+   "estimated_cost_usd": 0.001508,
+   "created_at": "2026-12-24T10:29:42.390652+00:00"
+  },
+  {
+   "id": 20,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": false,
+   "error": "model output was truncated (max_tokens)",
+   "latency_ms": 2771,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": 0.0,
+   "created_at": "2026-12-24T10:30:19.187266+00:00"
+  },
+  {
+   "id": 21,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2836,
+   "input_tokens": 1849,
+   "output_tokens": 883,
+   "estimated_cost_usd": 0.005011,
+   "created_at": "2026-12-24T10:33:51.363035+00:00"
+  },
+  {
+   "id": 22,
+   "purpose": "plan",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "plan_week@v4#a862dfef617e",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2068,
+   "input_tokens": 1885,
+   "output_tokens": 677,
+   "estimated_cost_usd": 0.004216,
+   "created_at": "2026-12-24T10:33:53.475674+00:00"
+  },
+  {
+   "id": 23,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1727,
+   "input_tokens": 2031,
+   "output_tokens": 699,
+   "estimated_cost_usd": 0.001167,
+   "created_at": "2026-12-24T10:33:55.273898+00:00"
+  },
+  {
+   "id": 24,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": false,
+   "error": "rate limited by provider",
+   "latency_ms": 509,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": 0.0,
+   "created_at": "2026-12-24T10:34:00.124916+00:00"
+  },
+  {
+   "id": 25,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1392,
+   "input_tokens": 1715,
+   "output_tokens": 358,
+   "estimated_cost_usd": 0.002804,
+   "created_at": "2026-12-24T10:34:54.045194+00:00"
+  },
+  {
+   "id": 26,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2278,
+   "input_tokens": 2337,
+   "output_tokens": 1306,
+   "estimated_cost_usd": 0.001698,
+   "created_at": "2026-12-24T10:34:56.341697+00:00"
+  },
+  {
+   "id": 27,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1775,
+   "input_tokens": 2609,
+   "output_tokens": 580,
+   "estimated_cost_usd": 0.001273,
+   "created_at": "2026-12-24T10:35:21.885533+00:00"
+  },
+  {
+   "id": 28,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 2682,
+   "input_tokens": 2762,
+   "output_tokens": 915,
+   "estimated_cost_usd": 0.00587,
+   "created_at": "2026-12-24T10:35:27.131021+00:00"
+  },
+  {
+   "id": 29,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1216,
+   "input_tokens": 2135,
+   "output_tokens": 312,
+   "estimated_cost_usd": 0.002956,
+   "created_at": "2026-12-24T10:36:21.256387+00:00"
+  },
+  {
+   "id": 30,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 805,
+   "input_tokens": 1778,
+   "output_tokens": 240,
+   "estimated_cost_usd": 0.000757,
+   "created_at": "2026-12-24T10:36:22.077586+00:00"
+  },
+  {
+   "id": 31,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 858,
+   "input_tokens": 1745,
+   "output_tokens": 145,
+   "estimated_cost_usd": 0.001976,
+   "created_at": "2026-12-24T10:36:39.623464+00:00"
+  },
+  {
+   "id": 32,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1589,
+   "input_tokens": 2007,
+   "output_tokens": 913,
+   "estimated_cost_usd": 0.001311,
+   "created_at": "2026-12-24T10:36:41.224674+00:00"
+  },
+  {
+   "id": 33,
+   "purpose": "revision",
+   "provider": "openai_compatible",
+   "model": "openai/gpt-oss-120b",
+   "prompt": "revise_items@v2#012ddee24841",
+   "ok": true,
+   "error": null,
+   "latency_ms": 1303,
+   "input_tokens": 2113,
+   "output_tokens": 499,
+   "estimated_cost_usd": 0.001052,
+   "created_at": "2026-12-24T10:36:42.547063+00:00"
+  },
+  {
+   "id": 34,
+   "purpose": "review",
+   "provider": "openai_compatible",
+   "model": "qwen/qwen3.8-27b",
+   "prompt": "review_content@v5#70d4a971a8dd",
+   "ok": true,
+   "error": null,
+   "latency_ms": 861,
+   "input_tokens": 1729,
+   "output_tokens": 145,
+   "estimated_cost_usd": 0.001963,
+   "created_at": "2026-12-24T10:36:48.317784+00:00"
+  },
+  {
+   "id": 35,
+   "purpose": "image_generation",
+   "provider": "pollinations",
+   "model": "pollinations-default",
+   "prompt": "visual_concept@v1#c162fb7f27eb",
+   "ok": true,
+   "error": null,
+   "latency_ms": 4067,
+   "input_tokens": 0,
+   "output_tokens": 0,
+   "estimated_cost_usd": 0.0,
+   "created_at": "2026-12-24T10:36:52.418100+00:00"
+  }
+ ],
+ "audit": [
+  {
+   "id": 8,
+   "actor": "system",
+   "action": "campaign_ready_for_review",
+   "details": {},
+   "created_at": "2026-12-24T10:36:52.450566+00:00"
+  },
+  {
+   "id": 7,
+   "actor": "Claude (test run)",
+   "action": "campaign_retried",
+   "details": {
+    "stage": "plan"
+   },
+   "created_at": "2026-12-24T10:33:48.506272+00:00"
+  },
+  {
+   "id": 6,
+   "actor": "system",
+   "action": "campaign_failed",
+   "details": {
+    "stage": "plan",
+    "reason": "model output was truncated (max_tokens)"
+   },
+   "created_at": "2026-12-24T10:30:19.190594+00:00"
+  },
+  {
+   "id": 4,
+   "actor": "script",
+   "action": "campaign_created",
+   "details": {
+    "brand_id": "br-zaytoun"
+   },
+   "created_at": "2026-12-24T10:28:20.139361+00:00"
+  },
+  {
+   "id": 3,
+   "actor": "script",
+   "action": "reference_uploaded",
+   "details": {
+    "rights": "synthetic"
+   },
+   "created_at": "2026-12-24T10:28:20.129065+00:00"
+  }
+ ],
+ "sample_key": "olive-oil"
+}
