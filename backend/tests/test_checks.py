@@ -38,7 +38,9 @@ def test_good_caption_has_no_issues(lang):
     ("Zaytoun Valley oil is heart-healthy.", "unsupported_claim"),
     ("Zaytoun Valley, hand-picked olives.", "unsupported_claim"),
     ("Zaytoun Valley, 100% organic.", "unsupported_claim"),
+    ("Zaytoun Valley oil, no hidden costs.", "unsupported_claim"),
     ("Zaytoun Valley: not cheap talk.", "banned_term"),
+    ("Zaytoun Valley speaks like a family member who invites you to the table.", "internal_guidance"),
     ("Zaytoun Valley: see https://other.example/x", "unknown_link"),
     ("Zaytoun Valley: call +970 599 123 456", "unknown_contact"),
     ("Zaytoun Valley: order at [link here]", "placeholder"),
@@ -57,6 +59,7 @@ def test_problems_in_english_are_blocked(text, code):
     ("زيت وادي الزيتون طبيعي وعضوي.", "unsupported_claim"),
     ("زيت وادي الزيتون بسعر ٢٠ دولاراً.", "unsupported_number"),
     ("زيت وادي الزيتون بخصم ٣٠٪.", "unsupported_number"),
+    ("زيت وادي الزيتون بدون مفاجآت في الفاتورة.", "unsupported_claim"),
     ("زيت وادي الزيتون الفاخر.", "banned_term"),
     ("زيت وادي الزيتون fresh and tasty delivered today", "arabic_mixed_with_latin"),
 ])
@@ -99,6 +102,13 @@ def test_platform_limits():
     assert "too_few_hashtags" in codes(caption(hashtags=["#ZaytounValley"]), "warn")
 
 
+def test_writing_instructions_returned_as_copy_are_blocked():
+    """Seen with a real model: day 1 of a plan was the Arabic tone guide, and the reviewer model scored it 5/5."""
+    guide = "صوت واضح وهادئ ومهني. جمل قصيرة، لا تستخدم مصطلحات تقنية."
+    body = {"hook": "صوت واضح وهادئ ومهني", "body": "وادي الزيتون. جمل قصيرة لا تستخدم مصطلحات تقنية.", "cta": "", "hashtags": [], "fact_ids": ["F1"]}
+    assert "internal_guidance" in codes(check_item("caption", "ar", "facebook", body, BRIEF, get_brand(), (guide,)), "block")
+
+
 def test_unknown_fact_id():
     assert "unknown_fact" in codes(caption(fact_ids=["F99"]), "block")
 
@@ -119,9 +129,9 @@ def test_ai_finding_needs_a_real_quote():
 
 def test_same_content_is_formatted_per_platform():
     body = {"hook": "Hook", "body": "Body", "cta": "Go", "hashtags": ["#a", "#b"]}
-    assert render_caption("x", body) == "Hook Body Go #a #b"
+    assert render_caption("x", body) == "Hook. Body. Go #a #b"
     assert render_caption("instagram", body) == "Hook\n\nBody\n\nGo\n\n#a #b"
-    assert render_caption("tiktok", body) == "Hook Body Go\n#a #b"
+    assert render_caption("tiktok", {**body, "hook": "Hook!", "body": "نص؟"}) == "Hook! نص؟ Go\n#a #b"
 
 
 def test_x_length_rules():

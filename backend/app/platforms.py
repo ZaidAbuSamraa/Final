@@ -47,14 +47,19 @@ def clean_hashtag(tag: str) -> str:
     return f"#{core}" if core else ""
 
 
+def _sentence(part: str) -> str:
+    """Platforms that join everything in one paragraph need a full stop between the parts."""
+    return part if not part or re.search(r"[.!?؟…:،,—–-]$|[^\w\s\"')»”]$", part) else part + "."
+
+
 def render_caption(platform: str, body: dict[str, Any]) -> str:
     """The exact text a person would paste into the platform."""
     parts = [body.get("hook", "").strip(), body.get("body", "").strip(), body.get("cta", "").strip()]
     tags = " ".join(t for t in (clean_hashtag(h) for h in body.get("hashtags", [])) if t)
     if platform == "x":
-        return " ".join(p for p in [*parts, tags] if p)
+        return " ".join(p for p in [_sentence(parts[0]), _sentence(parts[1]), parts[2], tags] if p)
     if platform == "tiktok":
-        return "\n".join(p for p in [" ".join(p for p in parts if p), tags] if p)
+        return "\n".join(p for p in [" ".join(p for p in [_sentence(parts[0]), _sentence(parts[1]), parts[2]] if p), tags] if p)
     return "\n\n".join(p for p in [*parts, tags] if p)
 
 

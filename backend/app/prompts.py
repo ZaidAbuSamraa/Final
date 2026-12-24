@@ -197,7 +197,7 @@ listed in <calendar>, each on the platform given there and with the role given t
 )
 
 REVIEW_PROMPT = PromptTemplate(
-    name="review_content", version="v4", schema=REVIEW_SCHEMA, temperature=0.0,
+    name="review_content", version="v5", schema=REVIEW_SCHEMA, temperature=0.0,
     system="""You are an independent quality reviewer for bilingual (Arabic and English) marketing content. Another model wrote
 it. Be strict: these texts go to real customers, and a missed error is worse than a low score. Return one review for every key in <content>, in the same order.
 
@@ -210,6 +210,8 @@ findings: only real problems, at most 3 per item; an empty list is normal for go
   example "hand-picked" when a fact only says "picked", or an effect nobody claimed). Invitations, feelings and close
   paraphrases of a fact are fine. Also check that <brief> constraints are respected. Code already checks required phrases,
   hashtags and lengths: never report those.
+- relevance: the text must speak to the customer. Internal guidance that was returned as copy (how to write, tone, sentence
+  length) scores 1. A call to action for something the facts and the offer do not mention (a demo, a coupon) is a finding.
 - brand_tone: the brand's "do" list is guidance for the campaign as a whole. A text that simply does not use one of them is not
   a finding; a text that breaks a "do_not" rule is.
 - Arabic: check grammar (gender and number agreement, ثلاث/ثلاثة, attached pronouns), wrong or invented words, literal

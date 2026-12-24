@@ -33,6 +33,7 @@ CLAIM_GROUPS: dict[str, tuple[str, ...]] = {
                     r"(?<!\w)[وبف]?الافضل(?!\w)", r"(?<!\w)و?افضل\s+(?![لبومف]|من\b|في\b)\w+", r"رقم\s+(?:واحد|1)(?!\w)",
                     r"(?<!\w)[وب]?الارخص(?!\w)", r"لا\s+مثيل\s+ل"),
     "guarantee": (r"\bguarantee", r"\brisk[- ]free\b", r"\b100\s?%", r"(?<!\w)و?مضمون", r"(?<!\w)و?نضمن",
+                  r"\bno\s+(?:hidden|surprise)\s+(?:costs?|fees|charges)", r"(?:بدون|بلا)\s+(?:اي\s+)?(?:مفاجات|(?:رسوم|تكاليف)\s+خفيه)",
                   r"بلا\s+مخاطر", r"بدون\s+مخاطر", r"100\s?%"),
     "health": (r"\bcures?\b", r"\bheals?\b", r"\bhealthier\b", r"\bboosts?\s+(?:your\s+)?(?:immunity|health)",
                r"\bprevents?\s+(?:disease|cancer|diabetes)", r"\bheart[- ]healthy\b", r"\bgood\s+for\s+your\s+health",
@@ -202,9 +203,18 @@ def _format(kind: str, language: str, platform: str | None, body: dict[str, Any]
     return out
 
 
+def _leaked_guide(text: str, guides: tuple[str, ...], words: int = 5) -> str | None:
+    """Five words in a row copied from the internal writing guide: a model sometimes returns its instructions as copy."""
+    def runs(t: str) -> list[str]:
+        tokens = re.findall(r"\w+", normalize(t))
+        return [" ".join(tokens[i:i + words]) for i in range(len(tokens) - words + 1)]
+    internal = {r for g in guides for r in runs(g)}
+    return next((r for r in runs(text) if r in internal), None)
+
+
 def check_item(kind: str, language: str, platform: str | None, body: dict[str, Any], brief: CampaignBrief,
-               brand: Any) -> list[Issue]:
-    """All deterministic checks for one content item."""
+               brand: Any, guides: tuple[str, ...] = ()) -> list[Issue]:
+    """All deterministic checks for one content item. `guides`: internal writing instructions that must not be published."""
     if kind == "plan_day":
         platform = body["platform"]
     out: list[Issue] = []
@@ -213,6 +223,9 @@ def check_item(kind: str, language: str, platform: str | None, body: dict[str, A
         out += _accuracy(brief, lang, field, text)
         out += _brand_tone(brand, field, text)
         out += _language(brief, brand, lang, field, text)
+        if leak := _leaked_guide(text, (brand.voice, *guides)):
+            out.append(issue("internal_guidance", "block", "relevance", field, "repeats the internal writing guide instead of "
+                             f"speaking to the customer: “{leak}”"))
         if m := _PLACEHOLDER.search(text):
             out.append(issue("placeholder", "block", "format", field, "unfilled placeholder", m.group(0)))
         if detect_injection(text):

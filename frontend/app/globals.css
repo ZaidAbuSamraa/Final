@@ -231,7 +231,7 @@ legend { font-weight: 600; font-size: 13px; padding: 0 6px; }
 .progress i { display: block; height: 100%; background: var(--ok); }
 .progress i.rejected { background: var(--err); }
 
-.stages { display: flex; list-style: none; padding: 0; margin: 0; gap: 6px; flex-wrap: wrap; }
+.stages { display: flex; margin-top: 6px !important; list-style: none; padding: 0; margin: 0; gap: 6px; flex-wrap: wrap; }
 .stages li { flex: 1 1 110px; border-radius: 8px; border: 1px solid var(--border); padding: 8px 10px; font-size: 12px; background: var(--surface); }
 .stages li b { display: block; text-transform: capitalize; font-size: 13px; }
 .stages li.done { border-color: var(--ok); } .stages li.done b { color: var(--ok); }
@@ -241,7 +241,7 @@ legend { font-weight: 600; font-size: 13px; padding: 0 6px; }
 
 .item { border: 1px solid var(--border); border-radius: var(--radius); background: var(--surface); padding: 14px; display: grid; gap: 10px; align-content: start; }
 .item.approved { border-color: var(--ok); } .item.rejected { opacity: .75; } .item.blocked { border-color: var(--err); }
-.item-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
+.item-grid { display: grid; align-items: start; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); gap: 14px; }
 .variants { margin: 0; padding-inline-start: 20px; display: grid; gap: 6px; font-size: 15px; }
 .copytext { white-space: pre-wrap; margin: 0; font-size: 14.5px; line-height: 1.65; overflow-wrap: anywhere; }
 

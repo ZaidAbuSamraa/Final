@@ -61,6 +61,10 @@ def brief_of(campaign: Campaign) -> CampaignBrief:
     return CampaignBrief.model_validate(campaign.brief)
 
 
+def tone_guides(analysis: dict[str, Any] | None) -> tuple[str, ...]:
+    return tuple((analysis or {}).get(k) or "" for k in ("tone_guide_ar", "tone_guide_en"))
+
+
 def _xml_safe(text: str) -> str:
     """User text goes inside tags in the prompt; it must not be able to close them."""
     return text.replace("<", "‹").replace(">", "›")
@@ -280,12 +284,11 @@ class Pipeline:
         langs, writer = brief.languages, self.providers.writer(brief.language)
         rule = ("Fill both ar and en for every day with the same idea, each written natively." if len(langs) == 2 else
                 f"Fill only {langs[0]}; set {'en' if langs[0] == 'ar' else 'ar'} to null.")
-        for days in PLAN_PARTS:  # two short answers instead of one long one; a finished part survives a later failure
+
+        async def write(days: list[int]) -> None:
             with db.SessionLocal() as s:
                 done = {i.position - PLAN_POSITION: i.current.body for i in s.get(Campaign, campaign_id).items if i.kind == "plan_day"}
-            calendar = {d: brief.platforms[(d - 1) % len(brief.platforms)] for d in days if d not in done}
-            if not calendar:
-                continue
+            calendar = {d: brief.platforms[(d - 1) % len(brief.platforms)] for d in days}
             earlier = [f"day {d}: " + " / ".join(b[x]["theme"] for x in ("ar", "en") if b.get(x)) for d, b in sorted(done.items())]
             plan: PlanOutput = await self._call(
                 writer, PLAN_PROMPT,
@@ -304,6 +307,12 @@ class Pipeline:
                     s.flush()
                     self._add_version(s, campaign, item, day.model_dump(), source="generated", author=writer.model)
                 s.commit()
+
+        with db.SessionLocal() as s:
+            finished = {i.position - PLAN_POSITION for i in s.get(Campaign, campaign_id).items if i.kind == "plan_day"}
+        for part in PLAN_PARTS:  # two short answers instead of one long one; finished days survive a later failure
+            if missing := [d for d in part if d not in finished]:
+                await self._in_parts(missing, write)
         return "seven days planned"
 
     async def _review(self, campaign_id: str) -> str:
@@ -331,7 +340,7 @@ class Pipeline:
                     campaign_id, part, language, fail=fail, interactive=interactive))
 
     @staticmethod
-    async def _in_parts(keys: list[str], work: Callable[[list[str]], Awaitable[Any]]) -> list[Any]:
+    async def _in_parts(keys: list[Any], work: Callable[[list[Any]], Awaitable[Any]]) -> list[Any]:
         """Run `work` for all keys; if the answer does not fit in one response, halve the list and try again."""
         try:
             return [await work(keys)]
@@ -477,7 +486,8 @@ class Pipeline:
     def _add_version(self, s: Session, campaign: Campaign, item: ContentItem, body: dict[str, Any], *, source: str,
                      author: str, instruction: str | None = None) -> ItemVersion:
         """Every change is a new version with its own checks. Changed content always needs a new approval."""
-        issues: list[Issue] = check_item(item.kind, item.language, item.platform, body, brief_of(campaign), campaign.brand)
+        issues: list[Issue] = check_item(item.kind, item.language, item.platform, body, brief_of(campaign), campaign.brand,
+                                         tone_guides(campaign.analysis))
         version = ItemVersion(item_id=item.id, version=max((v.version for v in item.versions), default=0) + 1, body=body,
                               source=source, author=author, instruction=instruction, issues=issues)
         item.versions.append(version)

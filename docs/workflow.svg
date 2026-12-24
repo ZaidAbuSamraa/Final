@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" font-family="Segoe UI, Arial, sans-serif" font-size="13" role="img" aria-label="Campaign pipeline from brief to approved export">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#5d6573"/></marker>
+    <style>
+      .box{fill:#fff;stroke:#c9ced6;stroke-width:1.2} .ai{fill:#e8eefc;stroke:#2f5bd3;stroke-width:1.2}
+      .human{fill:#e4f4ec;stroke:#1f7a4d;stroke-width:1.2} .warn{fill:#fdf3df;stroke:#9a6200;stroke-width:1.2}
+      .t{fill:#16191f;font-weight:600} .s{fill:#5d6573;font-size:11px} .l{stroke:#5d6573;stroke-width:1.4;fill:none;marker-end:url(#a)}
+    </style>
+  </defs>
+  <rect width="1040" height="470" fill="#f6f7f9"/>
+  <text x="20" y="28" class="t" font-size="15">Campaign pipeline: every stage is saved, a failed one resumes where it stopped</text>
+
+  <rect class="box" rx="8" x="20" y="60" width="150" height="110"/><text x="32" y="82" class="t">Brief</text>
+  <text x="32" y="102" class="s">facts F1..Fn, offer, audience</text><text x="32" y="119" class="s">brand rules, platforms</text>
+  <text x="32" y="136" class="s">reference images</text><text x="32" y="153" class="s">(rights confirmed)</text>
+  <path class="l" d="M170 115H198"/>
+  <rect class="ai" rx="8" x="200" y="60" width="150" height="110"/><text x="212" y="82" class="t">1 Vision · 2 Analysis</text>
+  <text x="212" y="102" class="s">describe the image</text><text x="212" y="119" class="s">key messages, risks</text><text x="212" y="136" class="s">two visual concepts</text>
+  <path class="l" d="M350 115H378"/>
+  <rect class="ai" rx="8" x="380" y="60" width="190" height="110"/><text x="392" y="82" class="t">3 Copy · 4 Plan</text>
+  <text x="392" y="102" class="s">Arabic: qwen3.8-27b</text><text x="392" y="119" class="s">English: gpt-oss-120b</text><text x="392" y="136" class="s">seven days on a calendar</text><text x="392" y="153" class="s">decided in code</text>
+  <path class="l" d="M570 115H598"/>
+  <rect class="ai" rx="8" x="600" y="60" width="200" height="110"/><text x="612" y="82" class="t">5 Review</text>
+  <text x="612" y="102" class="s">rules in code: numbers, claims,</text><text x="612" y="119" class="s">brand, platform, Arabic</text><text x="612" y="136" class="s">+ the model that did not write</text><text x="612" y="153" class="s">the text (quotes must exist)</text>
+  <path class="l" d="M800 115H848"/>
+  <rect class="ai" rx="8" x="850" y="60" width="170" height="110"/><text x="862" y="82" class="t">7 Visual</text>
+  <text x="862" y="102" class="s">image model, scene only</text><text x="862" y="119" class="s">visible AI label</text><text x="862" y="136" class="s">+ provenance metadata</text>
+
+  <rect class="warn" rx="8" x="600" y="215" width="200" height="66"/><text x="612" y="237" class="t">6 Revision (max 2 rounds)</text>
+  <text x="612" y="256" class="s">rewrites only blocked items,</text><text x="612" y="271" class="s">new version each time</text>
+  <path class="l" d="M670 170V213"/><path class="l" d="M740 215V172"/><text x="748" y="197" class="s">review again</text><text x="600" y="197" class="s">blocking</text>
+
+  <rect class="warn" rx="8" x="200" y="215" width="370" height="66"/><text x="212" y="237" class="t">A model call fails</text>
+  <text x="212" y="256" class="s">bounded retries, then the campaign stops as “failed” with the reason.</text><text x="212" y="271" class="s">Finished stages are kept, no text is made up, Retry continues.</text>
+  <path class="l" d="M290 215V172"/><path class="l" d="M475 170V213"/>
+
+  <path class="l" d="M935 170V326"/>
+  <rect class="human" rx="8" x="600" y="328" width="420" height="110"/><text x="612" y="350" class="t">People decide</text>
+  <text x="612" y="370" class="s">edit · regenerate with an instruction · restore a version · reject</text>
+  <text x="612" y="387" class="s">approve = four checklist ticks; open blocking issues need a written reason</text>
+  <text x="612" y="404" class="s">any new version removes the approval</text><text x="612" y="421" class="s">compose ad variants A/B/C from the reviewed wording and brand colours</text>
+  <path class="l" d="M600 383H572"/>
+  <rect class="human" rx="8" x="380" y="328" width="190" height="110"/><text x="392" y="350" class="t">Approved campaign</text>
+  <text x="392" y="370" class="s">every item has a decision</text>
+  <path class="l" d="M380 383H352"/>
+  <rect class="box" rx="8" x="20" y="328" width="330" height="110"/><text x="32" y="350" class="t">Export: ZIP, JSON, Markdown, CSV</text>
+  <text x="32" y="370" class="s">approved content only; anything else is marked DRAFT</text><text x="32" y="387" class="s">images with metadata</text>
+  <text x="32" y="411" class="t">There is no publish function.</text>
+</svg>

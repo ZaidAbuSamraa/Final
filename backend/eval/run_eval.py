@@ -73,8 +73,10 @@ def machine_version(item: dict[str, Any]) -> dict[str, Any]:
 def rule_blocks(item: dict[str, Any], v: dict[str, Any], c: dict[str, Any]) -> list[dict[str, Any]]:
     from types import SimpleNamespace
 
+    from app.pipeline import tone_guides
+
     return blocking(check_item(item["kind"], item["language"], item["platform"], v["body"], CampaignBrief.model_validate(c["brief"]),
-                               SimpleNamespace(**c["brand"])))
+                               SimpleNamespace(**c["brand"]), tone_guides(c["analysis"])))
 
 
 def analyse(c: dict[str, Any]) -> dict[str, Any]:

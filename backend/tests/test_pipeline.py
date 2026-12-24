@@ -3,6 +3,7 @@ from __future__ import annotations
 
 import copy
 import json
+import re
 
 import httpx
 import pytest
@@ -322,3 +323,25 @@ async def test_every_model_call_is_recorded_with_prompt_version(pipeline):
         assert {c.purpose for c in calls} == {"vision", "analysis", "copy_ar", "copy_en", "plan", "review", "image_generation"}
         assert all(c.prompt_version and c.prompt_hash and c.model for c in calls)
         assert s.scalar(select(func.count()).select_from(Asset).where(Asset.campaign_id == cid)) == 2
+
+
+async def test_plan_that_does_not_fit_in_one_answer_is_split_and_finished_days_are_kept(pipeline, models):
+    asked = []
+
+    def short_answers_only(system, user):
+        days = re.findall(r"^day (\d): \w+, role", user, re.M)
+        asked.append("".join(days))
+        if len(days) > 3:
+            return LLMError("model output was truncated (max_tokens)", retryable=False, truncated=True)
+        if "7" in days and asked.count("567") == 1:
+            return LLMError("provider error 500", retryable=False)
+        return good_plan(system, user)
+    models.answers["plan_week"] = short_answers_only
+    cid = make_campaign()
+    assert await pipeline.process(cid) == "failed"
+    with db.SessionLocal() as s:
+        c = s.get(Campaign, cid)
+        assert [i.key for i in c.items if i.kind == "plan_day"] == [f"plan_day.{d}" for d in range(1, 5)]
+        pipeline.retry(s, c, "Sara")
+    assert await pipeline.process(cid) == "in_review"
+    assert asked == ["1234", "12", "34", "567", "567"], "finished days are not written again"
