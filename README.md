@@ -8,6 +8,11 @@ and then approved by a person. **Nothing is published by the system.**
 
 ![workflow](docs/workflow.svg)
 
+Ad variants made by the system for the sample brand: an AI-generated, labelled background with the campaign's own reviewed
+text, drawn in code.
+
+![ad variants](docs/images/ad-variants.jpg)
+
 ## Run it
 
 Needs Python 3.12+ and Node.js 20+. Commands are for PowerShell.
