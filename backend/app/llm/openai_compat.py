@@ -56,6 +56,8 @@ class OpenAICompatibleProvider(LLMProvider):
                 {"type": "image_url",
                  "image_url": {"url": f"data:{i.media_type};base64,{base64.b64encode(i.data).decode()}"}}
                 for i in images]
+        pacer = pacer_for(self.base_url, self.model)
+        max_tokens = pacer.cap(max_tokens)
         body: dict[str, Any] = {
             "model": self.model,
             "max_tokens": max_tokens,
@@ -77,7 +79,6 @@ class OpenAICompatibleProvider(LLMProvider):
             )
 
         url = self.base_url.rstrip("/") + "/chat/completions"
-        pacer = pacer_for(self.base_url, self.model)
         await pacer.reserve(len(system) + len(user), max_tokens)
         started = time.perf_counter()
         try:
@@ -105,6 +106,8 @@ class OpenAICompatibleProvider(LLMProvider):
                 wait = max(wait or 0, duration_s(resp.headers.get("x-ratelimit-reset-requests")) or 0) or wait
                 raise LLMError("rate limited by provider (daily request quota used up)", retryable=True,
                                latency_ms=latency_ms, retry_after_s=wait)
+            if pacer.learn_output_limit(resp.text, max_tokens):
+                wait = 0.0  # waiting would not help: the next try asks for less output
             raise LLMError("rate limited by provider", retryable=True, latency_ms=latency_ms, retry_after_s=wait)
         if resp.status_code == 413:
             raise LLMError("request is larger than the provider's per-minute token limit", retryable=False,
@@ -122,6 +125,7 @@ class OpenAICompatibleProvider(LLMProvider):
             text = choice["message"]["content"] or ""
         except (KeyError, IndexError, TypeError) as exc:
             raise LLMError("unexpected provider response shape", retryable=True) from exc
+        pacer.used_output(int((payload.get("usage") or {}).get("completion_tokens") or 0))
         if choice.get("finish_reason") == "length":
             raise LLMError("model output was truncated (max_tokens)", retryable=True, latency_ms=latency_ms, truncated=True)
         usage = payload.get("usage") or {}

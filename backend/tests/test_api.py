@@ -307,3 +307,17 @@ async def test_timeout_is_retried(groq):
 def test_logs_are_redacted():
     text = redact("key gsk_ABCDEFGHIJKLMNOPQRSTUVWX mail a@b.example password: hunter2")
     assert "gsk_" not in text and "a@b" not in text and "hunter2" not in text
+
+
+async def test_hidden_output_token_limit_is_learned_and_respected(groq):
+    """Groq reports the output-tokens-per-minute limit only in the error text. Waiting never helps: the request must shrink."""
+    provider, route = groq
+    body = {"error": {"message": "Request too large for model on output tokens per minute (OTPM): Limit 1000, Requested 1448."}}
+    route.mock(side_effect=[httpx.Response(429, json=body, headers={"retry-after": "30"}), _answer(json.dumps(SEEN))])
+    _, rec = await _call(provider, max_tokens=3500)
+    sent = [json.loads(c.request.content)["max_tokens"] for c in route.calls]
+    assert sent[0] == 3500 and 2000 < sent[1] < 2417, "2417 tokens would be expected to use the full 1000"
+    pacer = next(iter(_pacers.values()))
+    assert pacer.cap(500) == 500 and list(pacer.out_used)[0][1] == 5
+    pacer.used_output(990)
+    assert 50 < pacer._output_wait_s(1000) <= 61, "the next request waits until the last minute's output has expired"
